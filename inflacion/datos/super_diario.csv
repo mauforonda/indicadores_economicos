@@ -37959,1789 +37959,1836 @@ santa_cruz,2026-10-31,Granos y Hortalizas,0.072,0.072,0.072
 santa_cruz,2026-10-31,Lácteos y Derivados,3.028,3.028,3.467
 santa_cruz,2026-10-31,Panadería,0.373,0.373,0.373
 santa_cruz,2026-10-31,Pastelería y Masas Típicas,0.517,0.514,0.517
-cochabamba,2026-11-01,Abarrotes,0.706,0.706,0.729
+cochabamba,2026-11-01,Abarrotes,0.706,0.706,0.732
 cochabamba,2026-11-01,Bazar,0.140,0.140,0.234
-cochabamba,2026-11-01,Bebidas,0.799,0.799,0.822
+cochabamba,2026-11-01,Bebidas,0.799,0.799,0.817
 cochabamba,2026-11-01,Carnes,2.894,2.879,3.070
-cochabamba,2026-11-01,Compuesto,0.846,0.843,0.894
-cochabamba,2026-11-01,Congelados,0.889,0.889,0.905
-cochabamba,2026-11-01,Cuidado Personal,-1.190,-1.201,-1.138
-cochabamba,2026-11-01,Cuidado del Bebé,-0.752,-0.812,-0.639
+cochabamba,2026-11-01,Compuesto,0.846,0.842,0.903
+cochabamba,2026-11-01,Congelados,0.889,0.889,0.903
+cochabamba,2026-11-01,Cuidado Personal,-1.190,-1.215,-1.139
+cochabamba,2026-11-01,Cuidado del Bebé,-0.752,-0.851,-0.592
 cochabamba,2026-11-01,Cuidado del Hogar,-0.675,-0.675,-0.594
-cochabamba,2026-11-01,Fiambres,0.543,0.543,0.639
+cochabamba,2026-11-01,Fiambres,0.543,0.543,0.692
 cochabamba,2026-11-01,Frutas y Verduras,1.687,,
 cochabamba,2026-11-01,Granos y Hortalizas,0.150,0.150,0.234
-cochabamba,2026-11-01,Lácteos y Derivados,3.112,3.112,3.125
-cochabamba,2026-11-01,Panadería,0.683,0.683,0.687
+cochabamba,2026-11-01,Lácteos y Derivados,3.112,3.112,3.122
+cochabamba,2026-11-01,Panadería,0.683,0.683,0.685
 cochabamba,2026-11-01,Pastelería y Masas Típicas,0.217,0.217,0.217
 la_paz,2026-11-01,Abarrotes,0.722,0.722,0.734
 la_paz,2026-11-01,Bazar,0.145,0.145,0.184
-la_paz,2026-11-01,Bebidas,0.672,0.672,0.684
+la_paz,2026-11-01,Bebidas,0.672,0.672,0.683
 la_paz,2026-11-01,Carnes,2.699,2.630,2.830
-la_paz,2026-11-01,Compuesto,0.635,0.625,0.674
+la_paz,2026-11-01,Compuesto,0.635,0.626,0.674
 la_paz,2026-11-01,Congelados,1.016,1.016,1.029
-la_paz,2026-11-01,Cuidado Personal,-1.214,-1.253,-1.162
-la_paz,2026-11-01,Cuidado del Bebé,-1.014,-1.124,-0.859
-la_paz,2026-11-01,Cuidado del Hogar,-0.892,-0.892,-0.821
-la_paz,2026-11-01,Fiambres,0.498,0.498,0.590
+la_paz,2026-11-01,Cuidado Personal,-1.214,-1.239,-1.163
+la_paz,2026-11-01,Cuidado del Bebé,-1.014,-1.125,-0.859
+la_paz,2026-11-01,Cuidado del Hogar,-0.892,-0.892,-0.818
+la_paz,2026-11-01,Fiambres,0.498,0.498,0.594
 la_paz,2026-11-01,Frutas y Verduras,1.458,1.456,1.459
 la_paz,2026-11-01,Granos y Hortalizas,0.280,0.280,0.381
-la_paz,2026-11-01,Lácteos y Derivados,3.894,3.894,3.900
+la_paz,2026-11-01,Lácteos y Derivados,3.894,3.894,3.899
 la_paz,2026-11-01,Panadería,0.630,0.630,0.630
 la_paz,2026-11-01,Pastelería y Masas Típicas,0.409,0.409,0.416
 santa_cruz,2026-11-01,Abarrotes,0.730,0.730,0.769
 santa_cruz,2026-11-01,Bazar,0.567,0.567,0.789
 santa_cruz,2026-11-01,Bebidas,1.103,1.103,1.118
 santa_cruz,2026-11-01,Carnes,3.074,3.018,3.115
-santa_cruz,2026-11-01,Compuesto,1.083,1.081,1.134
+santa_cruz,2026-11-01,Compuesto,1.083,1.081,1.131
 santa_cruz,2026-11-01,Congelados,0.416,0.416,0.490
-santa_cruz,2026-11-01,Cuidado Personal,0.438,0.435,0.515
+santa_cruz,2026-11-01,Cuidado Personal,0.438,0.435,0.513
 santa_cruz,2026-11-01,Cuidado del Bebé,-0.076,-0.110,0.035
-santa_cruz,2026-11-01,Cuidado del Hogar,0.949,0.947,1.030
+santa_cruz,2026-11-01,Cuidado del Hogar,0.949,0.949,1.014
 santa_cruz,2026-11-01,Cuidados Otc,0.197,,
 santa_cruz,2026-11-01,Farmacia Otc,,,
-santa_cruz,2026-11-01,Fiambres,0.930,0.930,0.983
+santa_cruz,2026-11-01,Fiambres,0.930,0.930,0.976
 santa_cruz,2026-11-01,Frutas y Verduras,4.205,4.205,4.214
 santa_cruz,2026-11-01,Granos y Hortalizas,0.072,0.072,0.072
 santa_cruz,2026-11-01,Lácteos y Derivados,3.028,3.028,3.047
 santa_cruz,2026-11-01,Panadería,0.373,0.373,0.373
 santa_cruz,2026-11-01,Pastelería y Masas Típicas,0.517,0.517,0.524
-cochabamba,2026-11-02,Abarrotes,0.819,0.819,0.864
+cochabamba,2026-11-02,Abarrotes,0.819,0.819,0.872
 cochabamba,2026-11-02,Bazar,0.140,0.140,0.328
-cochabamba,2026-11-02,Bebidas,0.927,0.927,0.974
+cochabamba,2026-11-02,Bebidas,0.927,0.927,0.964
 cochabamba,2026-11-02,Carnes,2.894,2.865,3.247
-cochabamba,2026-11-02,Compuesto,0.765,0.761,0.862
-cochabamba,2026-11-02,Congelados,0.591,0.591,0.624
-cochabamba,2026-11-02,Cuidado Personal,-1.112,-1.133,-1.006
-cochabamba,2026-11-02,Cuidado del Bebé,0.255,0.135,0.484
+cochabamba,2026-11-02,Compuesto,0.765,0.758,0.881
+cochabamba,2026-11-02,Congelados,0.591,0.591,0.620
+cochabamba,2026-11-02,Cuidado Personal,-1.112,-1.161,-1.008
+cochabamba,2026-11-02,Cuidado del Bebé,0.255,0.057,0.580
 cochabamba,2026-11-02,Cuidado del Hogar,0.193,0.193,0.356
-cochabamba,2026-11-02,Fiambres,0.440,0.440,0.631
+cochabamba,2026-11-02,Fiambres,0.440,0.440,0.738
 cochabamba,2026-11-02,Frutas y Verduras,-0.452,,
 cochabamba,2026-11-02,Granos y Hortalizas,0.150,0.150,0.318
-cochabamba,2026-11-02,Lácteos y Derivados,2.866,2.866,2.893
-cochabamba,2026-11-02,Panadería,0.684,0.684,0.690
+cochabamba,2026-11-02,Lácteos y Derivados,2.866,2.866,2.887
+cochabamba,2026-11-02,Panadería,0.684,0.684,0.688
 cochabamba,2026-11-02,Pastelería y Masas Típicas,0.217,0.217,0.217
 la_paz,2026-11-02,Abarrotes,0.822,0.822,0.846
 la_paz,2026-11-02,Bazar,0.145,0.145,0.223
-la_paz,2026-11-02,Bebidas,0.765,0.765,0.791
+la_paz,2026-11-02,Bebidas,0.765,0.765,0.789
 la_paz,2026-11-02,Carnes,2.699,2.560,2.962
-la_paz,2026-11-02,Compuesto,0.756,0.734,0.833
-la_paz,2026-11-02,Congelados,0.767,0.767,0.792
-la_paz,2026-11-02,Cuidado Personal,-1.125,-1.202,-1.020
-la_paz,2026-11-02,Cuidado del Bebé,0.041,-0.199,0.380
-la_paz,2026-11-02,Cuidado del Hogar,0.077,0.077,0.220
-la_paz,2026-11-02,Fiambres,0.506,0.506,0.691
+la_paz,2026-11-02,Compuesto,0.756,0.736,0.834
+la_paz,2026-11-02,Congelados,0.767,0.767,0.793
+la_paz,2026-11-02,Cuidado Personal,-1.125,-1.174,-1.022
+la_paz,2026-11-02,Cuidado del Bebé,0.041,-0.200,0.378
+la_paz,2026-11-02,Cuidado del Hogar,0.077,0.077,0.225
+la_paz,2026-11-02,Fiambres,0.506,0.506,0.699
 la_paz,2026-11-02,Frutas y Verduras,1.458,1.454,1.459
 la_paz,2026-11-02,Granos y Hortalizas,0.280,0.280,0.482
-la_paz,2026-11-02,Lácteos y Derivados,3.588,3.588,3.600
+la_paz,2026-11-02,Lácteos y Derivados,3.588,3.588,3.599
 la_paz,2026-11-02,Panadería,0.633,0.632,0.633
 la_paz,2026-11-02,Pastelería y Masas Típicas,0.409,0.409,0.423
 santa_cruz,2026-11-02,Abarrotes,0.583,0.583,0.661
 santa_cruz,2026-11-02,Bazar,0.567,0.567,1.012
-santa_cruz,2026-11-02,Bebidas,1.103,1.103,1.134
+santa_cruz,2026-11-02,Bebidas,1.103,1.103,1.133
 santa_cruz,2026-11-02,Carnes,3.074,2.963,3.155
-santa_cruz,2026-11-02,Compuesto,1.133,1.127,1.233
+santa_cruz,2026-11-02,Compuesto,1.133,1.127,1.228
 santa_cruz,2026-11-02,Congelados,0.416,0.416,0.563
-santa_cruz,2026-11-02,Cuidado Personal,0.610,0.606,0.766
+santa_cruz,2026-11-02,Cuidado Personal,0.610,0.606,0.762
 santa_cruz,2026-11-02,Cuidado del Bebé,0.266,0.198,0.489
-santa_cruz,2026-11-02,Cuidado del Hogar,1.292,1.288,1.458
+santa_cruz,2026-11-02,Cuidado del Hogar,1.292,1.292,1.426
 santa_cruz,2026-11-02,Cuidados Otc,1.695,,
 santa_cruz,2026-11-02,Farmacia Otc,,,
-santa_cruz,2026-11-02,Fiambres,0.930,0.930,1.036
+santa_cruz,2026-11-02,Fiambres,0.930,0.930,1.023
 santa_cruz,2026-11-02,Frutas y Verduras,4.205,4.205,4.222
 santa_cruz,2026-11-02,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-02,Lácteos y Derivados,3.028,3.028,3.067
+santa_cruz,2026-11-02,Lácteos y Derivados,3.028,3.028,3.065
 santa_cruz,2026-11-02,Panadería,0.373,0.373,0.373
 santa_cruz,2026-11-02,Pastelería y Masas Típicas,0.517,0.517,0.530
-cochabamba,2026-11-03,Abarrotes,0.826,0.826,0.895
+cochabamba,2026-11-03,Abarrotes,0.826,0.826,0.906
 cochabamba,2026-11-03,Bazar,0.062,0.062,0.344
-cochabamba,2026-11-03,Bebidas,0.901,0.901,0.972
+cochabamba,2026-11-03,Bebidas,0.901,0.901,0.956
 cochabamba,2026-11-03,Carnes,2.894,2.850,3.424
-cochabamba,2026-11-03,Compuesto,0.772,0.765,0.917
-cochabamba,2026-11-03,Congelados,0.591,0.591,0.641
-cochabamba,2026-11-03,Cuidado Personal,-1.112,-1.144,-0.953
-cochabamba,2026-11-03,Cuidado del Bebé,0.255,0.076,0.599
+cochabamba,2026-11-03,Compuesto,0.772,0.761,0.945
+cochabamba,2026-11-03,Congelados,0.591,0.591,0.635
+cochabamba,2026-11-03,Cuidado Personal,-1.112,-1.187,-0.956
+cochabamba,2026-11-03,Cuidado del Bebé,0.255,-0.042,0.743
 cochabamba,2026-11-03,Cuidado del Hogar,0.189,0.189,0.434
-cochabamba,2026-11-03,Fiambres,0.434,0.434,0.721
+cochabamba,2026-11-03,Fiambres,0.434,0.434,0.881
 cochabamba,2026-11-03,Frutas y Verduras,0.055,,
 cochabamba,2026-11-03,Granos y Hortalizas,0.150,0.150,0.402
-cochabamba,2026-11-03,Lácteos y Derivados,2.858,2.858,2.898
-cochabamba,2026-11-03,Panadería,0.683,0.683,0.692
+cochabamba,2026-11-03,Lácteos y Derivados,2.858,2.858,2.889
+cochabamba,2026-11-03,Panadería,0.683,0.683,0.689
 cochabamba,2026-11-03,Pastelería y Masas Típicas,0.217,0.216,0.217
-la_paz,2026-11-03,Abarrotes,0.701,0.701,0.736
+la_paz,2026-11-03,Abarrotes,0.701,0.701,0.738
 la_paz,2026-11-03,Bazar,0.060,0.060,0.176
-la_paz,2026-11-03,Bebidas,0.766,0.766,0.806
+la_paz,2026-11-03,Bebidas,0.766,0.766,0.803
 la_paz,2026-11-03,Carnes,2.788,2.581,3.184
-la_paz,2026-11-03,Compuesto,0.718,0.686,0.835
-la_paz,2026-11-03,Congelados,0.680,0.680,0.717
-la_paz,2026-11-03,Cuidado Personal,-1.126,-1.242,-0.968
-la_paz,2026-11-03,Cuidado del Bebé,0.041,-0.328,0.562
-la_paz,2026-11-03,Cuidado del Hogar,0.074,0.074,0.288
-la_paz,2026-11-03,Fiambres,0.560,0.560,0.838
+la_paz,2026-11-03,Compuesto,0.718,0.689,0.836
+la_paz,2026-11-03,Congelados,0.680,0.680,0.719
+la_paz,2026-11-03,Cuidado Personal,-1.126,-1.200,-0.972
+la_paz,2026-11-03,Cuidado del Bebé,0.041,-0.329,0.559
+la_paz,2026-11-03,Cuidado del Hogar,0.074,0.074,0.297
+la_paz,2026-11-03,Fiambres,0.560,0.560,0.851
 la_paz,2026-11-03,Frutas y Verduras,1.365,1.359,1.366
 la_paz,2026-11-03,Granos y Hortalizas,0.280,0.280,0.584
-la_paz,2026-11-03,Lácteos y Derivados,3.573,3.573,3.591
+la_paz,2026-11-03,Lácteos y Derivados,3.573,3.573,3.589
 la_paz,2026-11-03,Panadería,0.300,0.300,0.300
 la_paz,2026-11-03,Pastelería y Masas Típicas,0.409,0.409,0.429
 santa_cruz,2026-11-03,Abarrotes,0.504,0.504,0.620
 santa_cruz,2026-11-03,Bazar,0.543,0.543,1.212
-santa_cruz,2026-11-03,Bebidas,1.046,1.046,1.094
+santa_cruz,2026-11-03,Bebidas,1.046,1.046,1.093
 santa_cruz,2026-11-03,Carnes,1.547,1.382,1.667
-santa_cruz,2026-11-03,Compuesto,1.078,1.070,1.229
+santa_cruz,2026-11-03,Compuesto,1.078,1.070,1.221
 santa_cruz,2026-11-03,Congelados,0.337,0.337,0.557
-santa_cruz,2026-11-03,Cuidado Personal,0.612,0.605,0.847
+santa_cruz,2026-11-03,Cuidado Personal,0.612,0.605,0.841
 santa_cruz,2026-11-03,Cuidado del Bebé,0.656,0.554,0.994
-santa_cruz,2026-11-03,Cuidado del Hogar,1.275,1.269,1.526
+santa_cruz,2026-11-03,Cuidado del Hogar,1.275,1.275,1.477
 santa_cruz,2026-11-03,Cuidados Otc,1.695,,
 santa_cruz,2026-11-03,Farmacia Otc,,,
-santa_cruz,2026-11-03,Fiambres,0.930,0.930,1.089
+santa_cruz,2026-11-03,Fiambres,0.930,0.930,1.069
 santa_cruz,2026-11-03,Frutas y Verduras,4.205,4.205,4.231
 santa_cruz,2026-11-03,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-03,Lácteos y Derivados,2.843,2.843,2.901
+santa_cruz,2026-11-03,Lácteos y Derivados,2.843,2.843,2.899
 santa_cruz,2026-11-03,Panadería,0.373,0.373,0.373
 santa_cruz,2026-11-03,Pastelería y Masas Típicas,0.517,0.517,0.536
-cochabamba,2026-11-04,Abarrotes,0.826,0.826,0.918
+cochabamba,2026-11-04,Abarrotes,0.826,0.826,0.932
 cochabamba,2026-11-04,Bazar,0.053,0.053,0.429
-cochabamba,2026-11-04,Bebidas,0.902,0.902,0.997
+cochabamba,2026-11-04,Bebidas,0.902,0.902,0.976
 cochabamba,2026-11-04,Carnes,2.894,2.835,3.601
-cochabamba,2026-11-04,Compuesto,0.798,0.789,0.993
-cochabamba,2026-11-04,Congelados,0.591,0.591,0.658
-cochabamba,2026-11-04,Cuidado Personal,-1.590,-1.633,-1.377
-cochabamba,2026-11-04,Cuidado del Bebé,0.668,0.428,1.130
+cochabamba,2026-11-04,Compuesto,0.798,0.784,1.030
+cochabamba,2026-11-04,Congelados,0.591,0.591,0.649
+cochabamba,2026-11-04,Cuidado Personal,-1.590,-1.690,-1.381
+cochabamba,2026-11-04,Cuidado del Bebé,0.668,0.271,1.322
 cochabamba,2026-11-04,Cuidado del Hogar,0.284,0.284,0.611
-cochabamba,2026-11-04,Fiambres,0.434,0.434,0.817
+cochabamba,2026-11-04,Fiambres,0.434,0.434,1.030
 cochabamba,2026-11-04,Frutas y Verduras,0.055,,
 cochabamba,2026-11-04,Granos y Hortalizas,0.150,0.150,0.485
-cochabamba,2026-11-04,Lácteos y Derivados,2.858,2.858,2.912
-cochabamba,2026-11-04,Panadería,0.832,0.832,0.845
+cochabamba,2026-11-04,Lácteos y Derivados,2.858,2.858,2.899
+cochabamba,2026-11-04,Panadería,0.832,0.832,0.841
 cochabamba,2026-11-04,Pastelería y Masas Típicas,0.217,0.216,0.217
-la_paz,2026-11-04,Abarrotes,0.701,0.701,0.749
+la_paz,2026-11-04,Abarrotes,0.701,0.701,0.751
 la_paz,2026-11-04,Bazar,0.060,0.060,0.215
-la_paz,2026-11-04,Bebidas,0.769,0.769,0.823
+la_paz,2026-11-04,Bebidas,0.769,0.769,0.818
 la_paz,2026-11-04,Carnes,2.788,2.512,3.316
-la_paz,2026-11-04,Compuesto,0.710,0.667,0.867
-la_paz,2026-11-04,Congelados,0.680,0.680,0.730
-la_paz,2026-11-04,Cuidado Personal,-1.230,-1.385,-1.020
-la_paz,2026-11-04,Cuidado del Bebé,0.041,-0.457,0.744
-la_paz,2026-11-04,Cuidado del Hogar,0.074,0.074,0.359
-la_paz,2026-11-04,Fiambres,0.560,0.560,0.931
+la_paz,2026-11-04,Compuesto,0.710,0.671,0.868
+la_paz,2026-11-04,Congelados,0.680,0.680,0.732
+la_paz,2026-11-04,Cuidado Personal,-1.230,-1.329,-1.025
+la_paz,2026-11-04,Cuidado del Bebé,0.041,-0.458,0.741
+la_paz,2026-11-04,Cuidado del Hogar,0.074,0.074,0.371
+la_paz,2026-11-04,Fiambres,0.560,0.560,0.948
 la_paz,2026-11-04,Frutas y Verduras,1.365,1.356,1.367
 la_paz,2026-11-04,Granos y Hortalizas,0.280,0.280,0.685
-la_paz,2026-11-04,Lácteos y Derivados,3.573,3.573,3.597
+la_paz,2026-11-04,Lácteos y Derivados,3.573,3.573,3.595
 la_paz,2026-11-04,Panadería,0.300,0.300,0.300
 la_paz,2026-11-04,Pastelería y Masas Típicas,0.409,0.409,0.436
 santa_cruz,2026-11-04,Abarrotes,0.506,0.506,0.662
 santa_cruz,2026-11-04,Bazar,0.543,0.543,1.436
-santa_cruz,2026-11-04,Bebidas,1.048,1.048,1.112
+santa_cruz,2026-11-04,Bebidas,1.048,1.048,1.110
 santa_cruz,2026-11-04,Carnes,0.971,0.753,1.130
-santa_cruz,2026-11-04,Compuesto,1.083,1.072,1.285
+santa_cruz,2026-11-04,Compuesto,1.083,1.073,1.275
 santa_cruz,2026-11-04,Congelados,0.456,0.456,0.750
-santa_cruz,2026-11-04,Cuidado Personal,0.475,0.467,0.791
+santa_cruz,2026-11-04,Cuidado Personal,0.475,0.467,0.783
 santa_cruz,2026-11-04,Cuidado del Bebé,0.914,0.778,1.367
-santa_cruz,2026-11-04,Cuidado del Hogar,1.186,1.179,1.522
+santa_cruz,2026-11-04,Cuidado del Hogar,1.186,1.186,1.456
 santa_cruz,2026-11-04,Cuidados Otc,1.695,,
 santa_cruz,2026-11-04,Farmacia Otc,,,
-santa_cruz,2026-11-04,Fiambres,0.956,0.956,1.167
+santa_cruz,2026-11-04,Fiambres,0.956,0.956,1.141
 santa_cruz,2026-11-04,Frutas y Verduras,4.205,4.205,4.240
 santa_cruz,2026-11-04,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-04,Lácteos y Derivados,2.918,2.918,2.996
+santa_cruz,2026-11-04,Lácteos y Derivados,2.918,2.918,2.992
 santa_cruz,2026-11-04,Panadería,0.373,0.373,0.373
 santa_cruz,2026-11-04,Pastelería y Masas Típicas,0.517,0.517,0.542
-cochabamba,2026-11-05,Abarrotes,0.835,0.835,0.950
+cochabamba,2026-11-05,Abarrotes,0.835,0.835,0.968
 cochabamba,2026-11-05,Bazar,0.053,0.053,0.523
-cochabamba,2026-11-05,Bebidas,0.873,0.873,0.992
+cochabamba,2026-11-05,Bebidas,0.873,0.873,0.965
 cochabamba,2026-11-05,Carnes,3.445,3.372,4.334
-cochabamba,2026-11-05,Compuesto,0.820,0.810,1.064
-cochabamba,2026-11-05,Congelados,1.092,1.092,1.177
-cochabamba,2026-11-05,Cuidado Personal,-0.116,-0.170,0.155
-cochabamba,2026-11-05,Cuidado del Bebé,0.668,0.369,1.245
+cochabamba,2026-11-05,Compuesto,0.820,0.802,1.111
+cochabamba,2026-11-05,Congelados,1.092,1.092,1.165
+cochabamba,2026-11-05,Cuidado Personal,-0.116,-0.243,0.150
+cochabamba,2026-11-05,Cuidado del Bebé,0.668,0.171,1.486
 cochabamba,2026-11-05,Cuidado del Hogar,0.284,0.284,0.693
-cochabamba,2026-11-05,Fiambres,0.427,0.427,0.905
+cochabamba,2026-11-05,Fiambres,0.427,0.427,1.173
 cochabamba,2026-11-05,Frutas y Verduras,-2.165,,
 cochabamba,2026-11-05,Granos y Hortalizas,0.150,0.150,0.569
-cochabamba,2026-11-05,Lácteos y Derivados,2.169,2.169,2.236
-cochabamba,2026-11-05,Panadería,0.836,0.836,0.852
+cochabamba,2026-11-05,Lácteos y Derivados,2.169,2.169,2.220
+cochabamba,2026-11-05,Panadería,0.836,0.836,0.846
 cochabamba,2026-11-05,Pastelería y Masas Típicas,0.217,0.216,0.217
-la_paz,2026-11-05,Abarrotes,0.708,0.708,0.768
+la_paz,2026-11-05,Abarrotes,0.708,0.708,0.770
 la_paz,2026-11-05,Bazar,0.055,0.055,0.249
-la_paz,2026-11-05,Bebidas,0.634,0.634,0.705
+la_paz,2026-11-05,Bebidas,0.634,0.634,0.699
 la_paz,2026-11-05,Carnes,2.788,2.443,3.448
-la_paz,2026-11-05,Compuesto,0.593,0.539,0.789
-la_paz,2026-11-05,Congelados,0.781,0.781,0.843
-la_paz,2026-11-05,Cuidado Personal,-0.643,-0.837,-0.378
-la_paz,2026-11-05,Cuidado del Bebé,0.350,-0.278,1.239
-la_paz,2026-11-05,Cuidado del Hogar,0.168,0.168,0.526
-la_paz,2026-11-05,Fiambres,0.500,0.500,0.963
+la_paz,2026-11-05,Compuesto,0.593,0.544,0.791
+la_paz,2026-11-05,Congelados,0.781,0.781,0.847
+la_paz,2026-11-05,Cuidado Personal,-0.643,-0.767,-0.384
+la_paz,2026-11-05,Cuidado del Bebé,0.350,-0.280,1.234
+la_paz,2026-11-05,Cuidado del Hogar,0.168,0.168,0.541
+la_paz,2026-11-05,Fiambres,0.500,0.500,0.985
 la_paz,2026-11-05,Frutas y Verduras,-0.047,-0.058,-0.046
 la_paz,2026-11-05,Granos y Hortalizas,0.220,0.220,0.728
-la_paz,2026-11-05,Lácteos y Derivados,2.138,2.138,2.168
+la_paz,2026-11-05,Lácteos y Derivados,2.138,2.138,2.165
 la_paz,2026-11-05,Panadería,0.320,0.319,0.320
 la_paz,2026-11-05,Pastelería y Masas Típicas,0.409,0.409,0.442
 santa_cruz,2026-11-05,Abarrotes,0.539,0.539,0.736
 santa_cruz,2026-11-05,Bazar,0.543,0.543,1.660
-santa_cruz,2026-11-05,Bebidas,1.031,1.031,1.112
+santa_cruz,2026-11-05,Bebidas,1.031,1.031,1.109
 santa_cruz,2026-11-05,Carnes,-0.064,-0.334,0.133
-santa_cruz,2026-11-05,Compuesto,1.027,1.013,1.281
+santa_cruz,2026-11-05,Compuesto,1.027,1.014,1.268
 santa_cruz,2026-11-05,Congelados,0.933,0.933,1.302
-santa_cruz,2026-11-05,Cuidado Personal,0.458,0.447,0.855
+santa_cruz,2026-11-05,Cuidado Personal,0.458,0.447,0.844
 santa_cruz,2026-11-05,Cuidado del Bebé,0.872,0.701,1.439
-santa_cruz,2026-11-05,Cuidado del Hogar,1.167,1.157,1.589
+santa_cruz,2026-11-05,Cuidado del Hogar,1.167,1.167,1.506
 santa_cruz,2026-11-05,Cuidados Otc,1.695,,
 santa_cruz,2026-11-05,Farmacia Otc,,,
-santa_cruz,2026-11-05,Fiambres,0.978,0.978,1.242
+santa_cruz,2026-11-05,Fiambres,0.978,0.978,1.209
 santa_cruz,2026-11-05,Frutas y Verduras,1.446,1.446,1.490
 santa_cruz,2026-11-05,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-05,Lácteos y Derivados,2.856,2.856,2.954
+santa_cruz,2026-11-05,Lácteos y Derivados,2.856,2.856,2.949
 santa_cruz,2026-11-05,Panadería,0.373,0.373,0.373
 santa_cruz,2026-11-05,Pastelería y Masas Típicas,0.517,0.517,0.548
-cochabamba,2026-11-06,Abarrotes,0.961,0.961,1.099
+cochabamba,2026-11-06,Abarrotes,0.961,0.961,1.121
 cochabamba,2026-11-06,Bazar,0.053,0.053,0.618
-cochabamba,2026-11-06,Bebidas,1.050,1.050,1.193
+cochabamba,2026-11-06,Bebidas,1.050,1.050,1.161
 cochabamba,2026-11-06,Carnes,2.806,2.718,3.867
-cochabamba,2026-11-06,Compuesto,1.086,1.073,1.379
-cochabamba,2026-11-06,Congelados,1.115,1.115,1.217
-cochabamba,2026-11-06,Cuidado Personal,-0.058,-0.124,0.269
-cochabamba,2026-11-06,Cuidado del Bebé,1.592,1.230,2.292
-cochabamba,2026-11-06,Cuidado del Hogar,1.564,1.564,2.061
-cochabamba,2026-11-06,Fiambres,0.470,0.470,1.044
+cochabamba,2026-11-06,Compuesto,1.086,1.064,1.435
+cochabamba,2026-11-06,Congelados,1.115,1.115,1.202
+cochabamba,2026-11-06,Cuidado Personal,-0.058,-0.211,0.263
+cochabamba,2026-11-06,Cuidado del Bebé,1.592,0.992,2.584
+cochabamba,2026-11-06,Cuidado del Hogar,1.564,1.564,2.062
+cochabamba,2026-11-06,Fiambres,0.470,0.470,1.366
 cochabamba,2026-11-06,Frutas y Verduras,-0.793,,
 cochabamba,2026-11-06,Granos y Hortalizas,0.150,0.150,0.654
-cochabamba,2026-11-06,Lácteos y Derivados,2.219,2.219,2.300
-cochabamba,2026-11-06,Panadería,1.257,1.257,1.277
+cochabamba,2026-11-06,Lácteos y Derivados,2.219,2.219,2.281
+cochabamba,2026-11-06,Panadería,1.257,1.257,1.270
 cochabamba,2026-11-06,Pastelería y Masas Típicas,0.217,0.216,0.217
-la_paz,2026-11-06,Abarrotes,0.792,0.792,0.866
+la_paz,2026-11-06,Abarrotes,0.792,0.792,0.868
 la_paz,2026-11-06,Bazar,0.108,0.108,0.340
-la_paz,2026-11-06,Bebidas,0.752,0.752,0.842
+la_paz,2026-11-06,Bebidas,0.752,0.752,0.835
 la_paz,2026-11-06,Carnes,1.498,1.089,2.280
-la_paz,2026-11-06,Compuesto,0.715,0.649,0.952
-la_paz,2026-11-06,Congelados,0.802,0.802,0.876
-la_paz,2026-11-06,Cuidado Personal,-0.541,-0.775,-0.223
-la_paz,2026-11-06,Cuidado del Bebé,1.349,0.585,2.432
-la_paz,2026-11-06,Cuidado del Hogar,1.586,1.586,2.022
-la_paz,2026-11-06,Fiambres,0.481,0.481,1.038
+la_paz,2026-11-06,Compuesto,0.715,0.656,0.954
+la_paz,2026-11-06,Congelados,0.802,0.802,0.880
+la_paz,2026-11-06,Cuidado Personal,-0.541,-0.691,-0.230
+la_paz,2026-11-06,Cuidado del Bebé,1.349,0.583,2.427
+la_paz,2026-11-06,Cuidado del Hogar,1.586,1.586,2.040
+la_paz,2026-11-06,Fiambres,0.481,0.481,1.063
 la_paz,2026-11-06,Frutas y Verduras,-0.047,-0.060,-0.045
 la_paz,2026-11-06,Granos y Hortalizas,0.220,0.220,0.829
-la_paz,2026-11-06,Lácteos y Derivados,2.293,2.293,2.329
+la_paz,2026-11-06,Lácteos y Derivados,2.293,2.293,2.326
 la_paz,2026-11-06,Panadería,0.320,0.319,0.320
 la_paz,2026-11-06,Pastelería y Masas Típicas,0.409,0.409,0.449
 santa_cruz,2026-11-06,Abarrotes,0.575,0.575,0.814
 santa_cruz,2026-11-06,Bazar,0.496,0.496,1.838
-santa_cruz,2026-11-06,Bebidas,0.947,0.947,1.044
+santa_cruz,2026-11-06,Bebidas,0.947,0.947,1.040
 santa_cruz,2026-11-06,Carnes,0.361,0.036,0.599
-santa_cruz,2026-11-06,Compuesto,0.970,0.953,1.274
+santa_cruz,2026-11-06,Compuesto,0.970,0.954,1.259
 santa_cruz,2026-11-06,Congelados,0.918,0.918,1.362
-santa_cruz,2026-11-06,Cuidado Personal,0.437,0.424,0.915
+santa_cruz,2026-11-06,Cuidado Personal,0.437,0.424,0.902
 santa_cruz,2026-11-06,Cuidado del Bebé,0.846,0.640,1.528
-santa_cruz,2026-11-06,Cuidado del Hogar,1.167,1.155,1.676
+santa_cruz,2026-11-06,Cuidado del Hogar,1.167,1.167,1.576
 santa_cruz,2026-11-06,Cuidados Otc,1.695,,
 santa_cruz,2026-11-06,Farmacia Otc,,,
-santa_cruz,2026-11-06,Fiambres,0.393,0.393,0.708
-santa_cruz,2026-11-06,Frutas y Verduras,1.446,1.446,1.499
+santa_cruz,2026-11-06,Fiambres,0.393,0.393,0.669
+santa_cruz,2026-11-06,Frutas y Verduras,1.446,1.446,1.498
 santa_cruz,2026-11-06,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-06,Lácteos y Derivados,2.755,2.755,2.872
+santa_cruz,2026-11-06,Lácteos y Derivados,2.755,2.755,2.867
 santa_cruz,2026-11-06,Panadería,0.373,0.373,0.373
 santa_cruz,2026-11-06,Pastelería y Masas Típicas,0.517,0.517,0.554
-cochabamba,2026-11-07,Abarrotes,0.988,0.988,1.150
+cochabamba,2026-11-07,Abarrotes,0.988,0.988,1.175
 cochabamba,2026-11-07,Bazar,0.053,0.053,0.712
-cochabamba,2026-11-07,Bebidas,1.057,1.057,1.225
+cochabamba,2026-11-07,Bebidas,1.057,1.057,1.187
 cochabamba,2026-11-07,Carnes,2.806,2.703,4.044
-cochabamba,2026-11-07,Compuesto,1.077,1.061,1.419
-cochabamba,2026-11-07,Congelados,1.113,1.113,1.231
-cochabamba,2026-11-07,Cuidado Personal,-0.015,-0.092,0.368
-cochabamba,2026-11-07,Cuidado del Bebé,1.607,1.184,2.424
-cochabamba,2026-11-07,Cuidado del Hogar,1.531,1.531,2.114
-cochabamba,2026-11-07,Fiambres,0.470,0.470,1.140
+cochabamba,2026-11-07,Compuesto,1.077,1.051,1.484
+cochabamba,2026-11-07,Congelados,1.113,1.113,1.215
+cochabamba,2026-11-07,Cuidado Personal,-0.015,-0.194,0.361
+cochabamba,2026-11-07,Cuidado del Bebé,1.607,0.906,2.765
+cochabamba,2026-11-07,Cuidado del Hogar,1.531,1.531,2.115
+cochabamba,2026-11-07,Fiambres,0.470,0.470,1.516
 cochabamba,2026-11-07,Frutas y Verduras,-0.793,,
 cochabamba,2026-11-07,Granos y Hortalizas,0.150,0.150,0.738
-cochabamba,2026-11-07,Lácteos y Derivados,2.143,2.143,2.237
-cochabamba,2026-11-07,Panadería,1.257,1.257,1.280
+cochabamba,2026-11-07,Lácteos y Derivados,2.143,2.143,2.215
+cochabamba,2026-11-07,Panadería,1.257,1.257,1.272
 cochabamba,2026-11-07,Pastelería y Masas Típicas,0.217,0.215,0.217
-la_paz,2026-11-07,Abarrotes,1.032,1.032,1.118
+la_paz,2026-11-07,Abarrotes,1.032,1.032,1.121
 la_paz,2026-11-07,Bazar,0.108,0.108,0.379
-la_paz,2026-11-07,Bebidas,0.702,0.702,0.811
+la_paz,2026-11-07,Bebidas,0.702,0.702,0.802
 la_paz,2026-11-07,Carnes,1.498,1.021,2.411
-la_paz,2026-11-07,Compuesto,0.789,0.712,1.066
-la_paz,2026-11-07,Congelados,0.800,0.800,0.887
-la_paz,2026-11-07,Cuidado Personal,-0.205,-0.478,0.169
-la_paz,2026-11-07,Cuidado del Bebé,1.309,0.415,2.577
-la_paz,2026-11-07,Cuidado del Hogar,1.598,1.598,2.108
-la_paz,2026-11-07,Fiambres,0.481,0.481,1.131
+la_paz,2026-11-07,Compuesto,0.789,0.720,1.069
+la_paz,2026-11-07,Congelados,0.800,0.800,0.891
+la_paz,2026-11-07,Cuidado Personal,-0.205,-0.380,0.160
+la_paz,2026-11-07,Cuidado del Bebé,1.309,0.413,2.571
+la_paz,2026-11-07,Cuidado del Hogar,1.598,1.598,2.129
+la_paz,2026-11-07,Fiambres,0.481,0.481,1.161
 la_paz,2026-11-07,Frutas y Verduras,0.189,0.174,0.192
 la_paz,2026-11-07,Granos y Hortalizas,0.349,0.349,1.061
-la_paz,2026-11-07,Lácteos y Derivados,2.293,2.293,2.334
+la_paz,2026-11-07,Lácteos y Derivados,2.293,2.293,2.331
 la_paz,2026-11-07,Panadería,0.320,0.319,0.320
 la_paz,2026-11-07,Pastelería y Masas Típicas,0.409,0.409,0.459
 santa_cruz,2026-11-07,Abarrotes,0.632,0.632,0.914
 santa_cruz,2026-11-07,Bazar,0.496,0.496,2.063
-santa_cruz,2026-11-07,Bebidas,0.774,0.774,0.887
+santa_cruz,2026-11-07,Bebidas,0.774,0.774,0.883
 santa_cruz,2026-11-07,Carnes,0.324,-0.055,0.602
-santa_cruz,2026-11-07,Compuesto,0.954,0.934,1.311
+santa_cruz,2026-11-07,Compuesto,0.954,0.936,1.293
 santa_cruz,2026-11-07,Congelados,0.947,0.947,1.465
-santa_cruz,2026-11-07,Cuidado Personal,0.453,0.438,1.013
+santa_cruz,2026-11-07,Cuidado Personal,0.453,0.438,0.998
 santa_cruz,2026-11-07,Cuidado del Bebé,0.851,0.607,1.663
-santa_cruz,2026-11-07,Cuidado del Hogar,1.055,1.042,1.651
+santa_cruz,2026-11-07,Cuidado del Hogar,1.055,1.055,1.534
 santa_cruz,2026-11-07,Cuidados Otc,1.695,,
 santa_cruz,2026-11-07,Farmacia Otc,,,
-santa_cruz,2026-11-07,Fiambres,0.368,0.368,0.737
+santa_cruz,2026-11-07,Fiambres,0.368,0.368,0.690
 santa_cruz,2026-11-07,Frutas y Verduras,1.446,1.446,1.507
 santa_cruz,2026-11-07,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-07,Lácteos y Derivados,2.753,2.753,2.890
+santa_cruz,2026-11-07,Lácteos y Derivados,2.753,2.753,2.884
 santa_cruz,2026-11-07,Panadería,0.373,0.373,0.373
 santa_cruz,2026-11-07,Pastelería y Masas Típicas,0.517,0.517,0.560
-cochabamba,2026-11-08,Abarrotes,0.880,0.880,1.064
+cochabamba,2026-11-08,Abarrotes,0.880,0.880,1.093
 cochabamba,2026-11-08,Bazar,0.053,0.053,0.807
-cochabamba,2026-11-08,Bebidas,1.057,1.057,1.250
+cochabamba,2026-11-08,Bebidas,1.057,1.057,1.205
 cochabamba,2026-11-08,Carnes,2.993,2.875,4.412
-cochabamba,2026-11-08,Compuesto,0.679,0.661,1.069
-cochabamba,2026-11-08,Congelados,0.352,0.352,0.487
-cochabamba,2026-11-08,Cuidado Personal,-0.047,-0.135,0.392
-cochabamba,2026-11-08,Cuidado del Bebé,1.607,1.124,2.541
+cochabamba,2026-11-08,Compuesto,0.679,0.650,1.143
+cochabamba,2026-11-08,Congelados,0.352,0.352,0.467
+cochabamba,2026-11-08,Cuidado Personal,-0.047,-0.252,0.384
+cochabamba,2026-11-08,Cuidado del Bebé,1.607,0.807,2.932
 cochabamba,2026-11-08,Cuidado del Hogar,1.528,1.528,2.197
-cochabamba,2026-11-08,Fiambres,0.470,0.470,1.236
+cochabamba,2026-11-08,Fiambres,0.470,0.470,1.667
 cochabamba,2026-11-08,Frutas y Verduras,-1.135,,
 cochabamba,2026-11-08,Granos y Hortalizas,0.150,0.150,0.822
-cochabamba,2026-11-08,Lácteos y Derivados,0.821,0.821,0.927
-cochabamba,2026-11-08,Panadería,1.257,1.257,1.283
+cochabamba,2026-11-08,Lácteos y Derivados,0.821,0.821,0.903
+cochabamba,2026-11-08,Panadería,1.257,1.257,1.274
 cochabamba,2026-11-08,Pastelería y Masas Típicas,0.217,0.215,0.217
-la_paz,2026-11-08,Abarrotes,1.032,1.032,1.131
+la_paz,2026-11-08,Abarrotes,1.032,1.032,1.134
 la_paz,2026-11-08,Bazar,0.108,0.108,0.418
-la_paz,2026-11-08,Bebidas,0.702,0.702,0.830
+la_paz,2026-11-08,Bebidas,0.702,0.702,0.820
 la_paz,2026-11-08,Carnes,1.498,0.953,2.542
-la_paz,2026-11-08,Compuesto,0.647,0.560,0.966
-la_paz,2026-11-08,Congelados,0.092,0.092,0.190
-la_paz,2026-11-08,Cuidado Personal,-0.193,-0.507,0.235
-la_paz,2026-11-08,Cuidado del Bebé,1.309,0.286,2.763
-la_paz,2026-11-08,Cuidado del Hogar,1.591,1.591,2.174
-la_paz,2026-11-08,Fiambres,0.481,0.481,1.224
+la_paz,2026-11-08,Compuesto,0.647,0.569,0.968
+la_paz,2026-11-08,Congelados,0.092,0.092,0.196
+la_paz,2026-11-08,Cuidado Personal,-0.193,-0.394,0.225
+la_paz,2026-11-08,Cuidado del Bebé,1.309,0.283,2.756
+la_paz,2026-11-08,Cuidado del Hogar,1.591,1.591,2.198
+la_paz,2026-11-08,Fiambres,0.481,0.481,1.258
 la_paz,2026-11-08,Frutas y Verduras,0.189,0.172,0.192
 la_paz,2026-11-08,Granos y Hortalizas,0.349,0.349,1.163
-la_paz,2026-11-08,Lácteos y Derivados,0.341,0.341,0.387
+la_paz,2026-11-08,Lácteos y Derivados,0.341,0.341,0.383
 la_paz,2026-11-08,Panadería,0.320,0.318,0.320
 la_paz,2026-11-08,Pastelería y Masas Típicas,0.409,0.409,0.470
 santa_cruz,2026-11-08,Abarrotes,0.625,0.625,0.950
 santa_cruz,2026-11-08,Bazar,0.496,0.496,2.289
-santa_cruz,2026-11-08,Bebidas,0.693,0.693,0.822
+santa_cruz,2026-11-08,Bebidas,0.693,0.693,0.817
 santa_cruz,2026-11-08,Carnes,0.721,0.286,1.040
-santa_cruz,2026-11-08,Compuesto,0.912,0.889,1.321
+santa_cruz,2026-11-08,Compuesto,0.912,0.891,1.300
 santa_cruz,2026-11-08,Congelados,1.005,1.005,1.597
-santa_cruz,2026-11-08,Cuidado Personal,0.444,0.427,1.087
+santa_cruz,2026-11-08,Cuidado Personal,0.444,0.427,1.070
 santa_cruz,2026-11-08,Cuidado del Bebé,0.851,0.568,1.792
-santa_cruz,2026-11-08,Cuidado del Hogar,1.066,1.050,1.749
+santa_cruz,2026-11-08,Cuidado del Hogar,1.066,1.066,1.615
 santa_cruz,2026-11-08,Cuidados Otc,1.695,,
 santa_cruz,2026-11-08,Farmacia Otc,,,
-santa_cruz,2026-11-08,Fiambres,0.394,0.394,0.815
+santa_cruz,2026-11-08,Fiambres,0.394,0.394,0.762
 santa_cruz,2026-11-08,Frutas y Verduras,0.902,0.902,0.971
 santa_cruz,2026-11-08,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-08,Lácteos y Derivados,2.481,2.481,2.637
+santa_cruz,2026-11-08,Lácteos y Derivados,2.481,2.481,2.630
 santa_cruz,2026-11-08,Panadería,0.373,0.373,0.373
 santa_cruz,2026-11-08,Pastelería y Masas Típicas,0.517,0.517,0.566
-cochabamba,2026-11-09,Abarrotes,0.864,0.864,1.072
+cochabamba,2026-11-09,Abarrotes,0.864,0.864,1.104
 cochabamba,2026-11-09,Bazar,0.053,0.053,0.901
-cochabamba,2026-11-09,Bebidas,1.005,1.005,1.222
+cochabamba,2026-11-09,Bebidas,1.005,1.005,1.171
 cochabamba,2026-11-09,Carnes,2.993,2.860,4.591
-cochabamba,2026-11-09,Compuesto,0.673,0.653,1.112
-cochabamba,2026-11-09,Congelados,0.352,0.352,0.504
-cochabamba,2026-11-09,Cuidado Personal,-0.047,-0.146,0.448
-cochabamba,2026-11-09,Cuidado del Bebé,1.607,1.064,2.659
+cochabamba,2026-11-09,Compuesto,0.673,0.640,1.196
+cochabamba,2026-11-09,Congelados,0.352,0.352,0.482
+cochabamba,2026-11-09,Cuidado Personal,-0.047,-0.279,0.439
+cochabamba,2026-11-09,Cuidado del Bebé,1.607,0.707,3.098
 cochabamba,2026-11-09,Cuidado del Hogar,1.528,1.528,2.283
-cochabamba,2026-11-09,Fiambres,0.470,0.470,1.333
+cochabamba,2026-11-09,Fiambres,0.470,0.470,1.817
 cochabamba,2026-11-09,Frutas y Verduras,-1.135,,
 cochabamba,2026-11-09,Granos y Hortalizas,0.150,0.150,0.906
-cochabamba,2026-11-09,Lácteos y Derivados,0.821,0.821,0.941
-cochabamba,2026-11-09,Panadería,1.257,1.257,1.286
+cochabamba,2026-11-09,Lácteos y Derivados,0.821,0.821,0.913
+cochabamba,2026-11-09,Panadería,1.257,1.257,1.276
 cochabamba,2026-11-09,Pastelería y Masas Típicas,0.217,0.215,0.217
-la_paz,2026-11-09,Abarrotes,1.030,1.030,1.141
+la_paz,2026-11-09,Abarrotes,1.030,1.030,1.145
 la_paz,2026-11-09,Bazar,0.108,0.108,0.457
-la_paz,2026-11-09,Bebidas,0.643,0.643,0.790
+la_paz,2026-11-09,Bebidas,0.643,0.643,0.778
 la_paz,2026-11-09,Carnes,1.498,0.885,2.674
-la_paz,2026-11-09,Compuesto,0.640,0.541,0.999
-la_paz,2026-11-09,Congelados,0.092,0.092,0.203
-la_paz,2026-11-09,Cuidado Personal,-0.193,-0.546,0.289
-la_paz,2026-11-09,Cuidado del Bebé,1.309,0.156,2.949
-la_paz,2026-11-09,Cuidado del Hogar,1.591,1.591,2.248
-la_paz,2026-11-09,Fiambres,0.481,0.481,1.317
+la_paz,2026-11-09,Compuesto,0.640,0.551,1.002
+la_paz,2026-11-09,Congelados,0.092,0.092,0.209
+la_paz,2026-11-09,Cuidado Personal,-0.193,-0.419,0.278
+la_paz,2026-11-09,Cuidado del Bebé,1.309,0.154,2.942
+la_paz,2026-11-09,Cuidado del Hogar,1.591,1.591,2.275
+la_paz,2026-11-09,Fiambres,0.481,0.481,1.356
 la_paz,2026-11-09,Frutas y Verduras,0.189,0.170,0.193
 la_paz,2026-11-09,Granos y Hortalizas,0.349,0.349,1.265
-la_paz,2026-11-09,Lácteos y Derivados,0.341,0.341,0.393
+la_paz,2026-11-09,Lácteos y Derivados,0.341,0.341,0.389
 la_paz,2026-11-09,Panadería,0.320,0.318,0.320
 la_paz,2026-11-09,Pastelería y Masas Típicas,0.409,0.409,0.480
 santa_cruz,2026-11-09,Abarrotes,0.625,0.625,0.992
 santa_cruz,2026-11-09,Bazar,0.496,0.496,2.515
-santa_cruz,2026-11-09,Bebidas,0.693,0.693,0.838
+santa_cruz,2026-11-09,Bebidas,0.693,0.693,0.833
 santa_cruz,2026-11-09,Carnes,0.721,0.232,1.079
-santa_cruz,2026-11-09,Compuesto,0.912,0.886,1.373
+santa_cruz,2026-11-09,Compuesto,0.912,0.888,1.350
 santa_cruz,2026-11-09,Congelados,1.005,1.005,1.671
-santa_cruz,2026-11-09,Cuidado Personal,0.444,0.424,1.169
+santa_cruz,2026-11-09,Cuidado Personal,0.444,0.424,1.150
 santa_cruz,2026-11-09,Cuidado del Bebé,0.851,0.530,1.921
-santa_cruz,2026-11-09,Cuidado del Hogar,1.066,1.048,1.836
+santa_cruz,2026-11-09,Cuidado del Hogar,1.066,1.066,1.685
 santa_cruz,2026-11-09,Cuidados Otc,1.695,,
 santa_cruz,2026-11-09,Farmacia Otc,,,
-santa_cruz,2026-11-09,Fiambres,0.394,0.394,0.868
-santa_cruz,2026-11-09,Frutas y Verduras,0.902,0.902,0.980
+santa_cruz,2026-11-09,Fiambres,0.394,0.394,0.808
+santa_cruz,2026-11-09,Frutas y Verduras,0.902,0.902,0.979
 santa_cruz,2026-11-09,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-09,Lácteos y Derivados,2.481,2.481,2.656
+santa_cruz,2026-11-09,Lácteos y Derivados,2.481,2.481,2.649
 santa_cruz,2026-11-09,Panadería,0.373,0.373,0.373
 santa_cruz,2026-11-09,Pastelería y Masas Típicas,0.517,0.517,0.572
-cochabamba,2026-11-10,Abarrotes,0.686,0.686,0.916
+cochabamba,2026-11-10,Abarrotes,0.686,0.686,0.952
 cochabamba,2026-11-10,Bazar,-0.130,-0.130,0.812
-cochabamba,2026-11-10,Bebidas,0.868,0.868,1.110
+cochabamba,2026-11-10,Bebidas,0.868,0.868,1.053
 cochabamba,2026-11-10,Carnes,3.155,3.008,4.935
-cochabamba,2026-11-10,Compuesto,0.495,0.473,0.983
-cochabamba,2026-11-10,Congelados,0.328,0.328,0.497
-cochabamba,2026-11-10,Cuidado Personal,0.147,0.036,0.702
-cochabamba,2026-11-10,Cuidado del Bebé,-0.197,-0.792,0.956
+cochabamba,2026-11-10,Compuesto,0.495,0.459,1.076
+cochabamba,2026-11-10,Congelados,0.328,0.328,0.473
+cochabamba,2026-11-10,Cuidado Personal,0.147,-0.112,0.691
+cochabamba,2026-11-10,Cuidado del Bebé,-0.197,-1.183,1.439
 cochabamba,2026-11-10,Cuidado del Hogar,1.557,1.557,2.400
-cochabamba,2026-11-10,Fiambres,0.132,0.132,1.091
+cochabamba,2026-11-10,Fiambres,0.132,0.132,1.629
 cochabamba,2026-11-10,Frutas y Verduras,-1.614,,
 cochabamba,2026-11-10,Granos y Hortalizas,0.150,0.150,0.991
-cochabamba,2026-11-10,Lácteos y Derivados,0.563,0.563,0.696
-cochabamba,2026-11-10,Panadería,1.257,1.257,1.290
+cochabamba,2026-11-10,Lácteos y Derivados,0.563,0.563,0.665
+cochabamba,2026-11-10,Panadería,1.257,1.257,1.278
 cochabamba,2026-11-10,Pastelería y Masas Típicas,0.217,0.215,0.217
-la_paz,2026-11-10,Abarrotes,0.689,0.689,0.813
+la_paz,2026-11-10,Abarrotes,0.689,0.689,0.817
 la_paz,2026-11-10,Bazar,0.084,0.084,0.472
-la_paz,2026-11-10,Bebidas,0.401,0.401,0.568
+la_paz,2026-11-10,Bebidas,0.401,0.401,0.555
 la_paz,2026-11-10,Carnes,2.870,2.179,4.195
-la_paz,2026-11-10,Compuesto,0.522,0.412,0.923
-la_paz,2026-11-10,Congelados,0.010,0.010,0.133
-la_paz,2026-11-10,Cuidado Personal,-0.165,-0.559,0.374
-la_paz,2026-11-10,Cuidado del Bebé,-0.036,-1.314,1.786
-la_paz,2026-11-10,Cuidado del Hogar,1.538,1.538,2.269
-la_paz,2026-11-10,Fiambres,-0.027,-0.027,0.898
+la_paz,2026-11-10,Compuesto,0.522,0.424,0.926
+la_paz,2026-11-10,Congelados,0.010,0.010,0.140
+la_paz,2026-11-10,Cuidado Personal,-0.165,-0.417,0.361
+la_paz,2026-11-10,Cuidado del Bebé,-0.036,-1.317,1.777
+la_paz,2026-11-10,Cuidado del Hogar,1.538,1.538,2.300
+la_paz,2026-11-10,Fiambres,-0.027,-0.027,0.941
 la_paz,2026-11-10,Frutas y Verduras,-0.184,-0.205,-0.180
 la_paz,2026-11-10,Granos y Hortalizas,0.349,0.349,1.367
-la_paz,2026-11-10,Lácteos y Derivados,-0.104,-0.104,-0.043
+la_paz,2026-11-10,Lácteos y Derivados,-0.104,-0.104,-0.048
 la_paz,2026-11-10,Panadería,0.320,0.318,0.320
 la_paz,2026-11-10,Pastelería y Masas Típicas,0.409,0.409,0.491
 santa_cruz,2026-11-10,Abarrotes,0.621,0.621,1.031
 santa_cruz,2026-11-10,Bazar,0.683,0.683,2.932
-santa_cruz,2026-11-10,Bebidas,0.723,0.723,0.886
+santa_cruz,2026-11-10,Bebidas,0.723,0.723,0.880
 santa_cruz,2026-11-10,Carnes,0.573,0.031,0.971
-santa_cruz,2026-11-10,Compuesto,0.666,0.637,1.179
+santa_cruz,2026-11-10,Compuesto,0.666,0.639,1.153
 santa_cruz,2026-11-10,Congelados,0.740,0.740,1.479
-santa_cruz,2026-11-10,Cuidado Personal,0.973,0.951,1.787
+santa_cruz,2026-11-10,Cuidado Personal,0.973,0.951,1.766
 santa_cruz,2026-11-10,Cuidado del Bebé,1.020,0.658,2.227
-santa_cruz,2026-11-10,Cuidado del Hogar,1.233,1.213,2.093
+santa_cruz,2026-11-10,Cuidado del Hogar,1.233,1.233,1.924
 santa_cruz,2026-11-10,Cuidados Otc,1.695,,
 santa_cruz,2026-11-10,Farmacia Otc,0.000,,
-santa_cruz,2026-11-10,Fiambres,0.608,0.608,1.136
+santa_cruz,2026-11-10,Fiambres,0.608,0.608,1.069
 santa_cruz,2026-11-10,Frutas y Verduras,-0.707,-0.707,-0.622
 santa_cruz,2026-11-10,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-10,Lácteos y Derivados,0.403,0.403,0.594
+santa_cruz,2026-11-10,Lácteos y Derivados,0.403,0.403,0.586
 santa_cruz,2026-11-10,Panadería,0.370,0.370,0.370
 santa_cruz,2026-11-10,Pastelería y Masas Típicas,0.630,0.630,0.691
-cochabamba,2026-11-11,Abarrotes,0.686,0.686,0.940
+cochabamba,2026-11-11,Abarrotes,0.686,0.686,0.979
 cochabamba,2026-11-11,Bazar,-0.367,-0.367,0.666
-cochabamba,2026-11-11,Bebidas,0.867,0.867,1.134
+cochabamba,2026-11-11,Bebidas,0.867,0.867,1.071
 cochabamba,2026-11-11,Carnes,3.155,2.993,5.114
-cochabamba,2026-11-11,Compuesto,0.487,0.463,1.026
-cochabamba,2026-11-11,Congelados,0.328,0.328,0.514
-cochabamba,2026-11-11,Cuidado Personal,0.148,0.025,0.761
-cochabamba,2026-11-11,Cuidado del Bebé,-0.197,-0.854,1.077
+cochabamba,2026-11-11,Compuesto,0.487,0.447,1.128
+cochabamba,2026-11-11,Congelados,0.328,0.328,0.487
+cochabamba,2026-11-11,Cuidado Personal,0.148,-0.138,0.748
+cochabamba,2026-11-11,Cuidado del Bebé,-0.197,-1.285,1.611
 cochabamba,2026-11-11,Cuidado del Hogar,1.574,1.574,2.504
-cochabamba,2026-11-11,Fiambres,0.132,0.132,1.190
+cochabamba,2026-11-11,Fiambres,0.132,0.132,1.784
 cochabamba,2026-11-11,Frutas y Verduras,-1.614,,
 cochabamba,2026-11-11,Granos y Hortalizas,0.150,0.150,1.075
-cochabamba,2026-11-11,Lácteos y Derivados,0.566,0.566,0.711
-cochabamba,2026-11-11,Panadería,1.257,1.257,1.294
+cochabamba,2026-11-11,Lácteos y Derivados,0.566,0.566,0.677
+cochabamba,2026-11-11,Panadería,1.257,1.257,1.281
 cochabamba,2026-11-11,Pastelería y Masas Típicas,0.217,0.214,0.217
-la_paz,2026-11-11,Abarrotes,0.681,0.681,0.819
+la_paz,2026-11-11,Abarrotes,0.681,0.681,0.823
 la_paz,2026-11-11,Bazar,0.043,0.043,0.471
-la_paz,2026-11-11,Bebidas,0.474,0.474,0.660
+la_paz,2026-11-11,Bebidas,0.474,0.474,0.645
 la_paz,2026-11-11,Carnes,2.870,2.111,4.328
-la_paz,2026-11-11,Compuesto,0.504,0.383,0.947
-la_paz,2026-11-11,Congelados,0.010,0.010,0.145
-la_paz,2026-11-11,Cuidado Personal,-0.165,-0.600,0.429
-la_paz,2026-11-11,Cuidado del Bebé,-0.036,-1.454,1.989
-la_paz,2026-11-11,Cuidado del Hogar,1.538,1.538,2.345
-la_paz,2026-11-11,Fiambres,0.033,0.033,1.051
+la_paz,2026-11-11,Compuesto,0.504,0.395,0.950
+la_paz,2026-11-11,Congelados,0.010,0.010,0.153
+la_paz,2026-11-11,Cuidado Personal,-0.165,-0.443,0.415
+la_paz,2026-11-11,Cuidado del Bebé,-0.036,-1.458,1.980
+la_paz,2026-11-11,Cuidado del Hogar,1.538,1.538,2.378
+la_paz,2026-11-11,Fiambres,0.033,0.033,1.098
 la_paz,2026-11-11,Frutas y Verduras,-0.561,-0.585,-0.557
 la_paz,2026-11-11,Granos y Hortalizas,0.349,0.349,1.470
-la_paz,2026-11-11,Lácteos y Derivados,-0.104,-0.104,-0.034
+la_paz,2026-11-11,Lácteos y Derivados,-0.104,-0.104,-0.039
 la_paz,2026-11-11,Panadería,0.320,0.318,0.320
 la_paz,2026-11-11,Pastelería y Masas Típicas,0.409,0.409,0.501
 santa_cruz,2026-11-11,Abarrotes,0.572,0.572,1.024
 santa_cruz,2026-11-11,Bazar,0.683,0.683,3.160
-santa_cruz,2026-11-11,Bebidas,0.723,0.723,0.903
+santa_cruz,2026-11-11,Bebidas,0.723,0.723,0.896
 santa_cruz,2026-11-11,Carnes,-0.310,-0.901,0.124
-santa_cruz,2026-11-11,Compuesto,0.636,0.604,1.202
+santa_cruz,2026-11-11,Compuesto,0.636,0.607,1.173
 santa_cruz,2026-11-11,Congelados,0.740,0.740,1.553
-santa_cruz,2026-11-11,Cuidado Personal,0.903,0.878,1.802
+santa_cruz,2026-11-11,Cuidado Personal,0.903,0.878,1.778
 santa_cruz,2026-11-11,Cuidado del Bebé,0.961,0.559,2.302
-santa_cruz,2026-11-11,Cuidado del Hogar,1.217,1.196,2.166
+santa_cruz,2026-11-11,Cuidado del Hogar,1.217,1.217,1.980
 santa_cruz,2026-11-11,Cuidados Otc,1.695,,
 santa_cruz,2026-11-11,Farmacia Otc,0.000,,
-santa_cruz,2026-11-11,Fiambres,0.608,0.608,1.189
+santa_cruz,2026-11-11,Fiambres,0.608,0.608,1.115
 santa_cruz,2026-11-11,Frutas y Verduras,-0.707,-0.707,-0.614
 santa_cruz,2026-11-11,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-11,Lácteos y Derivados,0.403,0.403,0.613
+santa_cruz,2026-11-11,Lácteos y Derivados,0.403,0.403,0.604
 santa_cruz,2026-11-11,Panadería,0.370,0.370,0.370
 santa_cruz,2026-11-11,Pastelería y Masas Típicas,0.630,0.630,0.697
-cochabamba,2026-11-12,Abarrotes,0.684,0.684,0.962
+cochabamba,2026-11-12,Abarrotes,0.684,0.684,1.005
 cochabamba,2026-11-12,Bazar,-0.367,-0.367,0.760
-cochabamba,2026-11-12,Bebidas,0.807,0.807,1.098
+cochabamba,2026-11-12,Bebidas,0.807,0.807,1.029
 cochabamba,2026-11-12,Carnes,3.193,3.016,5.333
-cochabamba,2026-11-12,Compuesto,0.417,0.391,1.006
-cochabamba,2026-11-12,Congelados,0.266,0.266,0.469
-cochabamba,2026-11-12,Cuidado Personal,0.143,0.009,0.816
-cochabamba,2026-11-12,Cuidado del Bebé,-0.197,-0.916,1.198
-cochabamba,2026-11-12,Cuidado del Hogar,1.743,1.743,2.762
-cochabamba,2026-11-12,Fiambres,0.132,0.132,1.289
+cochabamba,2026-11-12,Compuesto,0.417,0.374,1.118
+cochabamba,2026-11-12,Congelados,0.266,0.266,0.439
+cochabamba,2026-11-12,Cuidado Personal,0.143,-0.170,0.801
+cochabamba,2026-11-12,Cuidado del Bebé,-0.197,-1.387,1.783
+cochabamba,2026-11-12,Cuidado del Hogar,1.743,1.743,2.763
+cochabamba,2026-11-12,Fiambres,0.132,0.132,1.940
 cochabamba,2026-11-12,Frutas y Verduras,1.931,,
 cochabamba,2026-11-12,Granos y Hortalizas,0.150,0.150,1.160
-cochabamba,2026-11-12,Lácteos y Derivados,-0.365,-0.365,-0.206
-cochabamba,2026-11-12,Panadería,1.257,1.257,1.297
+cochabamba,2026-11-12,Lácteos y Derivados,-0.365,-0.365,-0.245
+cochabamba,2026-11-12,Panadería,1.257,1.257,1.283
 cochabamba,2026-11-12,Pastelería y Masas Típicas,0.217,0.214,0.217
-la_paz,2026-11-12,Abarrotes,0.703,0.703,0.855
+la_paz,2026-11-12,Abarrotes,0.703,0.703,0.859
 la_paz,2026-11-12,Bazar,0.043,0.043,0.517
-la_paz,2026-11-12,Bebidas,0.627,0.627,0.832
+la_paz,2026-11-12,Bebidas,0.627,0.627,0.816
 la_paz,2026-11-12,Carnes,4.115,3.277,5.727
-la_paz,2026-11-12,Compuesto,0.622,0.488,1.107
-la_paz,2026-11-12,Congelados,0.010,0.010,0.158
-la_paz,2026-11-12,Cuidado Personal,-0.162,-0.638,0.490
-la_paz,2026-11-12,Cuidado del Bebé,-0.036,-1.597,2.197
-la_paz,2026-11-12,Cuidado del Hogar,1.589,1.589,2.472
-la_paz,2026-11-12,Fiambres,0.035,0.035,1.146
+la_paz,2026-11-12,Compuesto,0.622,0.502,1.111
+la_paz,2026-11-12,Congelados,0.010,0.010,0.166
+la_paz,2026-11-12,Cuidado Personal,-0.162,-0.467,0.475
+la_paz,2026-11-12,Cuidado del Bebé,-0.036,-1.601,2.187
+la_paz,2026-11-12,Cuidado del Hogar,1.589,1.589,2.508
+la_paz,2026-11-12,Fiambres,0.035,0.035,1.197
 la_paz,2026-11-12,Frutas y Verduras,-0.391,-0.417,-0.387
 la_paz,2026-11-12,Granos y Hortalizas,0.349,0.349,1.572
-la_paz,2026-11-12,Lácteos y Derivados,-0.068,-0.068,0.013
+la_paz,2026-11-12,Lácteos y Derivados,-0.068,-0.068,0.006
 la_paz,2026-11-12,Panadería,0.320,0.318,0.320
 la_paz,2026-11-12,Pastelería y Masas Típicas,0.409,0.409,0.512
 santa_cruz,2026-11-12,Abarrotes,0.442,0.442,0.937
 santa_cruz,2026-11-12,Bazar,0.683,0.683,3.388
-santa_cruz,2026-11-12,Bebidas,0.718,0.718,0.914
+santa_cruz,2026-11-12,Bebidas,0.718,0.718,0.906
 santa_cruz,2026-11-12,Carnes,1.128,0.474,1.608
-santa_cruz,2026-11-12,Compuesto,0.665,0.630,1.284
+santa_cruz,2026-11-12,Compuesto,0.665,0.632,1.253
 santa_cruz,2026-11-12,Congelados,0.725,0.725,1.612
-santa_cruz,2026-11-12,Cuidado Personal,1.261,1.234,2.255
+santa_cruz,2026-11-12,Cuidado Personal,1.261,1.234,2.229
 santa_cruz,2026-11-12,Cuidado del Bebé,0.950,0.507,2.426
-santa_cruz,2026-11-12,Cuidado del Hogar,1.274,1.250,2.312
+santa_cruz,2026-11-12,Cuidado del Hogar,1.274,1.274,2.108
 santa_cruz,2026-11-12,Cuidados Otc,1.695,,
 santa_cruz,2026-11-12,Farmacia Otc,0.000,,
-santa_cruz,2026-11-12,Fiambres,0.645,0.645,1.278
+santa_cruz,2026-11-12,Fiambres,0.645,0.645,1.199
 santa_cruz,2026-11-12,Frutas y Verduras,-0.684,-0.684,-0.582
 santa_cruz,2026-11-12,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-12,Lácteos y Derivados,0.289,0.289,0.517
+santa_cruz,2026-11-12,Lácteos y Derivados,0.289,0.289,0.508
 santa_cruz,2026-11-12,Panadería,0.373,0.373,0.373
 santa_cruz,2026-11-12,Pastelería y Masas Típicas,0.607,0.607,0.680
-cochabamba,2026-11-13,Abarrotes,0.684,0.684,0.986
+cochabamba,2026-11-13,Abarrotes,0.684,0.684,1.033
 cochabamba,2026-11-13,Bazar,-0.367,-0.367,0.855
-cochabamba,2026-11-13,Bebidas,0.803,0.803,1.119
+cochabamba,2026-11-13,Bebidas,0.803,0.803,1.043
 cochabamba,2026-11-13,Carnes,3.193,3.002,5.514
-cochabamba,2026-11-13,Compuesto,0.437,0.409,1.076
-cochabamba,2026-11-13,Congelados,0.266,0.266,0.486
-cochabamba,2026-11-13,Cuidado Personal,0.133,-0.014,0.865
-cochabamba,2026-11-13,Cuidado del Bebé,-0.191,-0.972,1.325
-cochabamba,2026-11-13,Cuidado del Hogar,1.743,1.743,2.850
-cochabamba,2026-11-13,Fiambres,0.132,0.132,1.388
+cochabamba,2026-11-13,Compuesto,0.437,0.390,1.197
+cochabamba,2026-11-13,Congelados,0.266,0.266,0.454
+cochabamba,2026-11-13,Cuidado Personal,0.133,-0.207,0.847
+cochabamba,2026-11-13,Cuidado del Bebé,-0.191,-1.483,1.961
+cochabamba,2026-11-13,Cuidado del Hogar,1.743,1.743,2.851
+cochabamba,2026-11-13,Fiambres,0.132,0.132,2.096
 cochabamba,2026-11-13,Frutas y Verduras,2.718,,
 cochabamba,2026-11-13,Granos y Hortalizas,0.150,0.150,1.244
-cochabamba,2026-11-13,Lácteos y Derivados,-0.365,-0.365,-0.191
-cochabamba,2026-11-13,Panadería,1.257,1.257,1.301
+cochabamba,2026-11-13,Lácteos y Derivados,-0.365,-0.365,-0.234
+cochabamba,2026-11-13,Panadería,1.257,1.257,1.285
 cochabamba,2026-11-13,Pastelería y Masas Típicas,0.217,0.214,0.217
-la_paz,2026-11-13,Abarrotes,0.704,0.704,0.870
+la_paz,2026-11-13,Abarrotes,0.704,0.704,0.874
 la_paz,2026-11-13,Bazar,0.043,0.043,0.564
-la_paz,2026-11-13,Bebidas,0.625,0.625,0.850
+la_paz,2026-11-13,Bebidas,0.625,0.625,0.832
 la_paz,2026-11-13,Carnes,4.115,3.208,5.862
-la_paz,2026-11-13,Compuesto,0.588,0.443,1.117
-la_paz,2026-11-13,Congelados,0.010,0.010,0.170
-la_paz,2026-11-13,Cuidado Personal,-0.189,-0.708,0.520
-la_paz,2026-11-13,Cuidado del Bebé,-0.033,-1.738,2.409
-la_paz,2026-11-13,Cuidado del Hogar,1.589,1.589,2.547
-la_paz,2026-11-13,Fiambres,-0.262,-0.262,0.939
+la_paz,2026-11-13,Compuesto,0.588,0.458,1.121
+la_paz,2026-11-13,Congelados,0.010,0.010,0.179
+la_paz,2026-11-13,Cuidado Personal,-0.189,-0.521,0.503
+la_paz,2026-11-13,Cuidado del Bebé,-0.033,-1.742,2.398
+la_paz,2026-11-13,Cuidado del Hogar,1.589,1.589,2.587
+la_paz,2026-11-13,Fiambres,-0.262,-0.262,0.994
 la_paz,2026-11-13,Frutas y Verduras,-0.535,-0.563,-0.530
 la_paz,2026-11-13,Granos y Hortalizas,0.349,0.349,1.675
-la_paz,2026-11-13,Lácteos y Derivados,-0.139,-0.139,-0.048
+la_paz,2026-11-13,Lácteos y Derivados,-0.139,-0.139,-0.055
 la_paz,2026-11-13,Panadería,0.320,0.318,0.320
 la_paz,2026-11-13,Pastelería y Masas Típicas,0.409,0.409,0.522
 santa_cruz,2026-11-13,Abarrotes,0.430,0.430,0.969
 santa_cruz,2026-11-13,Bazar,0.683,0.683,3.617
-santa_cruz,2026-11-13,Bebidas,0.718,0.718,0.931
+santa_cruz,2026-11-13,Bebidas,0.718,0.718,0.923
 santa_cruz,2026-11-13,Carnes,2.173,1.458,2.699
-santa_cruz,2026-11-13,Compuesto,0.729,0.691,1.402
+santa_cruz,2026-11-13,Compuesto,0.729,0.694,1.368
 santa_cruz,2026-11-13,Congelados,0.725,0.725,1.685
-santa_cruz,2026-11-13,Cuidado Personal,1.388,1.358,2.476
+santa_cruz,2026-11-13,Cuidado Personal,1.388,1.358,2.448
 santa_cruz,2026-11-13,Cuidado del Bebé,1.518,1.032,3.138
-santa_cruz,2026-11-13,Cuidado del Hogar,1.274,1.248,2.401
+santa_cruz,2026-11-13,Cuidado del Hogar,1.274,1.274,2.180
 santa_cruz,2026-11-13,Cuidados Otc,1.695,,
 santa_cruz,2026-11-13,Farmacia Otc,0.000,,
-santa_cruz,2026-11-13,Fiambres,0.645,0.645,1.331
+santa_cruz,2026-11-13,Fiambres,0.645,0.645,1.245
 santa_cruz,2026-11-13,Frutas y Verduras,0.630,0.630,0.742
 santa_cruz,2026-11-13,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-13,Lácteos y Derivados,0.101,0.101,0.348
+santa_cruz,2026-11-13,Lácteos y Derivados,0.101,0.101,0.338
 santa_cruz,2026-11-13,Panadería,0.373,0.373,0.373
 santa_cruz,2026-11-13,Pastelería y Masas Típicas,0.607,0.607,0.686
-cochabamba,2026-11-14,Abarrotes,0.659,0.659,0.986
+cochabamba,2026-11-14,Abarrotes,0.659,0.659,1.037
 cochabamba,2026-11-14,Bazar,-0.367,-0.367,0.950
-cochabamba,2026-11-14,Bebidas,0.803,0.803,1.144
+cochabamba,2026-11-14,Bebidas,0.803,0.803,1.062
 cochabamba,2026-11-14,Carnes,4.943,4.734,7.487
-cochabamba,2026-11-14,Compuesto,0.462,0.431,1.153
-cochabamba,2026-11-14,Congelados,0.266,0.266,0.503
-cochabamba,2026-11-14,Cuidado Personal,0.172,0.013,0.969
-cochabamba,2026-11-14,Cuidado del Bebé,-0.191,-1.034,1.448
-cochabamba,2026-11-14,Cuidado del Hogar,1.794,1.794,2.996
-cochabamba,2026-11-14,Fiambres,0.132,0.132,1.487
+cochabamba,2026-11-14,Compuesto,0.462,0.410,1.283
+cochabamba,2026-11-14,Congelados,0.266,0.266,0.468
+cochabamba,2026-11-14,Cuidado Personal,0.172,-0.196,0.947
+cochabamba,2026-11-14,Cuidado del Bebé,-0.191,-1.585,2.133
+cochabamba,2026-11-14,Cuidado del Hogar,1.794,1.794,2.997
+cochabamba,2026-11-14,Fiambres,0.132,0.132,2.251
 cochabamba,2026-11-14,Frutas y Verduras,2.858,,
 cochabamba,2026-11-14,Granos y Hortalizas,0.150,0.150,1.329
-cochabamba,2026-11-14,Lácteos y Derivados,-0.595,-0.595,-0.406
-cochabamba,2026-11-14,Panadería,1.257,1.257,1.305
+cochabamba,2026-11-14,Lácteos y Derivados,-0.595,-0.595,-0.454
+cochabamba,2026-11-14,Panadería,1.257,1.257,1.288
 cochabamba,2026-11-14,Pastelería y Masas Típicas,0.217,0.214,0.217
-la_paz,2026-11-14,Abarrotes,0.664,0.664,0.845
+la_paz,2026-11-14,Abarrotes,0.664,0.664,0.849
 la_paz,2026-11-14,Bazar,0.043,0.043,0.611
-la_paz,2026-11-14,Bebidas,0.625,0.625,0.869
+la_paz,2026-11-14,Bebidas,0.625,0.625,0.850
 la_paz,2026-11-14,Carnes,4.115,3.139,5.998
-la_paz,2026-11-14,Compuesto,0.604,0.448,1.176
-la_paz,2026-11-14,Congelados,-0.022,-0.022,0.150
-la_paz,2026-11-14,Cuidado Personal,-0.199,-0.759,0.569
-la_paz,2026-11-14,Cuidado del Bebé,-0.033,-1.880,2.618
-la_paz,2026-11-14,Cuidado del Hogar,1.628,1.628,2.662
-la_paz,2026-11-14,Fiambres,-0.262,-0.262,1.032
+la_paz,2026-11-14,Compuesto,0.604,0.464,1.180
+la_paz,2026-11-14,Congelados,-0.022,-0.022,0.160
+la_paz,2026-11-14,Cuidado Personal,-0.199,-0.557,0.551
+la_paz,2026-11-14,Cuidado del Bebé,-0.033,-1.885,2.606
+la_paz,2026-11-14,Cuidado del Hogar,1.628,1.628,2.704
+la_paz,2026-11-14,Fiambres,-0.262,-0.262,1.092
 la_paz,2026-11-14,Frutas y Verduras,-0.221,-0.252,-0.216
 la_paz,2026-11-14,Granos y Hortalizas,0.254,0.254,1.681
-la_paz,2026-11-14,Lácteos y Derivados,-0.122,-0.122,-0.020
+la_paz,2026-11-14,Lácteos y Derivados,-0.122,-0.122,-0.028
 la_paz,2026-11-14,Panadería,0.320,0.318,0.320
 la_paz,2026-11-14,Pastelería y Masas Típicas,0.409,0.409,0.532
 santa_cruz,2026-11-14,Abarrotes,0.415,0.415,0.998
 santa_cruz,2026-11-14,Bazar,0.683,0.683,3.846
-santa_cruz,2026-11-14,Bebidas,0.715,0.715,0.945
+santa_cruz,2026-11-14,Bebidas,0.715,0.715,0.936
 santa_cruz,2026-11-14,Carnes,3.216,2.437,3.788
-santa_cruz,2026-11-14,Compuesto,0.745,0.704,1.473
+santa_cruz,2026-11-14,Compuesto,0.745,0.707,1.436
 santa_cruz,2026-11-14,Congelados,0.714,0.714,1.748
-santa_cruz,2026-11-14,Cuidado Personal,1.424,1.391,2.604
+santa_cruz,2026-11-14,Cuidado Personal,1.424,1.391,2.574
 santa_cruz,2026-11-14,Cuidado del Bebé,1.647,1.120,3.407
-santa_cruz,2026-11-14,Cuidado del Hogar,1.275,1.248,2.494
+santa_cruz,2026-11-14,Cuidado del Hogar,1.275,1.275,2.254
 santa_cruz,2026-11-14,Cuidados Otc,1.695,,
 santa_cruz,2026-11-14,Farmacia Otc,0.000,,
-santa_cruz,2026-11-14,Fiambres,0.624,0.624,1.363
+santa_cruz,2026-11-14,Fiambres,0.624,0.624,1.270
 santa_cruz,2026-11-14,Frutas y Verduras,0.630,0.630,0.751
 santa_cruz,2026-11-14,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-14,Lácteos y Derivados,0.069,0.069,0.336
+santa_cruz,2026-11-14,Lácteos y Derivados,0.069,0.069,0.325
 santa_cruz,2026-11-14,Panadería,0.373,0.373,0.373
 santa_cruz,2026-11-14,Pastelería y Masas Típicas,0.607,0.607,0.692
-cochabamba,2026-11-15,Abarrotes,0.659,0.659,1.011
+cochabamba,2026-11-15,Abarrotes,0.659,0.659,1.067
 cochabamba,2026-11-15,Bazar,-0.367,-0.367,1.044
-cochabamba,2026-11-15,Bebidas,0.808,0.808,1.175
+cochabamba,2026-11-15,Bebidas,0.808,0.808,1.087
 cochabamba,2026-11-15,Carnes,5.347,5.122,8.086
-cochabamba,2026-11-15,Compuesto,0.392,0.359,1.134
-cochabamba,2026-11-15,Congelados,0.266,0.266,0.520
-cochabamba,2026-11-15,Cuidado Personal,0.172,-0.000,1.034
-cochabamba,2026-11-15,Cuidado del Bebé,-0.235,-1.140,1.527
-cochabamba,2026-11-15,Cuidado del Hogar,1.780,1.780,3.075
-cochabamba,2026-11-15,Fiambres,0.167,0.167,1.622
+cochabamba,2026-11-15,Compuesto,0.392,0.337,1.273
+cochabamba,2026-11-15,Congelados,0.266,0.266,0.483
+cochabamba,2026-11-15,Cuidado Personal,0.172,-0.225,1.008
+cochabamba,2026-11-15,Cuidado del Bebé,-0.235,-1.729,2.262
+cochabamba,2026-11-15,Cuidado del Hogar,1.780,1.780,3.076
+cochabamba,2026-11-15,Fiambres,0.167,0.167,2.443
 cochabamba,2026-11-15,Frutas y Verduras,2.858,,
 cochabamba,2026-11-15,Granos y Hortalizas,0.150,0.150,1.414
-cochabamba,2026-11-15,Lácteos y Derivados,-0.634,-0.634,-0.429
-cochabamba,2026-11-15,Panadería,0.827,0.827,0.878
+cochabamba,2026-11-15,Lácteos y Derivados,-0.634,-0.634,-0.482
+cochabamba,2026-11-15,Panadería,0.827,0.827,0.860
 cochabamba,2026-11-15,Pastelería y Masas Típicas,0.468,0.465,0.468
-la_paz,2026-11-15,Abarrotes,0.664,0.664,0.859
+la_paz,2026-11-15,Abarrotes,0.664,0.664,0.863
 la_paz,2026-11-15,Bazar,0.043,0.043,0.658
-la_paz,2026-11-15,Bebidas,0.612,0.612,0.876
+la_paz,2026-11-15,Bebidas,0.612,0.612,0.855
 la_paz,2026-11-15,Carnes,4.901,3.847,6.935
-la_paz,2026-11-15,Compuesto,0.643,0.474,1.258
-la_paz,2026-11-15,Congelados,-0.081,-0.081,0.103
-la_paz,2026-11-15,Cuidado Personal,-0.194,-0.796,0.633
-la_paz,2026-11-15,Cuidado del Bebé,-0.141,-2.129,2.717
-la_paz,2026-11-15,Cuidado del Hogar,1.629,1.629,2.742
-la_paz,2026-11-15,Fiambres,-0.269,-0.269,1.118
+la_paz,2026-11-15,Compuesto,0.643,0.491,1.262
+la_paz,2026-11-15,Congelados,-0.081,-0.081,0.113
+la_paz,2026-11-15,Cuidado Personal,-0.194,-0.579,0.613
+la_paz,2026-11-15,Cuidado del Bebé,-0.141,-2.134,2.704
+la_paz,2026-11-15,Cuidado del Hogar,1.629,1.629,2.788
+la_paz,2026-11-15,Fiambres,-0.269,-0.269,1.182
 la_paz,2026-11-15,Frutas y Verduras,-0.221,-0.254,-0.216
 la_paz,2026-11-15,Granos y Hortalizas,0.254,0.254,1.784
-la_paz,2026-11-15,Lácteos y Derivados,-0.132,-0.132,-0.019
+la_paz,2026-11-15,Lácteos y Derivados,-0.132,-0.132,-0.029
 la_paz,2026-11-15,Panadería,0.310,0.308,0.310
 la_paz,2026-11-15,Pastelería y Masas Típicas,0.409,0.409,0.543
 santa_cruz,2026-11-15,Abarrotes,0.410,0.410,1.036
 santa_cruz,2026-11-15,Bazar,0.707,0.707,4.100
-santa_cruz,2026-11-15,Bebidas,0.729,0.729,0.976
+santa_cruz,2026-11-15,Bebidas,0.729,0.729,0.967
 santa_cruz,2026-11-15,Carnes,4.825,3.979,5.448
-santa_cruz,2026-11-15,Compuesto,0.759,0.715,1.540
+santa_cruz,2026-11-15,Compuesto,0.759,0.718,1.501
 santa_cruz,2026-11-15,Congelados,0.713,0.713,1.821
-santa_cruz,2026-11-15,Cuidado Personal,1.444,1.409,2.718
+santa_cruz,2026-11-15,Cuidado Personal,1.444,1.409,2.685
 santa_cruz,2026-11-15,Cuidado del Bebé,1.581,1.014,3.476
-santa_cruz,2026-11-15,Cuidado del Hogar,1.262,1.232,2.572
+santa_cruz,2026-11-15,Cuidado del Hogar,1.262,1.262,2.314
 santa_cruz,2026-11-15,Cuidados Otc,1.695,,
 santa_cruz,2026-11-15,Farmacia Otc,0.000,,
-santa_cruz,2026-11-15,Fiambres,0.591,0.591,1.385
+santa_cruz,2026-11-15,Fiambres,0.591,0.591,1.285
 santa_cruz,2026-11-15,Frutas y Verduras,0.630,0.630,0.759
 santa_cruz,2026-11-15,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-15,Lácteos y Derivados,0.004,0.004,0.293
+santa_cruz,2026-11-15,Lácteos y Derivados,0.004,0.004,0.281
 santa_cruz,2026-11-15,Panadería,0.373,0.373,0.373
 santa_cruz,2026-11-15,Pastelería y Masas Típicas,0.607,0.607,0.698
-cochabamba,2026-11-16,Abarrotes,0.647,0.647,1.025
+cochabamba,2026-11-16,Abarrotes,0.647,0.647,1.085
 cochabamba,2026-11-16,Bazar,-0.367,-0.367,1.139
-cochabamba,2026-11-16,Bebidas,0.789,0.789,1.182
+cochabamba,2026-11-16,Bebidas,0.789,0.789,1.087
 cochabamba,2026-11-16,Carnes,5.347,5.107,8.271
-cochabamba,2026-11-16,Compuesto,0.373,0.337,1.167
-cochabamba,2026-11-16,Congelados,0.183,0.183,0.454
-cochabamba,2026-11-16,Cuidado Personal,0.172,-0.013,1.099
-cochabamba,2026-11-16,Cuidado del Bebé,-0.235,-1.202,1.651
-cochabamba,2026-11-16,Cuidado del Hogar,1.792,1.792,3.180
-cochabamba,2026-11-16,Fiambres,0.167,0.167,1.721
+cochabamba,2026-11-16,Compuesto,0.373,0.314,1.315
+cochabamba,2026-11-16,Congelados,0.183,0.183,0.415
+cochabamba,2026-11-16,Cuidado Personal,0.172,-0.254,1.068
+cochabamba,2026-11-16,Cuidado del Bebé,-0.235,-1.831,2.435
+cochabamba,2026-11-16,Cuidado del Hogar,1.792,1.792,3.181
+cochabamba,2026-11-16,Fiambres,0.167,0.167,2.599
 cochabamba,2026-11-16,Frutas y Verduras,2.858,,
 cochabamba,2026-11-16,Granos y Hortalizas,0.150,0.150,1.498
-cochabamba,2026-11-16,Lácteos y Derivados,-0.634,-0.634,-0.413
-cochabamba,2026-11-16,Panadería,0.827,0.827,0.884
+cochabamba,2026-11-16,Lácteos y Derivados,-0.634,-0.634,-0.471
+cochabamba,2026-11-16,Panadería,0.827,0.827,0.864
 cochabamba,2026-11-16,Pastelería y Masas Típicas,0.468,0.464,0.468
-la_paz,2026-11-16,Abarrotes,0.663,0.663,0.872
+la_paz,2026-11-16,Abarrotes,0.663,0.663,0.876
 la_paz,2026-11-16,Bazar,0.043,0.043,0.705
-la_paz,2026-11-16,Bebidas,0.612,0.612,0.896
+la_paz,2026-11-16,Bebidas,0.612,0.612,0.873
 la_paz,2026-11-16,Carnes,4.901,3.777,7.072
-la_paz,2026-11-16,Compuesto,0.641,0.461,1.301
-la_paz,2026-11-16,Congelados,-0.139,-0.139,0.058
-la_paz,2026-11-16,Cuidado Personal,-0.214,-0.859,0.671
-la_paz,2026-11-16,Cuidado del Bebé,-0.141,-2.271,2.927
-la_paz,2026-11-16,Cuidado del Hogar,1.629,1.629,2.822
-la_paz,2026-11-16,Fiambres,-0.269,-0.269,1.211
+la_paz,2026-11-16,Compuesto,0.641,0.479,1.306
+la_paz,2026-11-16,Congelados,-0.139,-0.139,0.069
+la_paz,2026-11-16,Cuidado Personal,-0.214,-0.627,0.650
+la_paz,2026-11-16,Cuidado del Bebé,-0.141,-2.276,2.912
+la_paz,2026-11-16,Cuidado del Hogar,1.629,1.629,2.872
+la_paz,2026-11-16,Fiambres,-0.269,-0.269,1.279
 la_paz,2026-11-16,Frutas y Verduras,-0.154,-0.188,-0.148
 la_paz,2026-11-16,Granos y Hortalizas,0.254,0.254,1.887
-la_paz,2026-11-16,Lácteos y Derivados,-0.141,-0.141,-0.017
+la_paz,2026-11-16,Lácteos y Derivados,-0.141,-0.141,-0.027
 la_paz,2026-11-16,Panadería,0.310,0.310,0.310
 la_paz,2026-11-16,Pastelería y Masas Típicas,0.409,0.409,0.558
 santa_cruz,2026-11-16,Abarrotes,0.430,0.430,1.102
 santa_cruz,2026-11-16,Bazar,0.707,0.707,4.331
-santa_cruz,2026-11-16,Bebidas,0.729,0.729,0.993
+santa_cruz,2026-11-16,Bebidas,0.729,0.729,0.983
 santa_cruz,2026-11-16,Carnes,4.825,3.923,5.490
-santa_cruz,2026-11-16,Compuesto,0.783,0.736,1.619
+santa_cruz,2026-11-16,Compuesto,0.783,0.739,1.577
 santa_cruz,2026-11-16,Congelados,0.713,0.713,1.895
-santa_cruz,2026-11-16,Cuidado Personal,1.515,1.478,2.883
+santa_cruz,2026-11-16,Cuidado Personal,1.515,1.478,2.848
 santa_cruz,2026-11-16,Cuidado del Bebé,1.581,0.973,3.612
-santa_cruz,2026-11-16,Cuidado del Hogar,1.471,1.440,2.876
+santa_cruz,2026-11-16,Cuidado del Hogar,1.471,1.471,2.599
 santa_cruz,2026-11-16,Cuidados Otc,1.695,,
 santa_cruz,2026-11-16,Farmacia Otc,0.000,,
-santa_cruz,2026-11-16,Fiambres,0.591,0.591,1.441
+santa_cruz,2026-11-16,Fiambres,0.591,0.591,1.333
 santa_cruz,2026-11-16,Frutas y Verduras,0.630,0.630,0.768
 santa_cruz,2026-11-16,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-16,Lácteos y Derivados,-0.044,-0.044,0.268
+santa_cruz,2026-11-16,Lácteos y Derivados,-0.044,-0.044,0.255
 santa_cruz,2026-11-16,Panadería,0.373,0.373,0.373
 santa_cruz,2026-11-16,Pastelería y Masas Típicas,0.607,0.607,0.704
-cochabamba,2026-11-17,Abarrotes,0.704,0.704,1.109
+cochabamba,2026-11-17,Abarrotes,0.704,0.704,1.172
 cochabamba,2026-11-17,Bazar,-0.367,-0.367,1.234
-cochabamba,2026-11-17,Bebidas,0.763,0.763,1.182
+cochabamba,2026-11-17,Bebidas,0.763,0.763,1.081
 cochabamba,2026-11-17,Carnes,6.105,5.848,9.236
-cochabamba,2026-11-17,Compuesto,0.386,0.349,1.233
-cochabamba,2026-11-17,Congelados,0.183,0.183,0.471
-cochabamba,2026-11-17,Cuidado Personal,1.092,0.892,2.095
-cochabamba,2026-11-17,Cuidado del Bebé,-0.235,-1.265,1.774
-cochabamba,2026-11-17,Cuidado del Hogar,1.846,1.846,3.329
-cochabamba,2026-11-17,Fiambres,0.167,0.167,1.821
+cochabamba,2026-11-17,Compuesto,0.386,0.324,1.390
+cochabamba,2026-11-17,Congelados,0.183,0.183,0.429
+cochabamba,2026-11-17,Cuidado Personal,1.092,0.633,2.058
+cochabamba,2026-11-17,Cuidado del Bebé,-0.235,-1.932,2.608
+cochabamba,2026-11-17,Cuidado del Hogar,1.846,1.846,3.330
+cochabamba,2026-11-17,Fiambres,0.167,0.167,2.756
 cochabamba,2026-11-17,Frutas y Verduras,0.535,,
 cochabamba,2026-11-17,Granos y Hortalizas,0.150,0.150,1.583
-cochabamba,2026-11-17,Lácteos y Derivados,-0.648,-0.648,-0.411
-cochabamba,2026-11-17,Panadería,0.827,0.827,0.891
+cochabamba,2026-11-17,Lácteos y Derivados,-0.648,-0.648,-0.475
+cochabamba,2026-11-17,Panadería,0.827,0.827,0.868
 cochabamba,2026-11-17,Pastelería y Masas Típicas,0.468,0.464,0.468
-la_paz,2026-11-17,Abarrotes,0.724,0.724,0.948
+la_paz,2026-11-17,Abarrotes,0.724,0.724,0.952
 la_paz,2026-11-17,Bazar,0.043,0.043,0.758
-la_paz,2026-11-17,Bebidas,0.617,0.617,0.920
+la_paz,2026-11-17,Bebidas,0.617,0.617,0.896
 la_paz,2026-11-17,Carnes,5.235,4.037,7.549
-la_paz,2026-11-17,Compuesto,0.745,0.553,1.451
-la_paz,2026-11-17,Congelados,-0.139,-0.139,0.070
-la_paz,2026-11-17,Cuidado Personal,0.529,-0.164,1.481
-la_paz,2026-11-17,Cuidado del Bebé,-0.141,-2.413,3.137
-la_paz,2026-11-17,Cuidado del Hogar,1.714,1.714,2.990
-la_paz,2026-11-17,Fiambres,-0.269,-0.269,1.304
+la_paz,2026-11-17,Compuesto,0.745,0.572,1.456
+la_paz,2026-11-17,Congelados,-0.139,-0.139,0.082
+la_paz,2026-11-17,Cuidado Personal,0.529,0.085,1.458
+la_paz,2026-11-17,Cuidado del Bebé,-0.141,-2.419,3.122
+la_paz,2026-11-17,Cuidado del Hogar,1.714,1.714,3.042
+la_paz,2026-11-17,Fiambres,-0.269,-0.269,1.377
 la_paz,2026-11-17,Frutas y Verduras,-0.022,-0.058,-0.015
 la_paz,2026-11-17,Granos y Hortalizas,0.254,0.254,1.990
-la_paz,2026-11-17,Lácteos y Derivados,-0.168,-0.168,-0.034
+la_paz,2026-11-17,Lácteos y Derivados,-0.168,-0.168,-0.045
 la_paz,2026-11-17,Panadería,0.310,0.310,0.313
 la_paz,2026-11-17,Pastelería y Masas Típicas,0.409,0.409,0.574
 santa_cruz,2026-11-17,Abarrotes,0.421,0.421,1.137
 santa_cruz,2026-11-17,Bazar,0.707,0.707,4.561
-santa_cruz,2026-11-17,Bebidas,0.707,0.707,0.988
+santa_cruz,2026-11-17,Bebidas,0.707,0.707,0.977
 santa_cruz,2026-11-17,Carnes,4.915,3.956,5.622
-santa_cruz,2026-11-17,Compuesto,0.782,0.732,1.674
+santa_cruz,2026-11-17,Compuesto,0.782,0.735,1.629
 santa_cruz,2026-11-17,Congelados,0.713,0.713,1.969
-santa_cruz,2026-11-17,Cuidado Personal,1.542,1.502,3.010
+santa_cruz,2026-11-17,Cuidado Personal,1.542,1.502,2.972
 santa_cruz,2026-11-17,Cuidado del Bebé,1.722,1.070,3.909
-santa_cruz,2026-11-17,Cuidado del Hogar,1.461,1.428,2.957
+santa_cruz,2026-11-17,Cuidado del Hogar,1.461,1.461,2.663
 santa_cruz,2026-11-17,Cuidados Otc,1.695,,
 santa_cruz,2026-11-17,Farmacia Otc,0.000,,
-santa_cruz,2026-11-17,Fiambres,0.591,0.591,1.496
+santa_cruz,2026-11-17,Fiambres,0.591,0.591,1.382
 santa_cruz,2026-11-17,Frutas y Verduras,0.614,0.614,0.761
 santa_cruz,2026-11-17,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-17,Lácteos y Derivados,-0.094,-0.094,0.240
+santa_cruz,2026-11-17,Lácteos y Derivados,-0.094,-0.094,0.227
 santa_cruz,2026-11-17,Panadería,0.383,0.383,0.383
 santa_cruz,2026-11-17,Pastelería y Masas Típicas,0.607,0.607,0.710
-cochabamba,2026-11-18,Abarrotes,0.710,0.710,1.140
+cochabamba,2026-11-18,Abarrotes,0.710,0.710,1.208
 cochabamba,2026-11-18,Bazar,-0.356,-0.356,1.341
-cochabamba,2026-11-18,Bebidas,0.550,0.550,0.994
+cochabamba,2026-11-18,Bebidas,0.550,0.550,0.887
 cochabamba,2026-11-18,Carnes,7.747,7.470,11.116
-cochabamba,2026-11-18,Compuesto,0.416,0.376,1.316
-cochabamba,2026-11-18,Congelados,0.187,0.187,0.492
-cochabamba,2026-11-18,Cuidado Personal,1.100,0.885,2.172
-cochabamba,2026-11-18,Cuidado del Bebé,-0.418,-1.509,1.711
-cochabamba,2026-11-18,Cuidado del Hogar,1.857,1.857,3.433
-cochabamba,2026-11-18,Fiambres,0.167,0.167,1.921
+cochabamba,2026-11-18,Compuesto,0.416,0.349,1.481
+cochabamba,2026-11-18,Congelados,0.187,0.187,0.448
+cochabamba,2026-11-18,Cuidado Personal,1.100,0.611,2.129
+cochabamba,2026-11-18,Cuidado del Bebé,-0.418,-2.213,2.593
+cochabamba,2026-11-18,Cuidado del Hogar,1.857,1.857,3.434
+cochabamba,2026-11-18,Fiambres,0.167,0.167,2.913
 cochabamba,2026-11-18,Frutas y Verduras,0.535,,
 cochabamba,2026-11-18,Granos y Hortalizas,0.150,0.150,1.668
-cochabamba,2026-11-18,Lácteos y Derivados,-0.686,-0.686,-0.433
-cochabamba,2026-11-18,Panadería,0.827,0.827,0.897
+cochabamba,2026-11-18,Lácteos y Derivados,-0.686,-0.686,-0.502
+cochabamba,2026-11-18,Panadería,0.827,0.827,0.872
 cochabamba,2026-11-18,Pastelería y Masas Típicas,0.468,0.464,0.468
-la_paz,2026-11-18,Abarrotes,0.743,0.743,0.981
+la_paz,2026-11-18,Abarrotes,0.743,0.743,0.986
 la_paz,2026-11-18,Bazar,0.057,0.057,0.826
-la_paz,2026-11-18,Bebidas,0.432,0.432,0.754
+la_paz,2026-11-18,Bebidas,0.432,0.432,0.729
 la_paz,2026-11-18,Carnes,5.235,3.967,7.687
-la_paz,2026-11-18,Compuesto,0.697,0.494,1.448
-la_paz,2026-11-18,Congelados,-0.112,-0.112,0.110
-la_paz,2026-11-18,Cuidado Personal,0.525,-0.211,1.537
-la_paz,2026-11-18,Cuidado del Bebé,-0.280,-2.691,3.204
-la_paz,2026-11-18,Cuidado del Hogar,1.714,1.714,3.071
-la_paz,2026-11-18,Fiambres,-0.269,-0.269,1.398
+la_paz,2026-11-18,Compuesto,0.697,0.514,1.453
+la_paz,2026-11-18,Congelados,-0.112,-0.112,0.122
+la_paz,2026-11-18,Cuidado Personal,0.525,0.054,1.512
+la_paz,2026-11-18,Cuidado del Bebé,-0.280,-2.697,3.187
+la_paz,2026-11-18,Cuidado del Hogar,1.714,1.714,3.127
+la_paz,2026-11-18,Fiambres,-0.269,-0.269,1.475
 la_paz,2026-11-18,Frutas y Verduras,-0.399,-0.438,-0.392
 la_paz,2026-11-18,Granos y Hortalizas,0.254,0.254,2.093
-la_paz,2026-11-18,Lácteos y Derivados,-0.142,-0.142,0.003
+la_paz,2026-11-18,Lácteos y Derivados,-0.142,-0.142,-0.009
 la_paz,2026-11-18,Panadería,0.310,0.310,0.315
 la_paz,2026-11-18,Pastelería y Masas Típicas,0.409,0.409,0.589
 santa_cruz,2026-11-18,Abarrotes,0.421,0.421,1.182
 santa_cruz,2026-11-18,Bazar,0.707,0.707,4.793
-santa_cruz,2026-11-18,Bebidas,0.712,0.712,1.016
+santa_cruz,2026-11-18,Bebidas,0.712,0.712,1.004
 santa_cruz,2026-11-18,Carnes,5.342,4.322,6.094
-santa_cruz,2026-11-18,Compuesto,0.789,0.735,1.737
+santa_cruz,2026-11-18,Compuesto,0.789,0.739,1.689
 santa_cruz,2026-11-18,Congelados,0.683,0.683,2.013
-santa_cruz,2026-11-18,Cuidado Personal,1.587,1.544,3.156
+santa_cruz,2026-11-18,Cuidado Personal,1.587,1.544,3.115
 santa_cruz,2026-11-18,Cuidado del Bebé,1.513,0.817,3.846
-santa_cruz,2026-11-18,Cuidado del Hogar,1.544,1.508,3.133
+santa_cruz,2026-11-18,Cuidado del Hogar,1.544,1.544,2.820
 santa_cruz,2026-11-18,Cuidados Otc,1.695,,
 santa_cruz,2026-11-18,Farmacia Otc,0.000,,
-santa_cruz,2026-11-18,Fiambres,0.591,0.591,1.551
-santa_cruz,2026-11-18,Frutas y Verduras,0.614,0.614,0.770
+santa_cruz,2026-11-18,Fiambres,0.591,0.591,1.430
+santa_cruz,2026-11-18,Frutas y Verduras,0.614,0.614,0.769
 santa_cruz,2026-11-18,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-18,Lácteos y Derivados,-0.099,-0.099,0.259
+santa_cruz,2026-11-18,Lácteos y Derivados,-0.099,-0.099,0.244
 santa_cruz,2026-11-18,Panadería,0.383,0.383,0.383
 santa_cruz,2026-11-18,Pastelería y Masas Típicas,0.607,0.607,0.716
-cochabamba,2026-11-19,Abarrotes,0.719,0.719,1.176
+cochabamba,2026-11-19,Abarrotes,0.719,0.719,1.247
 cochabamba,2026-11-19,Bazar,-0.356,-0.356,1.436
-cochabamba,2026-11-19,Bebidas,0.555,0.555,1.026
+cochabamba,2026-11-19,Bebidas,0.555,0.555,0.912
 cochabamba,2026-11-19,Carnes,7.655,7.363,11.212
-cochabamba,2026-11-19,Compuesto,0.400,0.358,1.353
-cochabamba,2026-11-19,Congelados,0.288,0.288,0.610
-cochabamba,2026-11-19,Cuidado Personal,1.100,0.872,2.242
-cochabamba,2026-11-19,Cuidado del Bebé,-0.418,-1.571,1.834
-cochabamba,2026-11-19,Cuidado del Hogar,1.829,1.829,3.499
-cochabamba,2026-11-19,Fiambres,0.163,0.163,2.017
+cochabamba,2026-11-19,Compuesto,0.400,0.330,1.527
+cochabamba,2026-11-19,Congelados,0.288,0.288,0.563
+cochabamba,2026-11-19,Cuidado Personal,1.100,0.581,2.193
+cochabamba,2026-11-19,Cuidado del Bebé,-0.418,-2.314,2.767
+cochabamba,2026-11-19,Cuidado del Hogar,1.829,1.829,3.501
+cochabamba,2026-11-19,Fiambres,0.163,0.163,3.066
 cochabamba,2026-11-19,Frutas y Verduras,-0.683,,
 cochabamba,2026-11-19,Granos y Hortalizas,0.150,0.150,1.753
-cochabamba,2026-11-19,Lácteos y Derivados,-0.690,-0.690,-0.421
-cochabamba,2026-11-19,Panadería,0.827,0.827,0.903
+cochabamba,2026-11-19,Lácteos y Derivados,-0.690,-0.690,-0.495
+cochabamba,2026-11-19,Panadería,0.827,0.827,0.876
 cochabamba,2026-11-19,Pastelería y Masas Típicas,0.468,0.464,0.468
-la_paz,2026-11-19,Abarrotes,0.734,0.734,0.987
+la_paz,2026-11-19,Abarrotes,0.734,0.734,0.992
 la_paz,2026-11-19,Bazar,0.057,0.057,0.879
-la_paz,2026-11-19,Bebidas,0.299,0.299,0.641
+la_paz,2026-11-19,Bebidas,0.299,0.299,0.614
 la_paz,2026-11-19,Carnes,5.235,3.897,7.825
-la_paz,2026-11-19,Compuesto,0.681,0.466,1.478
-la_paz,2026-11-19,Congelados,-0.112,-0.112,0.122
-la_paz,2026-11-19,Cuidado Personal,0.525,-0.255,1.596
-la_paz,2026-11-19,Cuidado del Bebé,-0.280,-2.832,3.414
-la_paz,2026-11-19,Cuidado del Hogar,1.706,1.706,3.143
-la_paz,2026-11-19,Fiambres,-0.269,-0.269,1.491
+la_paz,2026-11-19,Compuesto,0.681,0.488,1.483
+la_paz,2026-11-19,Congelados,-0.112,-0.112,0.135
+la_paz,2026-11-19,Cuidado Personal,0.525,0.026,1.570
+la_paz,2026-11-19,Cuidado del Bebé,-0.280,-2.838,3.397
+la_paz,2026-11-19,Cuidado del Hogar,1.706,1.706,3.203
+la_paz,2026-11-19,Fiambres,-0.269,-0.269,1.572
 la_paz,2026-11-19,Frutas y Verduras,-0.608,-0.649,-0.601
 la_paz,2026-11-19,Granos y Hortalizas,0.254,0.254,2.196
-la_paz,2026-11-19,Lácteos y Derivados,0.223,0.223,0.379
+la_paz,2026-11-19,Lácteos y Derivados,0.223,0.223,0.366
 la_paz,2026-11-19,Panadería,0.310,0.310,0.317
 la_paz,2026-11-19,Pastelería y Masas Típicas,0.409,0.409,0.609
 santa_cruz,2026-11-19,Abarrotes,0.437,0.437,1.243
 santa_cruz,2026-11-19,Bazar,0.707,0.707,5.024
-santa_cruz,2026-11-19,Bebidas,0.503,0.503,0.829
+santa_cruz,2026-11-19,Bebidas,0.503,0.503,0.816
 santa_cruz,2026-11-19,Carnes,6.286,5.200,7.086
-santa_cruz,2026-11-19,Compuesto,0.792,0.735,1.798
+santa_cruz,2026-11-19,Compuesto,0.792,0.739,1.747
 santa_cruz,2026-11-19,Congelados,0.683,0.683,2.087
-santa_cruz,2026-11-19,Cuidado Personal,1.603,1.557,3.273
+santa_cruz,2026-11-19,Cuidado Personal,1.603,1.557,3.229
 santa_cruz,2026-11-19,Cuidado del Bebé,1.513,0.772,3.999
-santa_cruz,2026-11-19,Cuidado del Hogar,1.544,1.506,3.225
+santa_cruz,2026-11-19,Cuidado del Hogar,1.544,1.544,2.894
 santa_cruz,2026-11-19,Cuidados Otc,1.695,,
 santa_cruz,2026-11-19,Farmacia Otc,0.000,,
-santa_cruz,2026-11-19,Fiambres,0.591,0.591,1.607
+santa_cruz,2026-11-19,Fiambres,0.591,0.591,1.478
 santa_cruz,2026-11-19,Frutas y Verduras,0.614,0.614,0.778
 santa_cruz,2026-11-19,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-19,Lácteos y Derivados,-0.099,-0.099,0.288
+santa_cruz,2026-11-19,Lácteos y Derivados,-0.099,-0.099,0.272
 santa_cruz,2026-11-19,Panadería,0.383,0.383,0.383
 santa_cruz,2026-11-19,Pastelería y Masas Típicas,0.607,0.607,0.722
-cochabamba,2026-11-20,Abarrotes,0.717,0.717,1.199
+cochabamba,2026-11-20,Abarrotes,0.717,0.717,1.275
 cochabamba,2026-11-20,Bazar,-0.356,-0.356,1.532
-cochabamba,2026-11-20,Bebidas,0.556,0.556,1.054
+cochabamba,2026-11-20,Bebidas,0.556,0.556,0.933
 cochabamba,2026-11-20,Carnes,7.655,7.348,11.402
-cochabamba,2026-11-20,Compuesto,0.387,0.342,1.393
-cochabamba,2026-11-20,Congelados,0.288,0.288,0.627
-cochabamba,2026-11-20,Cuidado Personal,1.092,0.849,2.304
-cochabamba,2026-11-20,Cuidado del Bebé,-0.381,-1.597,1.996
-cochabamba,2026-11-20,Cuidado del Hogar,1.829,1.829,3.594
-cochabamba,2026-11-20,Fiambres,0.102,0.102,2.055
+cochabamba,2026-11-20,Compuesto,0.387,0.313,1.576
+cochabamba,2026-11-20,Congelados,0.288,0.288,0.577
+cochabamba,2026-11-20,Cuidado Personal,1.092,0.543,2.248
+cochabamba,2026-11-20,Cuidado del Bebé,-0.381,-2.379,2.978
+cochabamba,2026-11-20,Cuidado del Hogar,1.829,1.829,3.595
+cochabamba,2026-11-20,Fiambres,0.102,0.102,3.161
 cochabamba,2026-11-20,Frutas y Verduras,-0.683,,
 cochabamba,2026-11-20,Granos y Hortalizas,0.150,0.150,1.838
-cochabamba,2026-11-20,Lácteos y Derivados,-0.703,-0.703,-0.414
-cochabamba,2026-11-20,Panadería,0.827,0.827,0.910
+cochabamba,2026-11-20,Lácteos y Derivados,-0.703,-0.703,-0.495
+cochabamba,2026-11-20,Panadería,0.827,0.827,0.880
 cochabamba,2026-11-20,Pastelería y Masas Típicas,0.468,0.463,0.468
-la_paz,2026-11-20,Abarrotes,0.742,0.742,1.011
+la_paz,2026-11-20,Abarrotes,0.742,0.742,1.016
 la_paz,2026-11-20,Bazar,0.323,0.323,1.202
-la_paz,2026-11-20,Bebidas,0.299,0.299,0.662
+la_paz,2026-11-20,Bebidas,0.299,0.299,0.633
 la_paz,2026-11-20,Carnes,5.235,3.827,7.963
-la_paz,2026-11-20,Compuesto,0.696,0.468,1.539
-la_paz,2026-11-20,Congelados,-0.112,-0.112,0.136
-la_paz,2026-11-20,Cuidado Personal,0.525,-0.298,1.656
-la_paz,2026-11-20,Cuidado del Bebé,-0.280,-2.976,3.629
-la_paz,2026-11-20,Cuidado del Hogar,1.706,1.706,3.225
-la_paz,2026-11-20,Fiambres,-0.269,-0.269,1.584
+la_paz,2026-11-20,Compuesto,0.696,0.491,1.544
+la_paz,2026-11-20,Congelados,-0.112,-0.112,0.150
+la_paz,2026-11-20,Cuidado Personal,0.525,-0.002,1.628
+la_paz,2026-11-20,Cuidado del Bebé,-0.280,-2.982,3.610
+la_paz,2026-11-20,Cuidado del Hogar,1.706,1.706,3.288
+la_paz,2026-11-20,Fiambres,-0.269,-0.269,1.670
 la_paz,2026-11-20,Frutas y Verduras,-0.654,-0.698,-0.647
 la_paz,2026-11-20,Granos y Hortalizas,0.254,0.254,2.299
-la_paz,2026-11-20,Lácteos y Derivados,0.226,0.226,0.393
+la_paz,2026-11-20,Lácteos y Derivados,0.226,0.226,0.379
 la_paz,2026-11-20,Panadería,0.310,0.310,0.319
 la_paz,2026-11-20,Pastelería y Masas Típicas,0.409,0.409,0.629
 santa_cruz,2026-11-20,Abarrotes,0.435,0.435,1.287
 santa_cruz,2026-11-20,Bazar,0.704,0.704,5.254
-santa_cruz,2026-11-20,Bebidas,0.503,0.503,0.851
+santa_cruz,2026-11-20,Bebidas,0.503,0.503,0.838
 santa_cruz,2026-11-20,Carnes,6.286,5.143,7.128
-santa_cruz,2026-11-20,Compuesto,0.798,0.737,1.861
+santa_cruz,2026-11-20,Compuesto,0.798,0.742,1.807
 santa_cruz,2026-11-20,Congelados,0.770,0.770,2.251
-santa_cruz,2026-11-20,Cuidado Personal,1.651,1.603,3.423
+santa_cruz,2026-11-20,Cuidado Personal,1.651,1.603,3.377
 santa_cruz,2026-11-20,Cuidado del Bebé,1.541,0.755,4.181
-santa_cruz,2026-11-20,Cuidado del Hogar,1.553,1.513,3.326
+santa_cruz,2026-11-20,Cuidado del Hogar,1.553,1.553,2.976
 santa_cruz,2026-11-20,Cuidados Otc,1.695,,
 santa_cruz,2026-11-20,Farmacia Otc,0.000,,
-santa_cruz,2026-11-20,Fiambres,0.591,0.591,1.662
-santa_cruz,2026-11-20,Frutas y Verduras,0.614,0.614,0.787
+santa_cruz,2026-11-20,Fiambres,0.591,0.591,1.527
+santa_cruz,2026-11-20,Frutas y Verduras,0.614,0.614,0.786
 santa_cruz,2026-11-20,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-20,Lácteos y Derivados,-0.165,-0.165,0.250
+santa_cruz,2026-11-20,Lácteos y Derivados,-0.165,-0.165,0.234
 santa_cruz,2026-11-20,Panadería,0.383,0.383,0.383
 santa_cruz,2026-11-20,Pastelería y Masas Típicas,0.607,0.607,0.728
-cochabamba,2026-11-21,Abarrotes,0.697,0.697,1.206
+cochabamba,2026-11-21,Abarrotes,0.697,0.697,1.286
 cochabamba,2026-11-21,Bazar,-0.405,-0.405,1.576
-cochabamba,2026-11-21,Bebidas,0.573,0.573,1.098
+cochabamba,2026-11-21,Bebidas,0.573,0.573,0.970
 cochabamba,2026-11-21,Carnes,9.328,9.001,13.327
-cochabamba,2026-11-21,Compuesto,0.486,0.438,1.546
-cochabamba,2026-11-21,Congelados,0.371,0.371,0.728
-cochabamba,2026-11-21,Cuidado Personal,1.125,0.868,2.409
-cochabamba,2026-11-21,Cuidado del Bebé,-0.381,-1.659,2.120
-cochabamba,2026-11-21,Cuidado del Hogar,2.056,2.056,3.921
-cochabamba,2026-11-21,Fiambres,0.102,0.102,2.155
+cochabamba,2026-11-21,Compuesto,0.486,0.407,1.737
+cochabamba,2026-11-21,Congelados,0.371,0.371,0.675
+cochabamba,2026-11-21,Cuidado Personal,1.125,0.545,2.345
+cochabamba,2026-11-21,Cuidado del Bebé,-0.381,-2.480,3.153
+cochabamba,2026-11-21,Cuidado del Hogar,2.056,2.056,3.923
+cochabamba,2026-11-21,Fiambres,0.102,0.102,3.319
 cochabamba,2026-11-21,Frutas y Verduras,-0.596,,
 cochabamba,2026-11-21,Granos y Hortalizas,0.150,0.150,1.923
-cochabamba,2026-11-21,Lácteos y Derivados,-0.618,-0.618,-0.309
-cochabamba,2026-11-21,Panadería,0.829,0.829,0.918
+cochabamba,2026-11-21,Lácteos y Derivados,-0.618,-0.618,-0.396
+cochabamba,2026-11-21,Panadería,0.829,0.829,0.886
 cochabamba,2026-11-21,Pastelería y Masas Típicas,0.454,0.448,0.454
-la_paz,2026-11-21,Abarrotes,0.739,0.739,1.024
+la_paz,2026-11-21,Abarrotes,0.739,0.739,1.029
 la_paz,2026-11-21,Bazar,0.323,0.323,1.256
-la_paz,2026-11-21,Bebidas,0.299,0.299,0.683
+la_paz,2026-11-21,Bebidas,0.299,0.299,0.652
 la_paz,2026-11-21,Carnes,6.992,5.490,9.907
-la_paz,2026-11-21,Compuesto,0.694,0.455,1.585
-la_paz,2026-11-21,Congelados,-0.052,-0.052,0.210
-la_paz,2026-11-21,Cuidado Personal,0.562,-0.304,1.753
-la_paz,2026-11-21,Cuidado del Bebé,-0.280,-3.126,3.855
-la_paz,2026-11-21,Cuidado del Hogar,1.758,1.758,3.361
-la_paz,2026-11-21,Fiambres,-0.269,-0.269,1.678
+la_paz,2026-11-21,Compuesto,0.694,0.479,1.590
+la_paz,2026-11-21,Congelados,-0.052,-0.052,0.224
+la_paz,2026-11-21,Cuidado Personal,0.562,0.008,1.724
+la_paz,2026-11-21,Cuidado del Bebé,-0.280,-3.133,3.835
+la_paz,2026-11-21,Cuidado del Hogar,1.758,1.758,3.427
+la_paz,2026-11-21,Fiambres,-0.269,-0.269,1.768
 la_paz,2026-11-21,Frutas y Verduras,-2.026,-2.070,-2.018
 la_paz,2026-11-21,Granos y Hortalizas,0.254,0.254,2.403
-la_paz,2026-11-21,Lácteos y Derivados,-0.149,-0.149,0.029
+la_paz,2026-11-21,Lácteos y Derivados,-0.149,-0.149,0.015
 la_paz,2026-11-21,Panadería,0.310,0.310,0.321
 la_paz,2026-11-21,Pastelería y Masas Típicas,0.409,0.409,0.649
 santa_cruz,2026-11-21,Abarrotes,0.435,0.435,1.332
 santa_cruz,2026-11-21,Bazar,0.704,0.704,5.486
-santa_cruz,2026-11-21,Bebidas,0.504,0.504,0.875
+santa_cruz,2026-11-21,Bebidas,0.504,0.504,0.861
 santa_cruz,2026-11-21,Carnes,5.361,4.172,6.238
-santa_cruz,2026-11-21,Compuesto,0.778,0.714,1.899
+santa_cruz,2026-11-21,Compuesto,0.778,0.719,1.842
 santa_cruz,2026-11-21,Congelados,0.739,0.739,2.297
-santa_cruz,2026-11-21,Cuidado Personal,1.659,1.608,3.534
+santa_cruz,2026-11-21,Cuidado Personal,1.659,1.608,3.485
 santa_cruz,2026-11-21,Cuidado del Bebé,1.541,0.710,4.334
-santa_cruz,2026-11-21,Cuidado del Hogar,1.553,1.511,3.418
+santa_cruz,2026-11-21,Cuidado del Hogar,1.553,1.553,3.050
 santa_cruz,2026-11-21,Cuidados Otc,1.695,,
 santa_cruz,2026-11-21,Farmacia Otc,0.000,,
-santa_cruz,2026-11-21,Fiambres,0.553,0.553,1.680
+santa_cruz,2026-11-21,Fiambres,0.553,0.553,1.537
 santa_cruz,2026-11-21,Frutas y Verduras,0.614,0.614,0.795
 santa_cruz,2026-11-21,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-21,Lácteos y Derivados,-0.165,-0.165,0.280
+santa_cruz,2026-11-21,Lácteos y Derivados,-0.165,-0.165,0.262
 santa_cruz,2026-11-21,Panadería,0.383,0.383,0.383
 santa_cruz,2026-11-21,Pastelería y Masas Típicas,0.607,0.607,0.734
-cochabamba,2026-11-22,Abarrotes,0.691,0.691,1.226
+cochabamba,2026-11-22,Abarrotes,0.691,0.691,1.311
 cochabamba,2026-11-22,Bazar,-0.405,-0.405,1.672
-cochabamba,2026-11-22,Bebidas,0.540,0.540,1.093
+cochabamba,2026-11-22,Bebidas,0.540,0.540,0.958
 cochabamba,2026-11-22,Carnes,9.230,8.888,13.420
-cochabamba,2026-11-22,Compuesto,0.493,0.443,1.607
-cochabamba,2026-11-22,Congelados,0.371,0.371,0.745
-cochabamba,2026-11-22,Cuidado Personal,1.124,0.853,2.481
-cochabamba,2026-11-22,Cuidado del Bebé,-0.364,-1.704,2.262
-cochabamba,2026-11-22,Cuidado del Hogar,1.890,1.890,3.847
-cochabamba,2026-11-22,Fiambres,0.096,0.096,2.249
+cochabamba,2026-11-22,Compuesto,0.493,0.410,1.807
+cochabamba,2026-11-22,Congelados,0.371,0.371,0.689
+cochabamba,2026-11-22,Cuidado Personal,1.124,0.514,2.410
+cochabamba,2026-11-22,Cuidado del Bebé,-0.364,-2.563,3.345
+cochabamba,2026-11-22,Cuidado del Hogar,1.890,1.890,3.849
+cochabamba,2026-11-22,Fiambres,0.096,0.096,3.470
 cochabamba,2026-11-22,Frutas y Verduras,0.676,,
 cochabamba,2026-11-22,Granos y Hortalizas,0.150,0.150,2.009
-cochabamba,2026-11-22,Lácteos y Derivados,-0.674,-0.674,-0.346
-cochabamba,2026-11-22,Panadería,0.829,0.829,0.925
+cochabamba,2026-11-22,Lácteos y Derivados,-0.674,-0.674,-0.438
+cochabamba,2026-11-22,Panadería,0.829,0.829,0.891
 cochabamba,2026-11-22,Pastelería y Masas Típicas,0.454,0.448,0.454
-la_paz,2026-11-22,Abarrotes,0.741,0.741,1.043
+la_paz,2026-11-22,Abarrotes,0.741,0.741,1.048
 la_paz,2026-11-22,Bazar,0.421,0.421,1.418
-la_paz,2026-11-22,Bebidas,0.289,0.289,0.694
+la_paz,2026-11-22,Bebidas,0.289,0.289,0.662
 la_paz,2026-11-22,Carnes,6.992,5.419,10.047
-la_paz,2026-11-22,Compuesto,0.701,0.450,1.640
-la_paz,2026-11-22,Congelados,0.085,0.085,0.361
-la_paz,2026-11-22,Cuidado Personal,0.562,-0.347,1.814
-la_paz,2026-11-22,Cuidado del Bebé,-0.234,-3.231,4.129
-la_paz,2026-11-22,Cuidado del Hogar,1.758,1.758,3.442
-la_paz,2026-11-22,Fiambres,-0.290,-0.290,1.750
+la_paz,2026-11-22,Compuesto,0.701,0.476,1.645
+la_paz,2026-11-22,Congelados,0.085,0.085,0.376
+la_paz,2026-11-22,Cuidado Personal,0.562,-0.020,1.783
+la_paz,2026-11-22,Cuidado del Bebé,-0.234,-3.238,4.109
+la_paz,2026-11-22,Cuidado del Hogar,1.758,1.758,3.512
+la_paz,2026-11-22,Fiambres,-0.290,-0.290,1.845
 la_paz,2026-11-22,Frutas y Verduras,-2.056,-2.102,-2.048
 la_paz,2026-11-22,Granos y Hortalizas,0.254,0.254,2.506
-la_paz,2026-11-22,Lácteos y Derivados,-0.253,-0.253,-0.063
+la_paz,2026-11-22,Lácteos y Derivados,-0.253,-0.253,-0.079
 la_paz,2026-11-22,Panadería,0.310,0.310,0.323
 la_paz,2026-11-22,Pastelería y Masas Típicas,0.409,0.409,0.669
 santa_cruz,2026-11-22,Abarrotes,0.436,0.436,1.379
 santa_cruz,2026-11-22,Bazar,0.704,0.704,5.720
-santa_cruz,2026-11-22,Bebidas,0.481,0.481,0.875
+santa_cruz,2026-11-22,Bebidas,0.481,0.481,0.860
 santa_cruz,2026-11-22,Carnes,5.361,4.115,6.280
-santa_cruz,2026-11-22,Compuesto,0.789,0.722,1.968
+santa_cruz,2026-11-22,Compuesto,0.789,0.726,1.908
 santa_cruz,2026-11-22,Congelados,0.738,0.738,2.373
-santa_cruz,2026-11-22,Cuidado Personal,1.659,1.605,3.638
+santa_cruz,2026-11-22,Cuidado Personal,1.659,1.605,3.586
 santa_cruz,2026-11-22,Cuidado del Bebé,1.504,0.629,4.449
-santa_cruz,2026-11-22,Cuidado del Hogar,1.554,1.510,3.513
+santa_cruz,2026-11-22,Cuidado del Hogar,1.554,1.554,3.126
 santa_cruz,2026-11-22,Cuidados Otc,1.695,,
 santa_cruz,2026-11-22,Farmacia Otc,0.000,,
-santa_cruz,2026-11-22,Fiambres,0.553,0.553,1.735
+santa_cruz,2026-11-22,Fiambres,0.553,0.553,1.586
 santa_cruz,2026-11-22,Frutas y Verduras,0.614,0.614,0.804
 santa_cruz,2026-11-22,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-22,Lácteos y Derivados,-0.032,-0.032,0.443
+santa_cruz,2026-11-22,Lácteos y Derivados,-0.032,-0.032,0.424
 santa_cruz,2026-11-22,Panadería,0.383,0.383,0.383
 santa_cruz,2026-11-22,Pastelería y Masas Típicas,0.495,0.495,0.628
-cochabamba,2026-11-23,Abarrotes,0.691,0.691,1.253
+cochabamba,2026-11-23,Abarrotes,0.691,0.691,1.341
 cochabamba,2026-11-23,Bazar,-0.405,-0.405,1.767
-cochabamba,2026-11-23,Bebidas,0.540,0.540,1.121
+cochabamba,2026-11-23,Bebidas,0.540,0.540,0.979
 cochabamba,2026-11-23,Carnes,9.230,8.872,13.614
-cochabamba,2026-11-23,Compuesto,0.493,0.441,1.661
-cochabamba,2026-11-23,Congelados,0.371,0.371,0.761
-cochabamba,2026-11-23,Cuidado Personal,1.124,0.838,2.554
-cochabamba,2026-11-23,Cuidado del Bebé,-0.364,-1.766,2.386
-cochabamba,2026-11-23,Cuidado del Hogar,1.890,1.890,3.943
-cochabamba,2026-11-23,Fiambres,0.096,0.096,2.349
+cochabamba,2026-11-23,Compuesto,0.493,0.406,1.870
+cochabamba,2026-11-23,Congelados,0.371,0.371,0.704
+cochabamba,2026-11-23,Cuidado Personal,1.124,0.483,2.476
+cochabamba,2026-11-23,Cuidado del Bebé,-0.364,-2.664,3.520
+cochabamba,2026-11-23,Cuidado del Hogar,1.890,1.890,3.945
+cochabamba,2026-11-23,Fiambres,0.096,0.096,3.628
 cochabamba,2026-11-23,Frutas y Verduras,0.676,,
 cochabamba,2026-11-23,Granos y Hortalizas,0.150,0.150,2.094
-cochabamba,2026-11-23,Lácteos y Derivados,-0.674,-0.674,-0.326
-cochabamba,2026-11-23,Panadería,0.829,0.829,0.932
+cochabamba,2026-11-23,Lácteos y Derivados,-0.674,-0.674,-0.424
+cochabamba,2026-11-23,Panadería,0.829,0.829,0.895
 cochabamba,2026-11-23,Pastelería y Masas Típicas,0.454,0.448,0.454
-la_paz,2026-11-23,Abarrotes,0.741,0.741,1.059
+la_paz,2026-11-23,Abarrotes,0.741,0.741,1.065
 la_paz,2026-11-23,Bazar,0.421,0.421,1.482
-la_paz,2026-11-23,Bebidas,0.289,0.289,0.715
+la_paz,2026-11-23,Bebidas,0.289,0.289,0.681
 la_paz,2026-11-23,Carnes,6.992,5.348,10.188
-la_paz,2026-11-23,Compuesto,0.701,0.438,1.687
-la_paz,2026-11-23,Congelados,0.085,0.085,0.376
-la_paz,2026-11-23,Cuidado Personal,0.562,-0.391,1.875
-la_paz,2026-11-23,Cuidado del Bebé,-0.234,-3.381,4.356
-la_paz,2026-11-23,Cuidado del Hogar,1.758,1.758,3.525
-la_paz,2026-11-23,Fiambres,-0.290,-0.290,1.844
+la_paz,2026-11-23,Compuesto,0.701,0.465,1.693
+la_paz,2026-11-23,Congelados,0.085,0.085,0.390
+la_paz,2026-11-23,Cuidado Personal,0.562,-0.048,1.842
+la_paz,2026-11-23,Cuidado del Bebé,-0.234,-3.389,4.335
+la_paz,2026-11-23,Cuidado del Hogar,1.758,1.758,3.598
+la_paz,2026-11-23,Fiambres,-0.290,-0.290,1.943
 la_paz,2026-11-23,Frutas y Verduras,-2.056,-2.105,-2.047
 la_paz,2026-11-23,Granos y Hortalizas,0.254,0.254,2.610
-la_paz,2026-11-23,Lácteos y Derivados,-0.253,-0.253,-0.052
+la_paz,2026-11-23,Lácteos y Derivados,-0.253,-0.253,-0.068
 la_paz,2026-11-23,Panadería,0.310,0.310,0.325
 la_paz,2026-11-23,Pastelería y Masas Típicas,0.409,0.409,0.689
 santa_cruz,2026-11-23,Abarrotes,0.436,0.436,1.424
 santa_cruz,2026-11-23,Bazar,0.704,0.704,5.954
-santa_cruz,2026-11-23,Bebidas,0.481,0.481,0.897
+santa_cruz,2026-11-23,Bebidas,0.481,0.481,0.882
 santa_cruz,2026-11-23,Carnes,5.361,4.059,6.322
-santa_cruz,2026-11-23,Compuesto,0.789,0.718,2.026
+santa_cruz,2026-11-23,Compuesto,0.789,0.723,1.963
 santa_cruz,2026-11-23,Congelados,0.738,0.738,2.450
-santa_cruz,2026-11-23,Cuidado Personal,1.659,1.602,3.742
+santa_cruz,2026-11-23,Cuidado Personal,1.659,1.602,3.688
 santa_cruz,2026-11-23,Cuidado del Bebé,1.504,0.584,4.603
-santa_cruz,2026-11-23,Cuidado del Hogar,1.554,1.508,3.607
+santa_cruz,2026-11-23,Cuidado del Hogar,1.554,1.554,3.202
 santa_cruz,2026-11-23,Cuidados Otc,1.695,,
 santa_cruz,2026-11-23,Farmacia Otc,0.000,,
-santa_cruz,2026-11-23,Fiambres,0.553,0.553,1.794
-santa_cruz,2026-11-23,Frutas y Verduras,0.614,0.614,0.813
+santa_cruz,2026-11-23,Fiambres,0.553,0.553,1.637
+santa_cruz,2026-11-23,Frutas y Verduras,0.614,0.614,0.812
 santa_cruz,2026-11-23,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-23,Lácteos y Derivados,-0.032,-0.032,0.472
+santa_cruz,2026-11-23,Lácteos y Derivados,-0.032,-0.032,0.453
 santa_cruz,2026-11-23,Panadería,0.383,0.383,0.383
 santa_cruz,2026-11-23,Pastelería y Masas Típicas,0.495,0.495,0.633
-cochabamba,2026-11-24,Abarrotes,0.698,0.698,1.286
+cochabamba,2026-11-24,Abarrotes,0.698,0.698,1.379
 cochabamba,2026-11-24,Bazar,-0.405,-0.405,1.863
-cochabamba,2026-11-24,Bebidas,0.529,0.529,1.139
+cochabamba,2026-11-24,Bebidas,0.529,0.529,0.989
 cochabamba,2026-11-24,Carnes,9.181,8.808,13.757
-cochabamba,2026-11-24,Compuesto,0.501,0.447,1.724
-cochabamba,2026-11-24,Congelados,0.369,0.369,0.776
-cochabamba,2026-11-24,Cuidado Personal,1.124,0.824,2.629
-cochabamba,2026-11-24,Cuidado del Bebé,-0.360,-1.825,2.515
-cochabamba,2026-11-24,Cuidado del Hogar,1.898,1.898,4.050
-cochabamba,2026-11-24,Fiambres,0.096,0.096,2.449
+cochabamba,2026-11-24,Compuesto,0.501,0.411,1.941
+cochabamba,2026-11-24,Congelados,0.369,0.369,0.716
+cochabamba,2026-11-24,Cuidado Personal,1.124,0.452,2.541
+cochabamba,2026-11-24,Cuidado del Bebé,-0.360,-2.761,3.699
+cochabamba,2026-11-24,Cuidado del Hogar,1.898,1.898,4.052
+cochabamba,2026-11-24,Fiambres,0.096,0.096,3.786
 cochabamba,2026-11-24,Frutas y Verduras,1.026,,
 cochabamba,2026-11-24,Granos y Hortalizas,0.150,0.150,2.179
-cochabamba,2026-11-24,Lácteos y Derivados,-0.670,-0.670,-0.301
-cochabamba,2026-11-24,Panadería,0.829,0.829,0.938
+cochabamba,2026-11-24,Lácteos y Derivados,-0.670,-0.670,-0.406
+cochabamba,2026-11-24,Panadería,0.829,0.829,0.899
 cochabamba,2026-11-24,Pastelería y Masas Típicas,0.454,0.448,0.454
-la_paz,2026-11-24,Abarrotes,0.756,0.756,1.090
+la_paz,2026-11-24,Abarrotes,0.756,0.756,1.096
 la_paz,2026-11-24,Bazar,0.421,0.421,1.545
-la_paz,2026-11-24,Bebidas,0.289,0.289,0.736
+la_paz,2026-11-24,Bebidas,0.289,0.289,0.701
 la_paz,2026-11-24,Carnes,6.897,5.183,10.231
-la_paz,2026-11-24,Compuesto,0.640,0.365,1.674
-la_paz,2026-11-24,Congelados,0.085,0.085,0.391
-la_paz,2026-11-24,Cuidado Personal,0.562,-0.434,1.935
-la_paz,2026-11-24,Cuidado del Bebé,-0.229,-3.527,4.588
-la_paz,2026-11-24,Cuidado del Hogar,1.758,1.758,3.609
-la_paz,2026-11-24,Fiambres,-0.547,-0.547,1.674
+la_paz,2026-11-24,Compuesto,0.640,0.393,1.680
+la_paz,2026-11-24,Congelados,0.085,0.085,0.406
+la_paz,2026-11-24,Cuidado Personal,0.562,-0.076,1.902
+la_paz,2026-11-24,Cuidado del Bebé,-0.229,-3.535,4.565
+la_paz,2026-11-24,Cuidado del Hogar,1.758,1.758,3.685
+la_paz,2026-11-24,Fiambres,-0.547,-0.547,1.777
 la_paz,2026-11-24,Frutas y Verduras,-2.621,-2.672,-2.613
 la_paz,2026-11-24,Granos y Hortalizas,0.254,0.254,2.714
-la_paz,2026-11-24,Lácteos y Derivados,-0.277,-0.277,-0.065
+la_paz,2026-11-24,Lácteos y Derivados,-0.277,-0.277,-0.081
 la_paz,2026-11-24,Panadería,0.310,0.310,0.328
 la_paz,2026-11-24,Pastelería y Masas Típicas,0.409,0.409,0.713
 santa_cruz,2026-11-24,Abarrotes,0.433,0.433,1.467
 santa_cruz,2026-11-24,Bazar,0.704,0.704,6.188
-santa_cruz,2026-11-24,Bebidas,0.481,0.481,0.920
+santa_cruz,2026-11-24,Bebidas,0.481,0.481,0.903
 santa_cruz,2026-11-24,Carnes,4.441,3.095,5.435
-santa_cruz,2026-11-24,Compuesto,0.753,0.679,2.049
+santa_cruz,2026-11-24,Compuesto,0.753,0.684,1.983
 santa_cruz,2026-11-24,Congelados,0.738,0.738,2.527
-santa_cruz,2026-11-24,Cuidado Personal,1.614,1.555,3.801
+santa_cruz,2026-11-24,Cuidado Personal,1.614,1.555,3.744
 santa_cruz,2026-11-24,Cuidado del Bebé,1.504,0.539,4.757
-santa_cruz,2026-11-24,Cuidado del Hogar,1.554,1.506,3.705
+santa_cruz,2026-11-24,Cuidado del Hogar,1.554,1.554,3.280
 santa_cruz,2026-11-24,Cuidados Otc,1.695,,
 santa_cruz,2026-11-24,Farmacia Otc,0.000,,
-santa_cruz,2026-11-24,Fiambres,0.567,0.567,1.867
-santa_cruz,2026-11-24,Frutas y Verduras,-0.020,-0.020,0.186
+santa_cruz,2026-11-24,Fiambres,0.567,0.567,1.703
+santa_cruz,2026-11-24,Frutas y Verduras,-0.020,-0.020,0.185
 santa_cruz,2026-11-24,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-24,Lácteos y Derivados,-0.031,-0.031,0.502
+santa_cruz,2026-11-24,Lácteos y Derivados,-0.031,-0.031,0.482
 santa_cruz,2026-11-24,Panadería,0.383,0.383,0.383
 santa_cruz,2026-11-24,Pastelería y Masas Típicas,0.495,0.495,0.639
-cochabamba,2026-11-25,Abarrotes,0.698,0.698,1.314
+cochabamba,2026-11-25,Abarrotes,0.698,0.698,1.411
 cochabamba,2026-11-25,Bazar,-0.405,-0.405,1.958
-cochabamba,2026-11-25,Bebidas,0.529,0.529,1.168
+cochabamba,2026-11-25,Bebidas,0.529,0.529,1.011
 cochabamba,2026-11-25,Carnes,9.181,8.792,13.952
-cochabamba,2026-11-25,Compuesto,0.512,0.455,1.790
-cochabamba,2026-11-25,Congelados,0.369,0.369,0.793
-cochabamba,2026-11-25,Cuidado Personal,1.123,0.808,2.703
-cochabamba,2026-11-25,Cuidado del Bebé,-0.360,-1.887,2.640
-cochabamba,2026-11-25,Cuidado del Hogar,1.899,1.899,4.150
-cochabamba,2026-11-25,Fiambres,0.156,0.156,2.611
+cochabamba,2026-11-25,Compuesto,0.512,0.418,2.016
+cochabamba,2026-11-25,Congelados,0.369,0.369,0.731
+cochabamba,2026-11-25,Cuidado Personal,1.123,0.421,2.607
+cochabamba,2026-11-25,Cuidado del Bebé,-0.360,-2.861,3.875
+cochabamba,2026-11-25,Cuidado del Hogar,1.899,1.899,4.152
+cochabamba,2026-11-25,Fiambres,0.156,0.156,4.007
 cochabamba,2026-11-25,Frutas y Verduras,1.026,,
 cochabamba,2026-11-25,Granos y Hortalizas,0.150,0.150,2.265
-cochabamba,2026-11-25,Lácteos y Derivados,-0.670,-0.670,-0.281
-cochabamba,2026-11-25,Panadería,0.829,0.829,0.948
+cochabamba,2026-11-25,Lácteos y Derivados,-0.670,-0.670,-0.392
+cochabamba,2026-11-25,Panadería,0.829,0.829,0.905
 cochabamba,2026-11-25,Pastelería y Masas Típicas,0.454,0.447,0.454
-la_paz,2026-11-25,Abarrotes,0.757,0.757,1.108
+la_paz,2026-11-25,Abarrotes,0.757,0.757,1.114
 la_paz,2026-11-25,Bazar,0.421,0.421,1.609
-la_paz,2026-11-25,Bebidas,0.292,0.292,0.760
+la_paz,2026-11-25,Bebidas,0.292,0.292,0.723
 la_paz,2026-11-25,Carnes,6.897,5.112,10.372
-la_paz,2026-11-25,Compuesto,0.662,0.375,1.745
-la_paz,2026-11-25,Congelados,0.085,0.085,0.406
-la_paz,2026-11-25,Cuidado Personal,0.562,-0.478,1.996
-la_paz,2026-11-25,Cuidado del Bebé,-0.229,-3.676,4.816
-la_paz,2026-11-25,Cuidado del Hogar,1.758,1.758,3.693
-la_paz,2026-11-25,Fiambres,-0.547,-0.547,1.768
+la_paz,2026-11-25,Compuesto,0.662,0.404,1.751
+la_paz,2026-11-25,Congelados,0.085,0.085,0.421
+la_paz,2026-11-25,Cuidado Personal,0.562,-0.104,1.960
+la_paz,2026-11-25,Cuidado del Bebé,-0.229,-3.685,4.792
+la_paz,2026-11-25,Cuidado del Hogar,1.758,1.758,3.773
+la_paz,2026-11-25,Fiambres,-0.547,-0.547,1.875
 la_paz,2026-11-25,Frutas y Verduras,-2.325,-2.378,-2.316
 la_paz,2026-11-25,Granos y Hortalizas,0.254,0.254,2.817
-la_paz,2026-11-25,Lácteos y Derivados,-0.284,-0.284,-0.060
+la_paz,2026-11-25,Lácteos y Derivados,-0.284,-0.284,-0.078
 la_paz,2026-11-25,Panadería,0.310,0.310,0.330
 la_paz,2026-11-25,Pastelería y Masas Típicas,0.409,0.409,0.737
 santa_cruz,2026-11-25,Abarrotes,0.430,0.430,1.511
 santa_cruz,2026-11-25,Bazar,0.704,0.704,6.423
-santa_cruz,2026-11-25,Bebidas,0.481,0.481,0.942
+santa_cruz,2026-11-25,Bebidas,0.481,0.481,0.925
 santa_cruz,2026-11-25,Carnes,4.900,3.492,5.940
-santa_cruz,2026-11-25,Compuesto,0.739,0.662,2.094
+santa_cruz,2026-11-25,Compuesto,0.739,0.668,2.025
 santa_cruz,2026-11-25,Congelados,0.737,0.737,2.602
-santa_cruz,2026-11-25,Cuidado Personal,1.679,1.617,3.972
+santa_cruz,2026-11-25,Cuidado Personal,1.679,1.617,3.912
 santa_cruz,2026-11-25,Cuidado del Bebé,1.504,0.494,4.911
-santa_cruz,2026-11-25,Cuidado del Hogar,1.554,1.504,3.802
+santa_cruz,2026-11-25,Cuidado del Hogar,1.554,1.554,3.359
 santa_cruz,2026-11-25,Cuidados Otc,1.695,,
 santa_cruz,2026-11-25,Farmacia Otc,0.000,,
-santa_cruz,2026-11-25,Fiambres,0.567,0.567,1.926
+santa_cruz,2026-11-25,Fiambres,0.567,0.567,1.754
 santa_cruz,2026-11-25,Frutas y Verduras,-0.170,-0.170,0.044
 santa_cruz,2026-11-25,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-25,Lácteos y Derivados,-0.193,-0.193,0.369
+santa_cruz,2026-11-25,Lácteos y Derivados,-0.193,-0.193,0.348
 santa_cruz,2026-11-25,Panadería,0.383,0.383,0.383
 santa_cruz,2026-11-25,Pastelería y Masas Típicas,0.495,0.495,0.645
-cochabamba,2026-11-26,Abarrotes,0.699,0.699,1.343
+cochabamba,2026-11-26,Abarrotes,0.699,0.699,1.444
 cochabamba,2026-11-26,Bazar,-0.405,-0.405,2.054
-cochabamba,2026-11-26,Bebidas,0.430,0.430,1.098
+cochabamba,2026-11-26,Bebidas,0.430,0.430,0.933
 cochabamba,2026-11-26,Carnes,8.873,8.470,13.825
-cochabamba,2026-11-26,Compuesto,0.369,0.310,1.701
-cochabamba,2026-11-26,Congelados,0.369,0.369,0.810
-cochabamba,2026-11-26,Cuidado Personal,0.470,0.142,2.116
-cochabamba,2026-11-26,Cuidado del Bebé,-0.360,-1.949,2.764
-cochabamba,2026-11-26,Cuidado del Hogar,1.878,1.878,4.228
-cochabamba,2026-11-26,Fiambres,0.165,0.165,2.721
+cochabamba,2026-11-26,Compuesto,0.369,0.271,1.934
+cochabamba,2026-11-26,Congelados,0.369,0.369,0.745
+cochabamba,2026-11-26,Cuidado Personal,0.470,-0.258,2.010
+cochabamba,2026-11-26,Cuidado del Bebé,-0.360,-2.961,4.051
+cochabamba,2026-11-26,Cuidado del Hogar,1.878,1.878,4.230
+cochabamba,2026-11-26,Fiambres,0.165,0.165,4.175
 cochabamba,2026-11-26,Frutas y Verduras,-2.553,,
 cochabamba,2026-11-26,Granos y Hortalizas,0.150,0.150,2.350
-cochabamba,2026-11-26,Lácteos y Derivados,-0.670,-0.670,-0.259
-cochabamba,2026-11-26,Panadería,0.829,0.829,0.957
+cochabamba,2026-11-26,Lácteos y Derivados,-0.670,-0.670,-0.376
+cochabamba,2026-11-26,Panadería,0.829,0.829,0.911
 cochabamba,2026-11-26,Pastelería y Masas Típicas,0.454,0.447,0.454
-la_paz,2026-11-26,Abarrotes,0.757,0.757,1.125
+la_paz,2026-11-26,Abarrotes,0.757,0.757,1.131
 la_paz,2026-11-26,Bazar,0.421,0.421,1.672
-la_paz,2026-11-26,Bebidas,0.224,0.224,0.712
+la_paz,2026-11-26,Bebidas,0.224,0.224,0.674
 la_paz,2026-11-26,Carnes,6.897,5.041,10.513
-la_paz,2026-11-26,Compuesto,0.612,0.309,1.744
-la_paz,2026-11-26,Congelados,0.085,0.085,0.421
-la_paz,2026-11-26,Cuidado Personal,0.250,-0.831,1.739
-la_paz,2026-11-26,Cuidado del Bebé,-0.229,-3.826,5.044
-la_paz,2026-11-26,Cuidado del Hogar,1.756,1.756,3.774
-la_paz,2026-11-26,Fiambres,-0.251,-0.251,2.166
+la_paz,2026-11-26,Compuesto,0.612,0.339,1.750
+la_paz,2026-11-26,Congelados,0.085,0.085,0.437
+la_paz,2026-11-26,Cuidado Personal,0.250,-0.442,1.703
+la_paz,2026-11-26,Cuidado del Bebé,-0.229,-3.834,5.019
+la_paz,2026-11-26,Cuidado del Hogar,1.756,1.756,3.858
+la_paz,2026-11-26,Fiambres,-0.251,-0.251,2.278
 la_paz,2026-11-26,Frutas y Verduras,-2.796,-2.907,-2.777
 la_paz,2026-11-26,Granos y Hortalizas,0.254,0.254,2.921
-la_paz,2026-11-26,Lácteos y Derivados,-0.284,-0.284,-0.049
+la_paz,2026-11-26,Lácteos y Derivados,-0.284,-0.284,-0.067
 la_paz,2026-11-26,Panadería,0.319,0.319,0.341
 la_paz,2026-11-26,Pastelería y Masas Típicas,0.409,0.409,0.761
 santa_cruz,2026-11-26,Abarrotes,0.436,0.436,1.564
 santa_cruz,2026-11-26,Bazar,0.588,0.588,6.536
-santa_cruz,2026-11-26,Bebidas,0.481,0.481,0.965
+santa_cruz,2026-11-26,Bebidas,0.481,0.481,0.947
 santa_cruz,2026-11-26,Carnes,3.867,2.418,4.939
-santa_cruz,2026-11-26,Compuesto,0.684,0.604,2.098
+santa_cruz,2026-11-26,Compuesto,0.684,0.610,2.027
 santa_cruz,2026-11-26,Congelados,0.737,0.737,2.688
-santa_cruz,2026-11-26,Cuidado Personal,1.679,1.614,4.078
+santa_cruz,2026-11-26,Cuidado Personal,1.679,1.614,4.015
 santa_cruz,2026-11-26,Cuidado del Bebé,1.504,0.450,5.066
-santa_cruz,2026-11-26,Cuidado del Hogar,1.554,1.502,3.901
+santa_cruz,2026-11-26,Cuidado del Hogar,1.554,1.554,3.437
 santa_cruz,2026-11-26,Cuidados Otc,1.695,,
 santa_cruz,2026-11-26,Farmacia Otc,0.000,,
-santa_cruz,2026-11-26,Fiambres,0.554,0.554,1.972
-santa_cruz,2026-11-26,Frutas y Verduras,-0.170,-0.170,0.053
+santa_cruz,2026-11-26,Fiambres,0.554,0.554,1.792
+santa_cruz,2026-11-26,Frutas y Verduras,-0.170,-0.170,0.052
 santa_cruz,2026-11-26,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-26,Lácteos y Derivados,-0.443,-0.443,0.147
+santa_cruz,2026-11-26,Lácteos y Derivados,-0.443,-0.443,0.125
 santa_cruz,2026-11-26,Panadería,0.373,0.373,0.373
 santa_cruz,2026-11-26,Pastelería y Masas Típicas,0.495,0.495,0.651
-cochabamba,2026-11-27,Abarrotes,0.699,0.699,1.371
+cochabamba,2026-11-27,Abarrotes,0.699,0.699,1.476
 cochabamba,2026-11-27,Bazar,-0.405,-0.405,2.150
-cochabamba,2026-11-27,Bebidas,0.430,0.430,1.127
+cochabamba,2026-11-27,Bebidas,0.430,0.430,0.955
 cochabamba,2026-11-27,Carnes,6.460,6.051,11.494
-cochabamba,2026-11-27,Compuesto,0.148,0.087,1.534
-cochabamba,2026-11-27,Congelados,0.337,0.337,0.797
-cochabamba,2026-11-27,Cuidado Personal,0.470,0.127,2.193
-cochabamba,2026-11-27,Cuidado del Bebé,-0.360,-2.011,2.889
-cochabamba,2026-11-27,Cuidado del Hogar,1.334,1.334,3.774
-cochabamba,2026-11-27,Fiambres,0.121,0.121,2.777
+cochabamba,2026-11-27,Compuesto,0.148,0.046,1.774
+cochabamba,2026-11-27,Congelados,0.337,0.337,0.729
+cochabamba,2026-11-27,Cuidado Personal,0.470,-0.289,2.076
+cochabamba,2026-11-27,Cuidado del Bebé,-0.360,-3.062,4.227
+cochabamba,2026-11-27,Cuidado del Hogar,1.334,1.334,3.776
+cochabamba,2026-11-27,Fiambres,0.121,0.121,4.290
 cochabamba,2026-11-27,Frutas y Verduras,-5.806,,
 cochabamba,2026-11-27,Granos y Hortalizas,0.150,0.150,2.460
-cochabamba,2026-11-27,Lácteos y Derivados,-0.698,-0.698,-0.265
-cochabamba,2026-11-27,Panadería,0.829,0.829,0.969
+cochabamba,2026-11-27,Lácteos y Derivados,-0.698,-0.698,-0.389
+cochabamba,2026-11-27,Panadería,0.829,0.829,0.919
 cochabamba,2026-11-27,Pastelería y Masas Típicas,0.418,0.416,0.418
-la_paz,2026-11-27,Abarrotes,0.757,0.757,1.142
+la_paz,2026-11-27,Abarrotes,0.757,0.757,1.148
 la_paz,2026-11-27,Bazar,0.421,0.421,1.736
-la_paz,2026-11-27,Bebidas,0.216,0.216,0.726
+la_paz,2026-11-27,Bebidas,0.216,0.216,0.686
 la_paz,2026-11-27,Carnes,5.909,4.001,9.633
-la_paz,2026-11-27,Compuesto,0.537,0.218,1.719
-la_paz,2026-11-27,Congelados,0.085,0.085,0.438
-la_paz,2026-11-27,Cuidado Personal,0.256,-0.867,1.807
-la_paz,2026-11-27,Cuidado del Bebé,-0.229,-3.975,5.273
-la_paz,2026-11-27,Cuidado del Hogar,1.310,1.310,3.404
-la_paz,2026-11-27,Fiambres,-0.349,-0.349,2.159
+la_paz,2026-11-27,Compuesto,0.537,0.250,1.726
+la_paz,2026-11-27,Congelados,0.085,0.085,0.454
+la_paz,2026-11-27,Cuidado Personal,0.256,-0.463,1.769
+la_paz,2026-11-27,Cuidado del Bebé,-0.229,-3.984,5.247
+la_paz,2026-11-27,Cuidado del Hogar,1.310,1.310,3.491
+la_paz,2026-11-27,Fiambres,-0.349,-0.349,2.275
 la_paz,2026-11-27,Frutas y Verduras,-2.403,-2.573,-2.374
 la_paz,2026-11-27,Granos y Hortalizas,0.254,0.254,3.092
-la_paz,2026-11-27,Lácteos y Derivados,-0.260,-0.260,-0.013
+la_paz,2026-11-27,Lácteos y Derivados,-0.260,-0.260,-0.032
 la_paz,2026-11-27,Panadería,0.319,0.319,0.348
 la_paz,2026-11-27,Pastelería y Masas Típicas,0.409,0.409,0.785
 santa_cruz,2026-11-27,Abarrotes,0.436,0.436,1.611
 santa_cruz,2026-11-27,Bazar,0.588,0.588,6.771
-santa_cruz,2026-11-27,Bebidas,0.481,0.481,0.987
+santa_cruz,2026-11-27,Bebidas,0.481,0.481,0.968
 santa_cruz,2026-11-27,Carnes,3.852,2.347,4.965
-santa_cruz,2026-11-27,Compuesto,0.683,0.600,2.157
+santa_cruz,2026-11-27,Compuesto,0.683,0.606,2.083
 santa_cruz,2026-11-27,Congelados,0.733,0.733,2.770
-santa_cruz,2026-11-27,Cuidado Personal,1.666,1.598,4.174
+santa_cruz,2026-11-27,Cuidado Personal,1.666,1.598,4.108
 santa_cruz,2026-11-27,Cuidado del Bebé,1.504,0.405,5.220
-santa_cruz,2026-11-27,Cuidado del Hogar,1.554,1.499,4.000
+santa_cruz,2026-11-27,Cuidado del Hogar,1.554,1.554,3.516
 santa_cruz,2026-11-27,Cuidados Otc,1.695,,
 santa_cruz,2026-11-27,Farmacia Otc,0.000,,
-santa_cruz,2026-11-27,Fiambres,0.554,0.554,2.031
+santa_cruz,2026-11-27,Fiambres,0.554,0.554,1.844
 santa_cruz,2026-11-27,Frutas y Verduras,-0.170,-0.170,0.061
 santa_cruz,2026-11-27,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-27,Lácteos y Derivados,-0.439,-0.439,0.180
+santa_cruz,2026-11-27,Lácteos y Derivados,-0.439,-0.439,0.157
 santa_cruz,2026-11-27,Panadería,0.373,0.373,0.373
 santa_cruz,2026-11-27,Pastelería y Masas Típicas,0.495,0.495,0.657
-cochabamba,2026-11-28,Abarrotes,0.670,0.670,1.369
+cochabamba,2026-11-28,Abarrotes,0.670,0.670,1.479
 cochabamba,2026-11-28,Bazar,0.070,0.070,2.733
-cochabamba,2026-11-28,Bebidas,0.430,0.430,1.155
+cochabamba,2026-11-28,Bebidas,0.430,0.430,0.976
 cochabamba,2026-11-28,Carnes,5.854,5.432,11.048
-cochabamba,2026-11-28,Compuesto,0.309,0.246,1.756
-cochabamba,2026-11-28,Congelados,0.332,0.332,0.812
-cochabamba,2026-11-28,Cuidado Personal,0.470,0.112,2.269
-cochabamba,2026-11-28,Cuidado del Bebé,-0.360,-2.072,3.015
-cochabamba,2026-11-28,Cuidado del Hogar,1.334,1.334,3.876
-cochabamba,2026-11-28,Fiambres,0.128,0.128,2.886
+cochabamba,2026-11-28,Compuesto,0.309,0.204,2.005
+cochabamba,2026-11-28,Congelados,0.332,0.332,0.740
+cochabamba,2026-11-28,Cuidado Personal,0.470,-0.320,2.142
+cochabamba,2026-11-28,Cuidado del Bebé,-0.360,-3.161,4.404
+cochabamba,2026-11-28,Cuidado del Hogar,1.334,1.334,3.877
+cochabamba,2026-11-28,Fiambres,0.128,0.128,4.458
 cochabamba,2026-11-28,Frutas y Verduras,0.387,,
 cochabamba,2026-11-28,Granos y Hortalizas,0.150,0.150,2.569
-cochabamba,2026-11-28,Lácteos y Derivados,-0.700,-0.700,-0.246
-cochabamba,2026-11-28,Panadería,0.824,0.824,0.978
+cochabamba,2026-11-28,Lácteos y Derivados,-0.700,-0.700,-0.376
+cochabamba,2026-11-28,Panadería,0.824,0.824,0.923
 cochabamba,2026-11-28,Pastelería y Masas Típicas,0.418,0.418,0.421
-la_paz,2026-11-28,Abarrotes,0.725,0.725,1.127
+la_paz,2026-11-28,Abarrotes,0.725,0.725,1.134
 la_paz,2026-11-28,Bazar,0.657,0.657,2.038
-la_paz,2026-11-28,Bebidas,0.299,0.299,0.830
+la_paz,2026-11-28,Bebidas,0.299,0.299,0.788
 la_paz,2026-11-28,Carnes,4.328,2.380,8.134
-la_paz,2026-11-28,Compuesto,0.487,0.152,1.720
-la_paz,2026-11-28,Congelados,0.085,0.085,0.455
-la_paz,2026-11-28,Cuidado Personal,0.256,-0.910,1.868
-la_paz,2026-11-28,Cuidado del Bebé,-0.229,-4.124,5.503
-la_paz,2026-11-28,Cuidado del Hogar,1.334,1.334,3.512
-la_paz,2026-11-28,Fiambres,-0.341,-0.341,2.261
+la_paz,2026-11-28,Compuesto,0.487,0.185,1.727
+la_paz,2026-11-28,Congelados,0.085,0.085,0.471
+la_paz,2026-11-28,Cuidado Personal,0.256,-0.490,1.828
+la_paz,2026-11-28,Cuidado del Bebé,-0.229,-4.133,5.476
+la_paz,2026-11-28,Cuidado del Hogar,1.334,1.334,3.602
+la_paz,2026-11-28,Fiambres,-0.341,-0.341,2.382
 la_paz,2026-11-28,Frutas y Verduras,-2.093,-2.321,-2.054
 la_paz,2026-11-28,Granos y Hortalizas,0.254,0.254,3.262
-la_paz,2026-11-28,Lácteos y Derivados,-0.267,-0.267,-0.009
+la_paz,2026-11-28,Lácteos y Derivados,-0.267,-0.267,-0.029
 la_paz,2026-11-28,Panadería,0.319,0.319,0.355
 la_paz,2026-11-28,Pastelería y Masas Típicas,0.409,0.409,0.809
 santa_cruz,2026-11-28,Abarrotes,0.450,0.450,1.672
 santa_cruz,2026-11-28,Bazar,0.588,0.588,7.008
-santa_cruz,2026-11-28,Bebidas,0.501,0.501,1.031
+santa_cruz,2026-11-28,Bebidas,0.501,0.501,1.011
 santa_cruz,2026-11-28,Carnes,2.716,1.173,3.858
-santa_cruz,2026-11-28,Compuesto,0.704,0.617,2.238
+santa_cruz,2026-11-28,Compuesto,0.704,0.623,2.161
 santa_cruz,2026-11-28,Congelados,0.728,0.728,2.850
-santa_cruz,2026-11-28,Cuidado Personal,1.621,1.550,4.236
+santa_cruz,2026-11-28,Cuidado Personal,1.621,1.550,4.167
 santa_cruz,2026-11-28,Cuidado del Bebé,1.498,0.354,5.369
-santa_cruz,2026-11-28,Cuidado del Hogar,1.494,1.437,4.038
+santa_cruz,2026-11-28,Cuidado del Hogar,1.494,1.494,3.535
 santa_cruz,2026-11-28,Cuidados Otc,1.695,,
 santa_cruz,2026-11-28,Farmacia Otc,0.000,,
-santa_cruz,2026-11-28,Fiambres,0.554,0.554,2.090
-santa_cruz,2026-11-28,Frutas y Verduras,-0.170,-0.170,0.070
+santa_cruz,2026-11-28,Fiambres,0.554,0.554,1.896
+santa_cruz,2026-11-28,Frutas y Verduras,-0.170,-0.170,0.069
 santa_cruz,2026-11-28,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-28,Lácteos y Derivados,-0.084,-0.084,0.566
+santa_cruz,2026-11-28,Lácteos y Derivados,-0.084,-0.084,0.542
 santa_cruz,2026-11-28,Panadería,0.373,0.373,0.373
 santa_cruz,2026-11-28,Pastelería y Masas Típicas,0.495,0.495,0.663
-cochabamba,2026-11-29,Abarrotes,0.719,0.719,1.424
+cochabamba,2026-11-29,Abarrotes,0.719,0.719,1.535
 cochabamba,2026-11-29,Bazar,0.070,0.070,2.733
-cochabamba,2026-11-29,Bebidas,0.430,0.430,1.160
+cochabamba,2026-11-29,Bebidas,0.430,0.430,0.979
 cochabamba,2026-11-29,Carnes,5.854,5.432,11.048
-cochabamba,2026-11-29,Compuesto,0.298,0.234,1.755
-cochabamba,2026-11-29,Congelados,0.309,0.309,0.794
-cochabamba,2026-11-29,Cuidado Personal,0.316,-0.046,2.137
-cochabamba,2026-11-29,Cuidado del Bebé,-0.360,-2.076,3.022
+cochabamba,2026-11-29,Compuesto,0.298,0.193,2.001
+cochabamba,2026-11-29,Congelados,0.309,0.309,0.719
+cochabamba,2026-11-29,Cuidado Personal,0.316,-0.479,1.999
+cochabamba,2026-11-29,Cuidado del Bebé,-0.360,-3.165,4.411
 cochabamba,2026-11-29,Cuidado del Hogar,1.355,1.355,3.918
-cochabamba,2026-11-29,Fiambres,0.128,0.128,2.890
+cochabamba,2026-11-29,Fiambres,0.128,0.128,4.465
 cochabamba,2026-11-29,Frutas y Verduras,0.387,,
 cochabamba,2026-11-29,Granos y Hortalizas,0.150,0.150,2.593
-cochabamba,2026-11-29,Lácteos y Derivados,-0.735,-0.735,-0.273
-cochabamba,2026-11-29,Panadería,0.824,0.824,0.989
+cochabamba,2026-11-29,Lácteos y Derivados,-0.735,-0.735,-0.407
+cochabamba,2026-11-29,Panadería,0.824,0.824,0.930
 cochabamba,2026-11-29,Pastelería y Masas Típicas,0.418,0.418,0.426
-la_paz,2026-11-29,Abarrotes,0.824,0.824,1.233
+la_paz,2026-11-29,Abarrotes,0.824,0.824,1.239
 la_paz,2026-11-29,Bazar,0.657,0.657,2.063
-la_paz,2026-11-29,Bebidas,0.299,0.299,0.838
+la_paz,2026-11-29,Bebidas,0.299,0.299,0.796
 la_paz,2026-11-29,Carnes,3.201,1.273,6.966
-la_paz,2026-11-29,Compuesto,0.410,0.069,1.653
-la_paz,2026-11-29,Congelados,0.002,0.002,0.377
-la_paz,2026-11-29,Cuidado Personal,0.057,-1.113,1.672
-la_paz,2026-11-29,Cuidado del Bebé,-0.229,-4.165,5.567
-la_paz,2026-11-29,Cuidado del Hogar,1.377,1.377,3.566
-la_paz,2026-11-29,Fiambres,-0.523,-0.523,2.075
+la_paz,2026-11-29,Compuesto,0.410,0.102,1.660
+la_paz,2026-11-29,Congelados,0.002,0.002,0.393
+la_paz,2026-11-29,Cuidado Personal,0.057,-0.691,1.632
+la_paz,2026-11-29,Cuidado del Bebé,-0.229,-4.175,5.540
+la_paz,2026-11-29,Cuidado del Hogar,1.377,1.377,3.657
+la_paz,2026-11-29,Fiambres,-0.523,-0.523,2.196
 la_paz,2026-11-29,Frutas y Verduras,-1.912,-2.197,-1.863
 la_paz,2026-11-29,Granos y Hortalizas,0.254,0.254,3.329
-la_paz,2026-11-29,Lácteos y Derivados,-0.440,-0.440,-0.177
+la_paz,2026-11-29,Lácteos y Derivados,-0.440,-0.440,-0.197
 la_paz,2026-11-29,Panadería,0.319,0.319,0.362
 la_paz,2026-11-29,Pastelería y Masas Típicas,0.409,0.409,0.826
 santa_cruz,2026-11-29,Abarrotes,0.403,0.403,1.634
 santa_cruz,2026-11-29,Bazar,0.588,0.588,7.016
-santa_cruz,2026-11-29,Bebidas,0.497,0.497,1.035
+santa_cruz,2026-11-29,Bebidas,0.497,0.497,1.015
 santa_cruz,2026-11-29,Carnes,2.255,0.719,3.391
-santa_cruz,2026-11-29,Compuesto,0.629,0.542,2.174
+santa_cruz,2026-11-29,Compuesto,0.629,0.548,2.096
 santa_cruz,2026-11-29,Congelados,0.728,0.728,2.861
-santa_cruz,2026-11-29,Cuidado Personal,1.390,1.319,4.028
+santa_cruz,2026-11-29,Cuidado Personal,1.390,1.319,3.959
 santa_cruz,2026-11-29,Cuidado del Bebé,1.847,0.689,5.769
-santa_cruz,2026-11-29,Cuidado del Hogar,0.803,0.746,3.345
+santa_cruz,2026-11-29,Cuidado del Hogar,0.803,0.803,2.843
 santa_cruz,2026-11-29,Cuidados Otc,1.495,,
 santa_cruz,2026-11-29,Farmacia Otc,0.000,,
-santa_cruz,2026-11-29,Fiambres,0.367,0.367,1.916
+santa_cruz,2026-11-29,Fiambres,0.367,0.367,1.720
 santa_cruz,2026-11-29,Frutas y Verduras,0.840,0.840,1.082
 santa_cruz,2026-11-29,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-29,Lácteos y Derivados,-0.084,-0.084,0.579
+santa_cruz,2026-11-29,Lácteos y Derivados,-0.084,-0.084,0.554
 santa_cruz,2026-11-29,Panadería,0.373,0.373,0.373
 santa_cruz,2026-11-29,Pastelería y Masas Típicas,0.495,0.495,0.663
-cochabamba,2026-11-30,Abarrotes,0.606,0.606,1.316
+cochabamba,2026-11-30,Abarrotes,0.606,0.606,1.428
 cochabamba,2026-11-30,Bazar,0.070,0.070,2.733
-cochabamba,2026-11-30,Bebidas,0.303,0.303,1.037
+cochabamba,2026-11-30,Bebidas,0.303,0.303,0.854
 cochabamba,2026-11-30,Carnes,5.854,5.432,11.048
-cochabamba,2026-11-30,Compuesto,0.406,0.342,1.875
-cochabamba,2026-11-30,Congelados,0.606,0.606,1.095
-cochabamba,2026-11-30,Cuidado Personal,0.308,-0.059,2.151
-cochabamba,2026-11-30,Cuidado del Bebé,-0.144,-1.867,3.253
-cochabamba,2026-11-30,Cuidado del Hogar,0.507,0.507,3.068
-cochabamba,2026-11-30,Fiambres,0.230,0.230,3.000
+cochabamba,2026-11-30,Compuesto,0.406,0.300,2.119
+cochabamba,2026-11-30,Congelados,0.606,0.606,1.019
+cochabamba,2026-11-30,Cuidado Personal,0.308,-0.493,2.002
+cochabamba,2026-11-30,Cuidado del Bebé,-0.144,-2.960,4.645
+cochabamba,2026-11-30,Cuidado del Hogar,0.507,0.507,3.067
+cochabamba,2026-11-30,Fiambres,0.230,0.230,4.578
 cochabamba,2026-11-30,Frutas y Verduras,2.544,,
 cochabamba,2026-11-30,Granos y Hortalizas,0.150,0.150,2.617
-cochabamba,2026-11-30,Lácteos y Derivados,-0.498,-0.498,-0.026
-cochabamba,2026-11-30,Panadería,0.824,0.824,1.001
+cochabamba,2026-11-30,Lácteos y Derivados,-0.498,-0.498,-0.164
+cochabamba,2026-11-30,Panadería,0.824,0.824,0.938
 cochabamba,2026-11-30,Pastelería y Masas Típicas,0.418,0.418,0.431
-la_paz,2026-11-30,Abarrotes,0.724,0.724,1.138
+la_paz,2026-11-30,Abarrotes,0.724,0.724,1.144
 la_paz,2026-11-30,Bazar,0.657,0.657,2.087
-la_paz,2026-11-30,Bebidas,0.207,0.207,0.754
+la_paz,2026-11-30,Bebidas,0.207,0.207,0.710
 la_paz,2026-11-30,Carnes,3.201,1.273,6.966
-la_paz,2026-11-30,Compuesto,0.321,-0.025,1.575
-la_paz,2026-11-30,Congelados,0.250,0.250,0.630
-la_paz,2026-11-30,Cuidado Personal,0.017,-1.158,1.639
-la_paz,2026-11-30,Cuidado del Bebé,-0.521,-4.472,5.299
-la_paz,2026-11-30,Cuidado del Hogar,0.457,0.457,2.637
-la_paz,2026-11-30,Fiambres,-0.530,-0.530,2.067
+la_paz,2026-11-30,Compuesto,0.321,0.008,1.581
+la_paz,2026-11-30,Congelados,0.250,0.250,0.646
+la_paz,2026-11-30,Cuidado Personal,0.017,-0.735,1.598
+la_paz,2026-11-30,Cuidado del Bebé,-0.521,-4.480,5.269
+la_paz,2026-11-30,Cuidado del Hogar,0.457,0.457,2.727
+la_paz,2026-11-30,Fiambres,-0.530,-0.530,2.188
 la_paz,2026-11-30,Frutas y Verduras,-1.912,-2.253,-1.853
 la_paz,2026-11-30,Granos y Hortalizas,0.254,0.254,3.396
-la_paz,2026-11-30,Lácteos y Derivados,-0.137,-0.137,0.135
+la_paz,2026-11-30,Lácteos y Derivados,-0.137,-0.137,0.114
 la_paz,2026-11-30,Panadería,0.316,0.317,0.366
 la_paz,2026-11-30,Pastelería y Masas Típicas,0.409,0.409,0.844
 santa_cruz,2026-11-30,Abarrotes,0.550,0.550,1.791
 santa_cruz,2026-11-30,Bazar,0.588,0.588,7.024
-santa_cruz,2026-11-30,Bebidas,0.497,0.497,1.043
+santa_cruz,2026-11-30,Bebidas,0.497,0.497,1.022
 santa_cruz,2026-11-30,Carnes,2.255,0.719,3.391
-santa_cruz,2026-11-30,Compuesto,0.580,0.492,2.136
+santa_cruz,2026-11-30,Compuesto,0.580,0.498,2.057
 santa_cruz,2026-11-30,Congelados,0.728,0.728,2.874
-santa_cruz,2026-11-30,Cuidado Personal,1.217,1.144,3.880
+santa_cruz,2026-11-30,Cuidado Personal,1.217,1.144,3.810
 santa_cruz,2026-11-30,Cuidado del Bebé,1.500,0.332,5.456
-santa_cruz,2026-11-30,Cuidado del Hogar,0.461,0.405,3.008
+santa_cruz,2026-11-30,Cuidado del Hogar,0.461,0.461,2.505
 santa_cruz,2026-11-30,Cuidados Otc,0.000,,
 santa_cruz,2026-11-30,Farmacia Otc,0.000,,
-santa_cruz,2026-11-30,Fiambres,0.367,0.367,1.932
+santa_cruz,2026-11-30,Fiambres,0.367,0.367,1.733
 santa_cruz,2026-11-30,Frutas y Verduras,0.840,0.840,1.082
 santa_cruz,2026-11-30,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-11-30,Lácteos y Derivados,-0.085,-0.085,0.591
+santa_cruz,2026-11-30,Lácteos y Derivados,-0.085,-0.085,0.566
 santa_cruz,2026-11-30,Panadería,0.373,0.373,0.373
 santa_cruz,2026-11-30,Pastelería y Masas Típicas,0.495,0.495,0.663
-cochabamba,2026-12-01,Abarrotes,0.804,0.804,1.522
+cochabamba,2026-12-01,Abarrotes,0.804,0.804,1.635
 cochabamba,2026-12-01,Bazar,0.128,0.128,2.793
-cochabamba,2026-12-01,Bebidas,0.545,0.545,1.287
+cochabamba,2026-12-01,Bebidas,0.545,0.545,1.101
 cochabamba,2026-12-01,Carnes,5.854,5.432,11.048
-cochabamba,2026-12-01,Compuesto,0.609,0.545,2.091
-cochabamba,2026-12-01,Congelados,0.913,0.913,1.407
-cochabamba,2026-12-01,Cuidado Personal,0.312,-0.059,2.179
-cochabamba,2026-12-01,Cuidado del Bebé,-0.128,-1.856,3.277
-cochabamba,2026-12-01,Cuidado del Hogar,0.522,0.522,3.102
-cochabamba,2026-12-01,Fiambres,0.396,0.396,3.175
+cochabamba,2026-12-01,Compuesto,0.609,0.503,2.334
+cochabamba,2026-12-01,Congelados,0.913,0.913,1.330
+cochabamba,2026-12-01,Cuidado Personal,0.312,-0.494,2.019
+cochabamba,2026-12-01,Cuidado del Bebé,-0.128,-2.949,4.669
+cochabamba,2026-12-01,Cuidado del Hogar,0.522,0.522,3.100
+cochabamba,2026-12-01,Fiambres,0.396,0.396,4.758
 cochabamba,2026-12-01,Frutas y Verduras,3.181,,
 cochabamba,2026-12-01,Granos y Hortalizas,0.150,0.150,2.641
-cochabamba,2026-12-01,Lácteos y Derivados,-0.223,-0.223,0.259
-cochabamba,2026-12-01,Panadería,0.824,0.824,1.014
+cochabamba,2026-12-01,Lácteos y Derivados,-0.223,-0.223,0.118
+cochabamba,2026-12-01,Panadería,0.824,0.824,0.946
 cochabamba,2026-12-01,Pastelería y Masas Típicas,0.418,0.418,0.436
-la_paz,2026-12-01,Abarrotes,0.920,0.920,1.341
+la_paz,2026-12-01,Abarrotes,0.920,0.920,1.347
 la_paz,2026-12-01,Bazar,0.657,0.657,2.112
-la_paz,2026-12-01,Bebidas,0.430,0.430,0.987
+la_paz,2026-12-01,Bebidas,0.430,0.430,0.941
 la_paz,2026-12-01,Carnes,3.201,1.273,6.966
-la_paz,2026-12-01,Compuesto,0.412,0.061,1.679
-la_paz,2026-12-01,Congelados,0.627,0.627,1.014
-la_paz,2026-12-01,Cuidado Personal,0.021,-1.159,1.650
-la_paz,2026-12-01,Cuidado del Bebé,-0.521,-4.498,5.340
-la_paz,2026-12-01,Cuidado del Hogar,0.474,0.474,2.665
-la_paz,2026-12-01,Fiambres,-0.256,-0.256,2.349
+la_paz,2026-12-01,Compuesto,0.412,0.094,1.685
+la_paz,2026-12-01,Congelados,0.627,0.627,1.029
+la_paz,2026-12-01,Cuidado Personal,0.021,-0.734,1.608
+la_paz,2026-12-01,Cuidado del Bebé,-0.521,-4.504,5.308
+la_paz,2026-12-01,Cuidado del Hogar,0.474,0.474,2.756
+la_paz,2026-12-01,Fiambres,-0.256,-0.256,2.470
 la_paz,2026-12-01,Frutas y Verduras,-2.238,-2.635,-2.170
 la_paz,2026-12-01,Granos y Hortalizas,0.254,0.254,3.462
-la_paz,2026-12-01,Lácteos y Derivados,0.196,0.196,0.477
+la_paz,2026-12-01,Lácteos y Derivados,0.196,0.196,0.456
 la_paz,2026-12-01,Panadería,0.316,0.317,0.373
 la_paz,2026-12-01,Pastelería y Masas Típicas,0.409,0.409,0.861
 santa_cruz,2026-12-01,Abarrotes,0.666,0.666,1.917
 santa_cruz,2026-12-01,Bazar,0.588,0.588,7.033
-santa_cruz,2026-12-01,Bebidas,0.497,0.497,1.050
+santa_cruz,2026-12-01,Bebidas,0.497,0.497,1.029
 santa_cruz,2026-12-01,Carnes,2.405,0.866,3.543
-santa_cruz,2026-12-01,Compuesto,0.713,0.624,2.282
+santa_cruz,2026-12-01,Compuesto,0.713,0.630,2.202
 santa_cruz,2026-12-01,Congelados,0.943,0.943,3.108
-santa_cruz,2026-12-01,Cuidado Personal,1.382,1.309,4.080
+santa_cruz,2026-12-01,Cuidado Personal,1.382,1.309,4.009
 santa_cruz,2026-12-01,Cuidado del Bebé,1.738,0.553,5.750
-santa_cruz,2026-12-01,Cuidado del Hogar,0.529,0.472,3.090
+santa_cruz,2026-12-01,Cuidado del Hogar,0.529,0.529,2.584
 santa_cruz,2026-12-01,Cuidados Otc,0.000,,
 santa_cruz,2026-12-01,Farmacia Otc,0.000,,
-santa_cruz,2026-12-01,Fiambres,0.437,0.437,2.020
+santa_cruz,2026-12-01,Fiambres,0.437,0.437,1.816
 santa_cruz,2026-12-01,Frutas y Verduras,0.842,0.842,1.082
 santa_cruz,2026-12-01,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-12-01,Lácteos y Derivados,0.375,0.375,1.066
+santa_cruz,2026-12-01,Lácteos y Derivados,0.375,0.375,1.040
 santa_cruz,2026-12-01,Panadería,0.373,0.373,0.373
 santa_cruz,2026-12-01,Pastelería y Masas Típicas,0.495,0.495,0.662
-cochabamba,2026-12-02,Abarrotes,0.956,0.956,1.682
+cochabamba,2026-12-02,Abarrotes,0.956,0.956,1.797
 cochabamba,2026-12-02,Bazar,0.137,0.137,2.802
-cochabamba,2026-12-02,Bebidas,0.568,0.568,1.317
+cochabamba,2026-12-02,Bebidas,0.568,0.568,1.128
 cochabamba,2026-12-02,Carnes,6.027,5.605,11.230
-cochabamba,2026-12-02,Compuesto,0.607,0.543,2.101
-cochabamba,2026-12-02,Congelados,0.913,0.913,1.413
-cochabamba,2026-12-02,Cuidado Personal,0.795,0.417,2.695
-cochabamba,2026-12-02,Cuidado del Bebé,-0.538,-2.262,2.860
-cochabamba,2026-12-02,Cuidado del Hogar,0.427,0.427,3.024
-cochabamba,2026-12-02,Fiambres,0.396,0.396,3.181
+cochabamba,2026-12-02,Compuesto,0.607,0.500,2.341
+cochabamba,2026-12-02,Congelados,0.913,0.913,1.334
+cochabamba,2026-12-02,Cuidado Personal,0.795,-0.021,2.521
+cochabamba,2026-12-02,Cuidado del Bebé,-0.538,-3.351,4.247
+cochabamba,2026-12-02,Cuidado del Hogar,0.427,0.427,3.021
+cochabamba,2026-12-02,Fiambres,0.396,0.396,4.764
 cochabamba,2026-12-02,Frutas y Verduras,3.181,,
 cochabamba,2026-12-02,Granos y Hortalizas,0.150,0.150,2.665
-cochabamba,2026-12-02,Lácteos y Derivados,-0.223,-0.223,0.267
-cochabamba,2026-12-02,Panadería,0.674,0.674,0.878
+cochabamba,2026-12-02,Lácteos y Derivados,-0.223,-0.223,0.123
+cochabamba,2026-12-02,Panadería,0.674,0.674,0.805
 cochabamba,2026-12-02,Pastelería y Masas Típicas,0.418,0.419,0.442
-la_paz,2026-12-02,Abarrotes,0.981,0.981,1.409
+la_paz,2026-12-02,Abarrotes,0.981,0.981,1.414
 la_paz,2026-12-02,Bazar,0.657,0.657,2.161
-la_paz,2026-12-02,Bebidas,0.441,0.441,1.008
+la_paz,2026-12-02,Bebidas,0.441,0.441,0.960
 la_paz,2026-12-02,Carnes,3.201,1.273,6.966
-la_paz,2026-12-02,Compuesto,0.426,0.069,1.708
-la_paz,2026-12-02,Congelados,0.627,0.627,1.018
-la_paz,2026-12-02,Cuidado Personal,0.122,-1.065,1.761
-la_paz,2026-12-02,Cuidado del Bebé,-0.521,-4.524,5.381
-la_paz,2026-12-02,Cuidado del Hogar,0.480,0.480,2.681
-la_paz,2026-12-02,Fiambres,-0.256,-0.256,2.349
+la_paz,2026-12-02,Compuesto,0.426,0.103,1.713
+la_paz,2026-12-02,Congelados,0.627,0.627,1.033
+la_paz,2026-12-02,Cuidado Personal,0.122,-0.637,1.719
+la_paz,2026-12-02,Cuidado del Bebé,-0.521,-4.529,5.346
+la_paz,2026-12-02,Cuidado del Hogar,0.480,0.480,2.772
+la_paz,2026-12-02,Fiambres,-0.256,-0.256,2.470
 la_paz,2026-12-02,Frutas y Verduras,-2.292,-2.744,-2.214
 la_paz,2026-12-02,Granos y Hortalizas,0.254,0.254,3.529
-la_paz,2026-12-02,Lácteos y Derivados,0.183,0.183,0.475
+la_paz,2026-12-02,Lácteos y Derivados,0.183,0.183,0.453
 la_paz,2026-12-02,Panadería,0.316,0.317,0.382
 la_paz,2026-12-02,Pastelería y Masas Típicas,0.409,0.409,0.878
 santa_cruz,2026-12-02,Abarrotes,0.673,0.673,1.933
 santa_cruz,2026-12-02,Bazar,0.588,0.588,7.041
-santa_cruz,2026-12-02,Bebidas,0.495,0.495,1.055
+santa_cruz,2026-12-02,Bebidas,0.495,0.495,1.034
 santa_cruz,2026-12-02,Carnes,2.509,0.969,3.649
-santa_cruz,2026-12-02,Compuesto,0.760,0.670,2.341
+santa_cruz,2026-12-02,Compuesto,0.760,0.676,2.261
 santa_cruz,2026-12-02,Congelados,0.827,0.827,3.004
-santa_cruz,2026-12-02,Cuidado Personal,1.520,1.446,4.250
+santa_cruz,2026-12-02,Cuidado Personal,1.520,1.446,4.178
 santa_cruz,2026-12-02,Cuidado del Bebé,1.477,0.282,5.527
-santa_cruz,2026-12-02,Cuidado del Hogar,1.163,1.105,3.754
+santa_cruz,2026-12-02,Cuidado del Hogar,1.163,1.163,3.242
 santa_cruz,2026-12-02,Cuidados Otc,0.000,,
 santa_cruz,2026-12-02,Farmacia Otc,0.000,,
-santa_cruz,2026-12-02,Fiambres,0.412,0.412,2.013
+santa_cruz,2026-12-02,Fiambres,0.412,0.412,1.804
 santa_cruz,2026-12-02,Frutas y Verduras,0.842,0.842,1.079
 santa_cruz,2026-12-02,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-12-02,Lácteos y Derivados,0.302,0.302,1.004
+santa_cruz,2026-12-02,Lácteos y Derivados,0.302,0.302,0.979
 santa_cruz,2026-12-02,Panadería,0.373,0.373,0.373
 santa_cruz,2026-12-02,Pastelería y Masas Típicas,0.495,0.495,0.662
-cochabamba,2026-12-03,Abarrotes,0.131,0.131,0.857
+cochabamba,2026-12-03,Abarrotes,0.131,0.131,0.972
 cochabamba,2026-12-03,Bazar,0.137,0.137,2.802
-cochabamba,2026-12-03,Bebidas,0.130,0.130,0.883
+cochabamba,2026-12-03,Bebidas,0.130,0.130,0.693
 cochabamba,2026-12-03,Carnes,5.463,5.042,10.638
-cochabamba,2026-12-03,Compuesto,0.420,0.355,1.923
-cochabamba,2026-12-03,Congelados,0.908,0.908,1.413
-cochabamba,2026-12-03,Cuidado Personal,0.927,0.543,2.855
-cochabamba,2026-12-03,Cuidado del Bebé,-0.578,-2.305,2.826
-cochabamba,2026-12-03,Cuidado del Hogar,0.690,0.690,3.315
-cochabamba,2026-12-03,Fiambres,0.345,0.345,3.134
+cochabamba,2026-12-03,Compuesto,0.420,0.313,2.159
+cochabamba,2026-12-03,Congelados,0.908,0.908,1.333
+cochabamba,2026-12-03,Cuidado Personal,0.927,0.103,2.668
+cochabamba,2026-12-03,Cuidado del Bebé,-0.578,-3.395,4.212
+cochabamba,2026-12-03,Cuidado del Hogar,0.690,0.690,3.311
+cochabamba,2026-12-03,Fiambres,0.345,0.345,4.718
 cochabamba,2026-12-03,Frutas y Verduras,1.162,,
 cochabamba,2026-12-03,Granos y Hortalizas,0.150,0.150,2.689
-cochabamba,2026-12-03,Lácteos y Derivados,-0.218,-0.218,0.281
-cochabamba,2026-12-03,Panadería,0.674,0.674,0.892
+cochabamba,2026-12-03,Lácteos y Derivados,-0.218,-0.218,0.133
+cochabamba,2026-12-03,Panadería,0.674,0.674,0.814
 cochabamba,2026-12-03,Pastelería y Masas Típicas,0.418,0.419,0.447
-la_paz,2026-12-03,Abarrotes,0.134,0.134,0.564
+la_paz,2026-12-03,Abarrotes,0.134,0.134,0.569
 la_paz,2026-12-03,Bazar,0.662,0.662,2.229
-la_paz,2026-12-03,Bebidas,0.077,0.077,0.648
+la_paz,2026-12-03,Bebidas,0.077,0.077,0.599
 la_paz,2026-12-03,Carnes,3.201,1.273,6.966
-la_paz,2026-12-03,Compuesto,0.469,0.107,1.765
-la_paz,2026-12-03,Congelados,0.627,0.627,1.023
-la_paz,2026-12-03,Cuidado Personal,0.895,-0.307,2.555
-la_paz,2026-12-03,Cuidado del Bebé,-0.708,-4.730,5.223
-la_paz,2026-12-03,Cuidado del Hogar,1.214,1.214,3.442
-la_paz,2026-12-03,Fiambres,-0.256,-0.256,2.349
+la_paz,2026-12-03,Compuesto,0.469,0.141,1.770
+la_paz,2026-12-03,Congelados,0.627,0.627,1.037
+la_paz,2026-12-03,Cuidado Personal,0.895,0.126,2.512
+la_paz,2026-12-03,Cuidado del Bebé,-0.708,-4.734,5.186
+la_paz,2026-12-03,Cuidado del Hogar,1.214,1.214,3.533
+la_paz,2026-12-03,Fiambres,-0.256,-0.256,2.470
 la_paz,2026-12-03,Frutas y Verduras,-1.000,-1.515,-0.912
 la_paz,2026-12-03,Granos y Hortalizas,0.254,0.254,3.596
-la_paz,2026-12-03,Lácteos y Derivados,0.021,0.021,0.323
+la_paz,2026-12-03,Lácteos y Derivados,0.021,0.021,0.300
 la_paz,2026-12-03,Panadería,0.316,0.317,0.393
 la_paz,2026-12-03,Pastelería y Masas Típicas,0.409,0.409,0.895
 santa_cruz,2026-12-03,Abarrotes,0.668,0.668,1.936
 santa_cruz,2026-12-03,Bazar,0.588,0.588,7.049
-santa_cruz,2026-12-03,Bebidas,0.494,0.494,1.062
+santa_cruz,2026-12-03,Bebidas,0.494,0.494,1.041
 santa_cruz,2026-12-03,Carnes,3.328,1.776,4.477
-santa_cruz,2026-12-03,Compuesto,0.749,0.658,2.342
+santa_cruz,2026-12-03,Compuesto,0.749,0.664,2.261
 santa_cruz,2026-12-03,Congelados,0.625,0.625,2.811
-santa_cruz,2026-12-03,Cuidado Personal,1.567,1.492,4.328
+santa_cruz,2026-12-03,Cuidado Personal,1.567,1.492,4.255
 santa_cruz,2026-12-03,Cuidado del Bebé,1.310,0.103,5.400
-santa_cruz,2026-12-03,Cuidado del Hogar,1.163,1.105,3.768
+santa_cruz,2026-12-03,Cuidado del Hogar,1.163,1.163,3.253
 santa_cruz,2026-12-03,Cuidados Otc,-8.161,,
 santa_cruz,2026-12-03,Farmacia Otc,0.000,,
-santa_cruz,2026-12-03,Fiambres,0.412,0.412,2.035
-santa_cruz,2026-12-03,Frutas y Verduras,0.842,0.842,1.077
+santa_cruz,2026-12-03,Fiambres,0.412,0.412,1.820
+santa_cruz,2026-12-03,Frutas y Verduras,0.842,0.842,1.076
 santa_cruz,2026-12-03,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-12-03,Lácteos y Derivados,0.302,0.302,1.017
+santa_cruz,2026-12-03,Lácteos y Derivados,0.302,0.302,0.991
 santa_cruz,2026-12-03,Panadería,0.373,0.373,0.373
 santa_cruz,2026-12-03,Pastelería y Masas Típicas,0.495,0.495,0.662
-cochabamba,2026-12-04,Abarrotes,0.129,0.129,0.862
+cochabamba,2026-12-04,Abarrotes,0.129,0.129,0.978
 cochabamba,2026-12-04,Bazar,0.137,0.137,2.828
-cochabamba,2026-12-04,Bebidas,0.106,0.106,0.867
+cochabamba,2026-12-04,Bebidas,0.106,0.106,0.674
 cochabamba,2026-12-04,Carnes,6.118,5.696,11.326
-cochabamba,2026-12-04,Compuesto,0.279,0.214,1.794
-cochabamba,2026-12-04,Congelados,0.855,0.855,1.368
-cochabamba,2026-12-04,Cuidado Personal,0.919,0.530,2.875
-cochabamba,2026-12-04,Cuidado del Bebé,-0.594,-2.326,2.821
-cochabamba,2026-12-04,Cuidado del Hogar,0.690,0.690,3.338
-cochabamba,2026-12-04,Fiambres,0.345,0.345,3.141
+cochabamba,2026-12-04,Compuesto,0.279,0.172,2.028
+cochabamba,2026-12-04,Congelados,0.855,0.855,1.285
+cochabamba,2026-12-04,Cuidado Personal,0.919,0.090,2.674
+cochabamba,2026-12-04,Cuidado del Bebé,-0.594,-3.418,4.209
+cochabamba,2026-12-04,Cuidado del Hogar,0.690,0.690,3.332
+cochabamba,2026-12-04,Fiambres,0.345,0.345,4.726
 cochabamba,2026-12-04,Frutas y Verduras,1.162,,
 cochabamba,2026-12-04,Granos y Hortalizas,0.150,0.150,2.713
-cochabamba,2026-12-04,Lácteos y Derivados,-0.480,-0.480,0.027
-cochabamba,2026-12-04,Panadería,0.255,0.255,0.486
+cochabamba,2026-12-04,Lácteos y Derivados,-0.480,-0.480,-0.124
+cochabamba,2026-12-04,Panadería,0.255,0.255,0.404
 cochabamba,2026-12-04,Pastelería y Masas Típicas,0.418,0.419,0.453
-la_paz,2026-12-04,Abarrotes,0.133,0.133,0.569
+la_paz,2026-12-04,Abarrotes,0.133,0.133,0.573
 la_paz,2026-12-04,Bazar,0.609,0.609,2.238
-la_paz,2026-12-04,Bebidas,0.064,0.064,0.638
+la_paz,2026-12-04,Bebidas,0.064,0.064,0.588
 la_paz,2026-12-04,Carnes,4.420,2.469,8.229
-la_paz,2026-12-04,Compuesto,0.522,0.154,1.832
-la_paz,2026-12-04,Congelados,0.423,0.423,0.823
-la_paz,2026-12-04,Cuidado Personal,0.884,-0.323,2.552
-la_paz,2026-12-04,Cuidado del Bebé,-0.715,-4.763,5.256
-la_paz,2026-12-04,Cuidado del Hogar,1.184,1.184,3.421
-la_paz,2026-12-04,Fiambres,-0.075,-0.075,2.534
+la_paz,2026-12-04,Compuesto,0.522,0.188,1.837
+la_paz,2026-12-04,Congelados,0.423,0.423,0.836
+la_paz,2026-12-04,Cuidado Personal,0.884,0.113,2.509
+la_paz,2026-12-04,Cuidado del Bebé,-0.715,-4.766,5.217
+la_paz,2026-12-04,Cuidado del Hogar,1.184,1.184,3.512
+la_paz,2026-12-04,Fiambres,-0.075,-0.075,2.656
 la_paz,2026-12-04,Frutas y Verduras,-1.000,-1.572,-0.902
 la_paz,2026-12-04,Granos y Hortalizas,0.254,0.254,3.663
-la_paz,2026-12-04,Lácteos y Derivados,-0.161,-0.161,0.150
+la_paz,2026-12-04,Lácteos y Derivados,-0.161,-0.161,0.127
 la_paz,2026-12-04,Panadería,0.316,0.317,0.409
 la_paz,2026-12-04,Pastelería y Masas Típicas,0.409,0.409,0.912
 santa_cruz,2026-12-04,Abarrotes,0.666,0.666,1.941
 santa_cruz,2026-12-04,Bazar,0.588,0.588,7.058
-santa_cruz,2026-12-04,Bebidas,0.494,0.494,1.070
+santa_cruz,2026-12-04,Bebidas,0.494,0.494,1.048
 santa_cruz,2026-12-04,Carnes,4.293,2.726,5.452
-santa_cruz,2026-12-04,Compuesto,0.754,0.663,2.361
+santa_cruz,2026-12-04,Compuesto,0.754,0.669,2.278
 santa_cruz,2026-12-04,Congelados,0.625,0.625,2.825
-santa_cruz,2026-12-04,Cuidado Personal,1.567,1.492,4.361
+santa_cruz,2026-12-04,Cuidado Personal,1.567,1.492,4.287
 santa_cruz,2026-12-04,Cuidado del Bebé,1.336,0.115,5.478
-santa_cruz,2026-12-04,Cuidado del Hogar,1.163,1.104,3.782
+santa_cruz,2026-12-04,Cuidado del Hogar,1.163,1.163,3.265
 santa_cruz,2026-12-04,Cuidados Otc,-8.161,,
 santa_cruz,2026-12-04,Farmacia Otc,0.000,,
-santa_cruz,2026-12-04,Fiambres,0.269,0.269,1.917
-santa_cruz,2026-12-04,Frutas y Verduras,0.842,0.842,1.084
+santa_cruz,2026-12-04,Fiambres,0.269,0.269,1.692
+santa_cruz,2026-12-04,Frutas y Verduras,0.842,0.842,1.074
 santa_cruz,2026-12-04,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-12-04,Lácteos y Derivados,0.301,0.301,1.028
+santa_cruz,2026-12-04,Lácteos y Derivados,0.301,0.301,1.002
 santa_cruz,2026-12-04,Panadería,0.373,0.373,0.373
 santa_cruz,2026-12-04,Pastelería y Masas Típicas,0.495,0.495,0.662
-cochabamba,2026-12-05,Abarrotes,0.117,0.117,0.858
+cochabamba,2026-12-05,Abarrotes,0.117,0.117,0.975
 cochabamba,2026-12-05,Bazar,0.137,0.137,2.854
-cochabamba,2026-12-05,Bebidas,0.101,0.101,0.869
+cochabamba,2026-12-05,Bebidas,0.101,0.101,0.674
 cochabamba,2026-12-05,Carnes,6.389,5.965,11.609
-cochabamba,2026-12-05,Compuesto,0.292,0.226,1.821
-cochabamba,2026-12-05,Congelados,0.857,0.857,1.377
-cochabamba,2026-12-05,Cuidado Personal,0.897,0.503,2.880
-cochabamba,2026-12-05,Cuidado del Bebé,-0.550,-2.289,2.878
-cochabamba,2026-12-05,Cuidado del Hogar,0.767,0.767,3.439
-cochabamba,2026-12-05,Fiambres,0.345,0.345,3.148
+cochabamba,2026-12-05,Compuesto,0.292,0.184,2.052
+cochabamba,2026-12-05,Congelados,0.857,0.857,1.293
+cochabamba,2026-12-05,Cuidado Personal,0.897,0.062,2.665
+cochabamba,2026-12-05,Cuidado del Bebé,-0.550,-3.382,4.268
+cochabamba,2026-12-05,Cuidado del Hogar,0.767,0.767,3.430
+cochabamba,2026-12-05,Fiambres,0.345,0.345,4.734
 cochabamba,2026-12-05,Frutas y Verduras,1.162,,
 cochabamba,2026-12-05,Granos y Hortalizas,0.150,0.150,2.737
-cochabamba,2026-12-05,Lácteos y Derivados,-0.476,-0.476,0.040
-cochabamba,2026-12-05,Panadería,0.255,0.255,0.501
+cochabamba,2026-12-05,Lácteos y Derivados,-0.476,-0.476,-0.114
+cochabamba,2026-12-05,Panadería,0.255,0.255,0.413
 cochabamba,2026-12-05,Pastelería y Masas Típicas,0.418,0.419,0.458
-la_paz,2026-12-05,Abarrotes,-0.061,-0.061,0.381
+la_paz,2026-12-05,Abarrotes,-0.061,-0.061,0.384
 la_paz,2026-12-05,Bazar,0.609,0.609,2.300
-la_paz,2026-12-05,Bebidas,0.105,0.105,0.684
+la_paz,2026-12-05,Bebidas,0.105,0.105,0.632
 la_paz,2026-12-05,Carnes,4.566,2.613,8.381
-la_paz,2026-12-05,Compuesto,0.483,0.110,1.806
-la_paz,2026-12-05,Congelados,0.419,0.419,0.824
-la_paz,2026-12-05,Cuidado Personal,0.884,-0.329,2.560
-la_paz,2026-12-05,Cuidado del Bebé,-0.676,-4.752,5.338
-la_paz,2026-12-05,Cuidado del Hogar,1.255,1.255,3.503
-la_paz,2026-12-05,Fiambres,-0.075,-0.075,2.536
+la_paz,2026-12-05,Compuesto,0.483,0.145,1.811
+la_paz,2026-12-05,Congelados,0.419,0.419,0.837
+la_paz,2026-12-05,Cuidado Personal,0.884,0.109,2.515
+la_paz,2026-12-05,Cuidado del Bebé,-0.676,-4.753,5.297
+la_paz,2026-12-05,Cuidado del Hogar,1.255,1.255,3.595
+la_paz,2026-12-05,Fiambres,-0.075,-0.075,2.657
 la_paz,2026-12-05,Frutas y Verduras,-1.453,-2.079,-1.346
 la_paz,2026-12-05,Granos y Hortalizas,0.254,0.254,3.729
-la_paz,2026-12-05,Lácteos y Derivados,-0.161,-0.161,0.160
+la_paz,2026-12-05,Lácteos y Derivados,-0.161,-0.161,0.136
 la_paz,2026-12-05,Panadería,0.316,0.317,0.424
 la_paz,2026-12-05,Pastelería y Masas Típicas,0.409,0.409,0.924
 santa_cruz,2026-12-05,Abarrotes,0.716,0.716,1.997
 santa_cruz,2026-12-05,Bazar,0.588,0.588,7.066
-santa_cruz,2026-12-05,Bebidas,0.621,0.621,1.204
+santa_cruz,2026-12-05,Bebidas,0.621,0.621,1.183
 santa_cruz,2026-12-05,Carnes,5.231,3.650,6.401
-santa_cruz,2026-12-05,Compuesto,0.759,0.668,2.379
+santa_cruz,2026-12-05,Compuesto,0.759,0.674,2.294
 santa_cruz,2026-12-05,Congelados,0.513,0.513,2.724
-santa_cruz,2026-12-05,Cuidado Personal,1.561,1.484,4.388
+santa_cruz,2026-12-05,Cuidado Personal,1.561,1.484,4.313
 santa_cruz,2026-12-05,Cuidado del Bebé,1.191,-0.039,5.363
-santa_cruz,2026-12-05,Cuidado del Hogar,1.187,1.128,3.822
+santa_cruz,2026-12-05,Cuidado del Hogar,1.187,1.187,3.302
 santa_cruz,2026-12-05,Cuidados Otc,-8.161,,
 santa_cruz,2026-12-05,Farmacia Otc,0.000,,
-santa_cruz,2026-12-05,Fiambres,0.293,0.293,1.968
-santa_cruz,2026-12-05,Frutas y Verduras,0.842,0.842,1.091
+santa_cruz,2026-12-05,Fiambres,0.293,0.293,1.733
+santa_cruz,2026-12-05,Frutas y Verduras,0.842,0.842,1.071
 santa_cruz,2026-12-05,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-12-05,Lácteos y Derivados,0.222,0.222,0.961
+santa_cruz,2026-12-05,Lácteos y Derivados,0.222,0.222,0.935
 santa_cruz,2026-12-05,Panadería,0.373,0.373,0.373
 santa_cruz,2026-12-05,Pastelería y Masas Típicas,0.495,0.495,0.661
-cochabamba,2026-12-06,Abarrotes,0.117,0.117,0.866
+cochabamba,2026-12-06,Abarrotes,0.117,0.117,0.984
 cochabamba,2026-12-06,Bazar,0.137,0.137,2.880
-cochabamba,2026-12-06,Bebidas,0.101,0.101,0.876
+cochabamba,2026-12-06,Bebidas,0.101,0.101,0.679
 cochabamba,2026-12-06,Carnes,6.389,5.965,11.609
-cochabamba,2026-12-06,Compuesto,0.294,0.228,1.843
-cochabamba,2026-12-06,Congelados,0.857,0.857,1.388
-cochabamba,2026-12-06,Cuidado Personal,0.897,0.496,2.912
-cochabamba,2026-12-06,Cuidado del Bebé,-0.391,-2.138,3.054
-cochabamba,2026-12-06,Cuidado del Hogar,0.752,0.752,3.451
-cochabamba,2026-12-06,Fiambres,0.345,0.345,3.158
+cochabamba,2026-12-06,Compuesto,0.294,0.186,2.067
+cochabamba,2026-12-06,Congelados,0.857,0.857,1.298
+cochabamba,2026-12-06,Cuidado Personal,0.897,0.055,2.680
+cochabamba,2026-12-06,Cuidado del Bebé,-0.391,-3.235,4.449
+cochabamba,2026-12-06,Cuidado del Hogar,0.752,0.752,3.438
+cochabamba,2026-12-06,Fiambres,0.345,0.345,4.742
 cochabamba,2026-12-06,Frutas y Verduras,1.162,,
 cochabamba,2026-12-06,Granos y Hortalizas,0.150,0.150,2.761
-cochabamba,2026-12-06,Lácteos y Derivados,-0.476,-0.476,0.058
-cochabamba,2026-12-06,Panadería,0.255,0.255,0.522
+cochabamba,2026-12-06,Lácteos y Derivados,-0.476,-0.476,-0.102
+cochabamba,2026-12-06,Panadería,0.255,0.255,0.423
 cochabamba,2026-12-06,Pastelería y Masas Típicas,0.418,0.420,0.470
-la_paz,2026-12-06,Abarrotes,-0.061,-0.061,0.388
+la_paz,2026-12-06,Abarrotes,-0.061,-0.061,0.391
 la_paz,2026-12-06,Bazar,0.609,0.609,2.362
-la_paz,2026-12-06,Bebidas,0.105,0.105,0.689
+la_paz,2026-12-06,Bebidas,0.105,0.105,0.636
 la_paz,2026-12-06,Carnes,4.566,2.613,8.381
-la_paz,2026-12-06,Compuesto,0.396,0.019,1.736
-la_paz,2026-12-06,Congelados,0.419,0.419,0.828
-la_paz,2026-12-06,Cuidado Personal,0.778,-0.440,2.461
-la_paz,2026-12-06,Cuidado del Bebé,-1.933,-5.988,4.054
-la_paz,2026-12-06,Cuidado del Hogar,0.774,0.774,3.023
-la_paz,2026-12-06,Fiambres,-0.075,-0.075,2.548
+la_paz,2026-12-06,Compuesto,0.396,0.053,1.739
+la_paz,2026-12-06,Congelados,0.419,0.419,0.841
+la_paz,2026-12-06,Cuidado Personal,0.778,0.000,2.416
+la_paz,2026-12-06,Cuidado del Bebé,-1.933,-5.984,4.004
+la_paz,2026-12-06,Cuidado del Hogar,0.774,0.774,3.112
+la_paz,2026-12-06,Fiambres,-0.075,-0.075,2.664
 la_paz,2026-12-06,Frutas y Verduras,-1.453,-2.135,-1.336
 la_paz,2026-12-06,Granos y Hortalizas,0.254,0.254,3.830
-la_paz,2026-12-06,Lácteos y Derivados,-0.161,-0.161,0.171
+la_paz,2026-12-06,Lácteos y Derivados,-0.161,-0.161,0.146
 la_paz,2026-12-06,Panadería,0.316,0.317,0.439
 la_paz,2026-12-06,Pastelería y Masas Típicas,0.409,0.409,0.945
 santa_cruz,2026-12-06,Abarrotes,0.716,0.716,2.003
 santa_cruz,2026-12-06,Bazar,0.588,0.588,7.064
-santa_cruz,2026-12-06,Bebidas,0.621,0.621,1.212
+santa_cruz,2026-12-06,Bebidas,0.621,0.621,1.190
 santa_cruz,2026-12-06,Carnes,6.185,4.589,7.365
-santa_cruz,2026-12-06,Compuesto,0.783,0.691,2.417
+santa_cruz,2026-12-06,Compuesto,0.783,0.697,2.330
 santa_cruz,2026-12-06,Congelados,0.555,0.555,2.784
-santa_cruz,2026-12-06,Cuidado Personal,1.561,1.483,4.423
+santa_cruz,2026-12-06,Cuidado Personal,1.561,1.483,4.347
 santa_cruz,2026-12-06,Cuidado del Bebé,1.190,-0.050,5.398
-santa_cruz,2026-12-06,Cuidado del Hogar,1.187,1.128,3.840
+santa_cruz,2026-12-06,Cuidado del Hogar,1.187,1.187,3.316
 santa_cruz,2026-12-06,Cuidados Otc,-8.161,,
 santa_cruz,2026-12-06,Farmacia Otc,0.000,,
-santa_cruz,2026-12-06,Fiambres,0.354,0.354,2.058
-santa_cruz,2026-12-06,Frutas y Verduras,0.842,0.842,1.122
+santa_cruz,2026-12-06,Fiambres,0.354,0.354,1.812
+santa_cruz,2026-12-06,Frutas y Verduras,0.842,0.842,1.068
 santa_cruz,2026-12-06,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-12-06,Lácteos y Derivados,0.222,0.222,0.979
+santa_cruz,2026-12-06,Lácteos y Derivados,0.222,0.222,0.952
 santa_cruz,2026-12-06,Panadería,0.373,0.373,0.373
 santa_cruz,2026-12-06,Pastelería y Masas Típicas,0.495,0.495,0.661
-cochabamba,2026-12-07,Abarrotes,0.117,0.117,0.874
+cochabamba,2026-12-07,Abarrotes,0.117,0.117,0.994
 cochabamba,2026-12-07,Bazar,0.137,0.137,2.906
-cochabamba,2026-12-07,Bebidas,0.101,0.101,0.883
+cochabamba,2026-12-07,Bebidas,0.101,0.101,0.684
 cochabamba,2026-12-07,Carnes,6.389,5.965,11.609
-cochabamba,2026-12-07,Compuesto,0.294,0.228,1.864
-cochabamba,2026-12-07,Congelados,0.857,0.857,1.399
-cochabamba,2026-12-07,Cuidado Personal,0.901,0.494,2.950
-cochabamba,2026-12-07,Cuidado del Bebé,-0.391,-2.145,3.070
-cochabamba,2026-12-07,Cuidado del Hogar,0.752,0.752,3.479
-cochabamba,2026-12-07,Fiambres,0.345,0.345,3.168
+cochabamba,2026-12-07,Compuesto,0.294,0.185,2.082
+cochabamba,2026-12-07,Congelados,0.857,0.857,1.305
+cochabamba,2026-12-07,Cuidado Personal,0.901,0.052,2.700
+cochabamba,2026-12-07,Cuidado del Bebé,-0.391,-3.246,4.468
+cochabamba,2026-12-07,Cuidado del Hogar,0.752,0.752,3.462
+cochabamba,2026-12-07,Fiambres,0.345,0.345,4.750
 cochabamba,2026-12-07,Frutas y Verduras,1.162,,
 cochabamba,2026-12-07,Granos y Hortalizas,0.150,0.150,2.785
-cochabamba,2026-12-07,Lácteos y Derivados,-0.476,-0.476,0.082
-cochabamba,2026-12-07,Panadería,0.255,0.255,0.544
+cochabamba,2026-12-07,Lácteos y Derivados,-0.476,-0.476,-0.086
+cochabamba,2026-12-07,Panadería,0.255,0.255,0.432
 cochabamba,2026-12-07,Pastelería y Masas Típicas,0.418,0.420,0.481
-la_paz,2026-12-07,Abarrotes,-0.061,-0.061,0.399
+la_paz,2026-12-07,Abarrotes,-0.061,-0.061,0.400
 la_paz,2026-12-07,Bazar,0.609,0.609,2.425
-la_paz,2026-12-07,Bebidas,0.105,0.105,0.695
+la_paz,2026-12-07,Bebidas,0.105,0.105,0.640
 la_paz,2026-12-07,Carnes,4.566,2.613,8.381
-la_paz,2026-12-07,Compuesto,0.397,0.014,1.756
-la_paz,2026-12-07,Congelados,0.419,0.419,0.837
-la_paz,2026-12-07,Cuidado Personal,0.782,-0.443,2.474
-la_paz,2026-12-07,Cuidado del Bebé,-1.933,-6.019,4.102
-la_paz,2026-12-07,Cuidado del Hogar,0.711,0.711,2.974
-la_paz,2026-12-07,Fiambres,-0.075,-0.075,2.561
+la_paz,2026-12-07,Compuesto,0.397,0.049,1.758
+la_paz,2026-12-07,Congelados,0.419,0.419,0.849
+la_paz,2026-12-07,Cuidado Personal,0.782,-0.000,2.428
+la_paz,2026-12-07,Cuidado del Bebé,-1.933,-6.010,4.045
+la_paz,2026-12-07,Cuidado del Hogar,0.711,0.711,3.058
+la_paz,2026-12-07,Fiambres,-0.075,-0.075,2.672
 la_paz,2026-12-07,Frutas y Verduras,-1.353,-2.092,-1.227
 la_paz,2026-12-07,Granos y Hortalizas,0.254,0.254,3.930
-la_paz,2026-12-07,Lácteos y Derivados,-0.176,-0.176,0.166
-la_paz,2026-12-07,Panadería,0.316,0.317,0.471
+la_paz,2026-12-07,Lácteos y Derivados,-0.176,-0.176,0.141
+la_paz,2026-12-07,Panadería,0.316,0.317,0.462
 la_paz,2026-12-07,Pastelería y Masas Típicas,0.409,0.409,0.973
 santa_cruz,2026-12-07,Abarrotes,0.716,0.716,2.011
 santa_cruz,2026-12-07,Bazar,0.588,0.588,7.063
-santa_cruz,2026-12-07,Bebidas,0.621,0.621,1.225
+santa_cruz,2026-12-07,Bebidas,0.621,0.621,1.197
 santa_cruz,2026-12-07,Carnes,6.185,4.589,7.365
-santa_cruz,2026-12-07,Compuesto,0.783,0.690,2.434
+santa_cruz,2026-12-07,Compuesto,0.783,0.697,2.344
 santa_cruz,2026-12-07,Congelados,0.555,0.555,2.799
-santa_cruz,2026-12-07,Cuidado Personal,1.561,1.482,4.459
+santa_cruz,2026-12-07,Cuidado Personal,1.561,1.482,4.383
 santa_cruz,2026-12-07,Cuidado del Bebé,1.191,-0.061,5.439
-santa_cruz,2026-12-07,Cuidado del Hogar,1.187,1.127,3.862
+santa_cruz,2026-12-07,Cuidado del Hogar,1.187,1.187,3.333
 santa_cruz,2026-12-07,Cuidados Otc,-8.161,,
 santa_cruz,2026-12-07,Farmacia Otc,0.000,,
-santa_cruz,2026-12-07,Fiambres,0.354,0.354,2.097
-santa_cruz,2026-12-07,Frutas y Verduras,0.842,0.842,1.153
+santa_cruz,2026-12-07,Fiambres,0.354,0.354,1.834
+santa_cruz,2026-12-07,Frutas y Verduras,0.842,0.842,1.066
 santa_cruz,2026-12-07,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-12-07,Lácteos y Derivados,0.222,0.222,1.002
+santa_cruz,2026-12-07,Lácteos y Derivados,0.222,0.222,0.974
 santa_cruz,2026-12-07,Panadería,0.373,0.373,0.373
 santa_cruz,2026-12-07,Pastelería y Masas Típicas,0.495,0.495,0.661
-cochabamba,2026-12-08,Abarrotes,0.195,0.195,0.960
+cochabamba,2026-12-08,Abarrotes,0.195,0.195,1.081
 cochabamba,2026-12-08,Bazar,0.320,0.320,3.120
-cochabamba,2026-12-08,Bebidas,0.217,0.217,1.007
+cochabamba,2026-12-08,Bebidas,0.217,0.217,0.806
 cochabamba,2026-12-08,Carnes,6.638,6.213,11.871
-cochabamba,2026-12-08,Compuesto,0.153,0.086,1.744
-cochabamba,2026-12-08,Congelados,0.892,0.892,1.447
-cochabamba,2026-12-08,Cuidado Personal,0.842,0.429,2.922
-cochabamba,2026-12-08,Cuidado del Bebé,1.406,-0.385,4.940
-cochabamba,2026-12-08,Cuidado del Hogar,0.745,0.745,3.502
-cochabamba,2026-12-08,Fiambres,0.417,0.417,3.251
+cochabamba,2026-12-08,Compuesto,0.153,0.044,1.952
+cochabamba,2026-12-08,Congelados,0.892,0.892,1.348
+cochabamba,2026-12-08,Cuidado Personal,0.842,-0.013,2.654
+cochabamba,2026-12-08,Cuidado del Bebé,1.406,-1.507,6.365
+cochabamba,2026-12-08,Cuidado del Hogar,0.745,0.745,3.480
+cochabamba,2026-12-08,Fiambres,0.417,0.417,4.829
 cochabamba,2026-12-08,Frutas y Verduras,5.017,,
 cochabamba,2026-12-08,Granos y Hortalizas,0.150,0.150,2.809
-cochabamba,2026-12-08,Lácteos y Derivados,-2.377,-2.377,-1.800
-cochabamba,2026-12-08,Panadería,0.255,0.255,0.568
+cochabamba,2026-12-08,Lácteos y Derivados,-2.377,-2.377,-1.974
+cochabamba,2026-12-08,Panadería,0.255,0.255,0.442
 cochabamba,2026-12-08,Pastelería y Masas Típicas,0.418,0.420,0.492
-la_paz,2026-12-08,Abarrotes,0.271,0.271,0.743
+la_paz,2026-12-08,Abarrotes,0.271,0.271,0.742
 la_paz,2026-12-08,Bazar,0.633,0.633,2.512
-la_paz,2026-12-08,Bebidas,0.321,0.321,0.919
+la_paz,2026-12-08,Bebidas,0.321,0.321,0.862
 la_paz,2026-12-08,Carnes,4.550,2.597,8.364
-la_paz,2026-12-08,Compuesto,0.537,0.149,1.918
-la_paz,2026-12-08,Congelados,0.506,0.506,0.933
-la_paz,2026-12-08,Cuidado Personal,0.765,-0.465,2.465
-la_paz,2026-12-08,Cuidado del Bebé,-0.468,-4.634,5.685
-la_paz,2026-12-08,Cuidado del Hogar,0.808,0.808,3.090
-la_paz,2026-12-08,Fiambres,0.022,0.022,2.675
+la_paz,2026-12-08,Compuesto,0.537,0.184,1.917
+la_paz,2026-12-08,Congelados,0.506,0.506,0.945
+la_paz,2026-12-08,Cuidado Personal,0.765,-0.020,2.419
+la_paz,2026-12-08,Cuidado del Bebé,-0.468,-4.620,5.619
+la_paz,2026-12-08,Cuidado del Hogar,0.808,0.808,3.170
+la_paz,2026-12-08,Fiambres,0.022,0.022,2.780
 la_paz,2026-12-08,Frutas y Verduras,-1.222,-2.008,-1.087
 la_paz,2026-12-08,Granos y Hortalizas,0.254,0.254,4.030
-la_paz,2026-12-08,Lácteos y Derivados,-0.256,-0.256,0.095
-la_paz,2026-12-08,Panadería,0.316,0.318,0.511
+la_paz,2026-12-08,Lácteos y Derivados,-0.256,-0.256,0.069
+la_paz,2026-12-08,Panadería,0.316,0.318,0.485
 la_paz,2026-12-08,Pastelería y Masas Típicas,0.409,0.409,1.002
 santa_cruz,2026-12-08,Abarrotes,0.720,0.720,2.023
 santa_cruz,2026-12-08,Bazar,-0.493,-0.493,5.922
-santa_cruz,2026-12-08,Bebidas,0.593,0.593,1.210
+santa_cruz,2026-12-08,Bebidas,0.593,0.593,1.176
 santa_cruz,2026-12-08,Carnes,6.912,5.306,8.100
-santa_cruz,2026-12-08,Compuesto,0.745,0.651,2.412
+santa_cruz,2026-12-08,Compuesto,0.745,0.658,2.319
 santa_cruz,2026-12-08,Congelados,0.758,0.758,3.021
-santa_cruz,2026-12-08,Cuidado Personal,0.943,0.864,3.858
+santa_cruz,2026-12-08,Cuidado Personal,0.943,0.864,3.780
 santa_cruz,2026-12-08,Cuidado del Bebé,1.029,-0.233,5.315
-santa_cruz,2026-12-08,Cuidado del Hogar,0.908,0.848,3.595
+santa_cruz,2026-12-08,Cuidado del Hogar,0.908,0.908,3.064
 santa_cruz,2026-12-08,Cuidados Otc,-8.161,,
 santa_cruz,2026-12-08,Farmacia Otc,0.000,,
-santa_cruz,2026-12-08,Fiambres,0.141,0.141,1.920
-santa_cruz,2026-12-08,Frutas y Verduras,2.476,2.476,2.823
+santa_cruz,2026-12-08,Fiambres,0.141,0.141,1.639
+santa_cruz,2026-12-08,Frutas y Verduras,2.476,2.476,2.701
 santa_cruz,2026-12-08,Granos y Hortalizas,0.072,0.072,0.072
-santa_cruz,2026-12-08,Lácteos y Derivados,0.490,0.490,1.294
+santa_cruz,2026-12-08,Lácteos y Derivados,0.490,0.490,1.266
 santa_cruz,2026-12-08,Panadería,0.376,0.376,0.376
 santa_cruz,2026-12-08,Pastelería y Masas Típicas,0.495,0.495,0.660
+cochabamba,2026-12-09,Abarrotes,0.187,0.187,1.084
+cochabamba,2026-12-09,Bazar,0.320,0.320,3.146
+cochabamba,2026-12-09,Bebidas,0.172,0.172,0.765
+cochabamba,2026-12-09,Carnes,6.638,6.213,11.871
+cochabamba,2026-12-09,Compuesto,0.150,0.040,1.965
+cochabamba,2026-12-09,Congelados,0.892,0.892,1.357
+cochabamba,2026-12-09,Cuidado Personal,0.848,-0.016,2.676
+cochabamba,2026-12-09,Cuidado del Bebé,1.272,-1.653,6.249
+cochabamba,2026-12-09,Cuidado del Hogar,0.745,0.745,3.512
+cochabamba,2026-12-09,Fiambres,0.417,0.417,4.833
+cochabamba,2026-12-09,Frutas y Verduras,5.017,,
+cochabamba,2026-12-09,Granos y Hortalizas,0.150,0.150,2.833
+cochabamba,2026-12-09,Lácteos y Derivados,-2.357,-2.357,-1.935
+cochabamba,2026-12-09,Panadería,0.255,0.255,0.453
+cochabamba,2026-12-09,Pastelería y Masas Típicas,0.418,0.420,0.507
+la_paz,2026-12-09,Abarrotes,0.263,0.263,0.744
+la_paz,2026-12-09,Bazar,0.633,0.633,2.587
+la_paz,2026-12-09,Bebidas,0.298,0.298,0.846
+la_paz,2026-12-09,Carnes,4.550,2.597,8.364
+la_paz,2026-12-09,Compuesto,0.530,0.174,1.929
+la_paz,2026-12-09,Congelados,0.506,0.506,0.954
+la_paz,2026-12-09,Cuidado Personal,0.765,-0.024,2.426
+la_paz,2026-12-09,Cuidado del Bebé,-0.415,-4.582,5.697
+la_paz,2026-12-09,Cuidado del Hogar,0.808,0.808,3.184
+la_paz,2026-12-09,Fiambres,0.022,0.022,2.788
+la_paz,2026-12-09,Frutas y Verduras,-1.286,-2.118,-1.143
+la_paz,2026-12-09,Granos y Hortalizas,0.254,0.254,4.131
+la_paz,2026-12-09,Lácteos y Derivados,-0.245,-0.245,0.094
+la_paz,2026-12-09,Panadería,0.316,0.318,0.508
+la_paz,2026-12-09,Pastelería y Masas Típicas,0.409,0.409,1.030
+santa_cruz,2026-12-09,Abarrotes,0.715,0.715,2.028
+santa_cruz,2026-12-09,Bazar,-0.493,-0.493,5.932
+santa_cruz,2026-12-09,Bebidas,0.571,0.571,1.163
+santa_cruz,2026-12-09,Carnes,7.786,6.167,8.984
+santa_cruz,2026-12-09,Compuesto,0.761,0.673,2.352
+santa_cruz,2026-12-09,Congelados,0.752,0.752,3.029
+santa_cruz,2026-12-09,Cuidado Personal,0.961,0.881,3.836
+santa_cruz,2026-12-09,Cuidado del Bebé,1.088,-0.189,5.426
+santa_cruz,2026-12-09,Cuidado del Hogar,0.904,0.904,3.082
+santa_cruz,2026-12-09,Cuidados Otc,-8.161,,
+santa_cruz,2026-12-09,Farmacia Otc,0.000,,
+santa_cruz,2026-12-09,Fiambres,0.141,0.141,1.662
+santa_cruz,2026-12-09,Frutas y Verduras,2.476,2.476,2.698
+santa_cruz,2026-12-09,Granos y Hortalizas,0.072,0.072,0.072
+santa_cruz,2026-12-09,Lácteos y Derivados,0.506,0.506,1.313
+santa_cruz,2026-12-09,Panadería,0.376,0.376,0.376
+santa_cruz,2026-12-09,Pastelería y Masas Típicas,0.495,0.495,0.660
