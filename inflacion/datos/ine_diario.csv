@@ -16817,6 +16817,21 @@ fecha,departamento,id_producto,precio
 2026-12-05,La Paz,22,3.100
 2026-12-05,La Paz,23,29.330
 2026-12-05,La Paz,24,8.080
+2026-12-05,Santa Cruz,1,20.000
+2026-12-05,Santa Cruz,2,12.500
+2026-12-05,Santa Cruz,5,19.670
+2026-12-05,Santa Cruz,6,71.330
+2026-12-05,Santa Cruz,7,11.670
+2026-12-05,Santa Cruz,8,38.330
+2026-12-05,Santa Cruz,9,57.000
+2026-12-05,Santa Cruz,11,48.670
+2026-12-05,Santa Cruz,12,14.000
+2026-12-05,Santa Cruz,13,9.670
+2026-12-05,Santa Cruz,14,25.330
+2026-12-05,Santa Cruz,17,12.040
+2026-12-05,Santa Cruz,18,50.670
+2026-12-05,Santa Cruz,19,14.000
+2026-12-05,Santa Cruz,24,7.670
 2026-12-07,Cochabamba,1,20.000
 2026-12-07,Cochabamba,5,23.170
 2026-12-07,Cochabamba,6,76.000
@@ -16855,11 +16870,12 @@ fecha,departamento,id_producto,precio
 2026-12-08,Cochabamba,21,10.670
 2026-12-08,Cochabamba,23,28.330
 2026-12-08,Cochabamba,24,5.410
-2026-12-08,La Paz,1,19.670
+2026-12-08,La Paz,1,20.000
 2026-12-08,La Paz,2,6.830
 2026-12-08,La Paz,3,7.720
 2026-12-08,La Paz,5,22.500
 2026-12-08,La Paz,6,83.330
+2026-12-08,La Paz,7,8.820
 2026-12-08,La Paz,8,43.000
 2026-12-08,La Paz,9,60.000
 2026-12-08,La Paz,12,13.600
@@ -16894,3 +16910,19 @@ fecha,departamento,id_producto,precio
 2026-12-08,Santa Cruz,21,10.170
 2026-12-08,Santa Cruz,23,28.330
 2026-12-08,Santa Cruz,24,7.330
+2026-12-09,Cochabamba,1,20.000
+2026-12-09,Cochabamba,5,22.330
+2026-12-09,Cochabamba,6,76.000
+2026-12-09,Cochabamba,9,53.000
+2026-12-09,Cochabamba,11,44.000
+2026-12-09,Cochabamba,18,53.000
+2026-12-09,La Paz,1,20.670
+2026-12-09,La Paz,5,23.670
+2026-12-09,La Paz,6,86.000
+2026-12-09,La Paz,9,62.000
+2026-12-09,La Paz,18,56.670
+2026-12-09,Santa Cruz,1,20.330
+2026-12-09,Santa Cruz,5,21.330
+2026-12-09,Santa Cruz,6,68.000
+2026-12-09,Santa Cruz,9,57.330
+2026-12-09,Santa Cruz,18,48.000
